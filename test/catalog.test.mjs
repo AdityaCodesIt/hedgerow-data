@@ -601,6 +601,8 @@ test('the wording check flags 8 words in a row shared with a source, and nothing
   // A short shared phrase is fine, and so is the same fact in other words.
   assert.deepEqual(copiedRuns('Spray insecticidal soap on both sides of the leaves.', page), []);
   assert.deepEqual(copiedRuns('Once the season ends, clear away or bury the plants.', page), []);
+  // Entities are decoded once: an escaped one stays as text.
+  assert.equal(pageText('Salt &amp;nbsp; pepper&nbsp;&rsquo;s').trim(), "Salt &nbsp; pepper 's");
   // Scripts are not page text.
   assert.equal(
     [...page].some((s) => s.includes('var')),

@@ -37,13 +37,16 @@ export function words(text) {
 
 /** The text of an HTML page, without scripts, styles, and tags. */
 export function pageText(html) {
-  return html
-    .replace(/<(script|style|noscript)[\s\S]*?<\/\1>/gi, ' ')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/&nbsp;|&#160;/g, ' ')
-    .replace(/&amp;/g, '&')
-    .replace(/&#8217;|&rsquo;/g, "'")
-    .replace(/&[a-z]+;|&#\d+;/g, ' ');
+  return (
+    html
+      .replace(/<(script|style|noscript)[\s\S]*?<\/\1>/gi, ' ')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/&nbsp;|&#160;/g, ' ')
+      .replace(/&#8217;|&rsquo;/g, "'")
+      .replace(/&(?!amp;)[a-z]+;|&#\d+;/g, ' ')
+      // Last, so an escaped entity ("&amp;nbsp;") is decoded only once.
+      .replace(/&amp;/g, '&')
+  );
 }
 
 /** Every run of `n` words in `list`, joined, for fast lookup. */
