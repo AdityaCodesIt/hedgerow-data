@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import Ajv2020 from 'ajv/dist/2020.js';
@@ -533,4 +533,110 @@ test('citations name ids from references.yaml, and every reference is cited', ()
   assert.match(errors, /Bad_Id: url must be an https address/);
   assert.match(errors, /unused-guide: without a url, a note must say why there is none/);
   assert.match(errors, /unused-guide: nothing cites it; remove it/);
+});
+
+test('REUSE.toml credits OpenFarm for exactly the icons CREDITS.md says came from it', () => {
+  const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+  const credits = read('icons/CREDITS.md');
+  const list = (heading) =>
+    credits
+      .match(new RegExp(`${heading}([\\s\\S]*?)\\.\\n`))[1]
+      .split(',')
+      .map((name) => name.trim())
+      .filter(Boolean);
+  const same = list('under the same name:');
+  const renamed = [...credits.matchAll(/^\| `([a-z0-9-]+)\.svg`/gm)].map((m) => m[1]);
+  const drawn = list('with the rest of it:\n');
+  const fromOpenFarm = [...same, ...renamed];
+
+  const toml = read('REUSE.toml');
+  const block = toml.slice(toml.indexOf('open-crop-icons'));
+  const credited = [...block.matchAll(/"icons\/([a-z0-9-]+)\.svg"/g)]
+    .map((m) => m[1])
+    .filter((name) => !name.startsWith('generic-'));
+  assert.deepEqual(credited.sort(), fromOpenFarm.sort());
+
+  // Every crop icon is credited one way or the other.
+  const icons = readdirSync(new URL('../icons', import.meta.url))
+    .filter((f) => f.endsWith('.svg') && !f.startsWith('generic-'))
+    .map((f) => f.slice(0, -4));
+  const known = new Set([...fromOpenFarm, ...drawn]);
+  assert.deepEqual(
+    icons.filter((name) => !known.has(name)),
+    [],
+    'icons missing from icons/CREDITS.md',
+  );
+  assert.deepEqual(
+    fromOpenFarm.filter((name) => drawn.includes(name)),
+    [],
+    'an icon both taken and drawn',
+  );
+});
+
+test('the wording check flags 8 words in a row shared with a source, and nothing shorter', async () => {
+  const { words, pageText, shingles, copiedRuns, citedValues, RUN } =
+    await import('../scripts/wording.mjs');
+  assert.equal(RUN, 8);
+  assert.deepEqual(words('Hand-pick, then CRUSH—the eggs!'), [
+    'hand',
+    'pick',
+    'then',
+    'crush',
+    'the',
+    'eggs',
+  ]);
+  const page = shingles(
+    words(
+      pageText(
+        '<html><script>var x = 1;</script><p>Remove or bury plants at the end of the season.</p>' +
+          '<p>Use insecticidal soap.</p></html>',
+      ),
+    ),
+  );
+  // A sentence copied with other punctuation and case is still found, merged into one run.
+  assert.deepEqual(
+    copiedRuns('Use clean seed; remove or bury plants at the END of the season.', page),
+    ['remove or bury plants at the end of the season'],
+  );
+  // A short shared phrase is fine, and so is the same fact in other words.
+  assert.deepEqual(copiedRuns('Spray insecticidal soap on both sides of the leaves.', page), []);
+  assert.deepEqual(copiedRuns('Once the season ends, clear away or bury the plants.', page), []);
+  // Entities are decoded once: an escaped one stays as text.
+  assert.equal(pageText('Salt &amp;nbsp; pepper&nbsp;&rsquo;s').trim(), "Salt &nbsp; pepper 's");
+  // Scripts are not page text.
+  assert.equal(
+    [...page].some((s) => s.includes('var')),
+    false,
+  );
+
+  const values = citedValues(
+    [
+      {
+        id: 'aphids',
+        signs: 'Small insects.',
+        controls: { physical: ['Hose them off.'] },
+        occursIn: { references: ['eppo-gd'] },
+        regions: [
+          {
+            where: 'Minnesota, USA',
+            when: 'All season.',
+            threshold: null,
+            controls: { organic: ['Soap.'] },
+            references: ['umn-aphids'],
+          },
+        ],
+      },
+    ],
+    [{ crops: ['basil', 'tomato'], kind: 'helps', reason: 'Fewer thrips.', references: ['x'] }],
+  );
+  assert.deepEqual(
+    values.map((v) => [v.where, v.text, v.refs]),
+    [
+      ['pests/aphids', 'Small insects.', ['umn-aphids', 'eppo-gd']],
+      ['pests/aphids', 'Hose them off.', ['umn-aphids', 'eppo-gd']],
+      ['pests/aphids (Minnesota, USA)', 'All season.', ['umn-aphids']],
+      ['pests/aphids (Minnesota, USA)', 'Soap.', ['umn-aphids']],
+      ['companions/basil+tomato (helps)', 'Fewer thrips.', ['x']],
+    ],
+  );
 });
