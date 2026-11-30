@@ -1,7 +1,7 @@
 # Contributing
 
 Thank you for helping gardeners get better advice. You do not need to know
-the Open Garden app to contribute: everything here is YAML.
+the Hedgerow app to contribute: everything here is YAML.
 
 ## Rules for data
 
@@ -36,7 +36,7 @@ Every crop needs an English name (`names.en`). Names in other languages are
 welcome from people who speak them: add `names.<locale>` (`de`, `fr`, `es`,
 `pt-BR`, ...) with the name a gardener there would use for the crop, not the
 fruit, an oil, or the Latin name. Cite Wikidata (CC0) where the name comes
-from there, or say in the pull request that you are a speaker. Open Garden
+from there, or say in the pull request that you are a speaker. Hedgerow
 shows English only until a translation of the app itself is contributed;
 the names are ready for it.
 
@@ -141,7 +141,7 @@ an icon". The `changelog` CI check asks for it; label a pull request that
 changes only scripts, CI, or the roadmap `skip-changelog`.
 
 **When:** a release whenever the data has changed in a way apps should pick
-up; Open Garden's roadmap says which version each of its features needs.
+up; Hedgerow's roadmap says which version each of its features needs.
 
 **To release** (a maintainer):
 
@@ -193,11 +193,11 @@ improvements outside the change at hand. Do not make them in the same pull
 request. Add each as one line under
 [Ideas](ROADMAP.md#ideas) in `ROADMAP.md` (what, why, rough size), and list
 them in the pull request under **Noticed**. Bugs go in a
-[GitHub issue](https://github.com/thedude459/open-garden-data/issues/new/choose)
+[GitHub issue](https://github.com/hedgerow-garden/hedgerow-data/issues/new/choose)
 with the `bug` label instead.
 
 To report a problem without editing YAML, open a
-[plant data issue](https://github.com/thedude459/open-garden-data/issues/new/choose).
+[plant data issue](https://github.com/hedgerow-garden/hedgerow-data/issues/new/choose).
 
 ## Conduct
 

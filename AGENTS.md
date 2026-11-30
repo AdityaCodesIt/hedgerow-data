@@ -1,6 +1,6 @@
-# Working in open-garden-data
+# Working in hedgerow-data
 
-The open plant dataset for [Open Garden](https://github.com/thedude459/open-garden).
+The open plant dataset for [Hedgerow](https://github.com/hedgerow-garden/hedgerow).
 Read `CONTRIBUTING.md` (data rules, ids, changelog, releases) and
 `ROADMAP.md` (order of work) before changing anything.
 

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/thedude459/open-garden-data/schema/catalog.schema.json",
-  "title": "Open Garden catalog release",
+  "$id": "https://github.com/hedgerow-garden/hedgerow-data/schema/catalog.schema.json",
+  "title": "Hedgerow catalog release",
   "description": "The release file open-garden-catalog-<version>.json: every crop, family, source, companion pair, pest, and reference. Attached to each GitHub Release so apps can validate what they download. Units are metric: centimetres and degrees Celsius.",
   "type": "object",
   "additionalProperties": false,

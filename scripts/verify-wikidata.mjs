@@ -8,7 +8,7 @@
 import { load } from './catalog.mjs';
 
 const ENDPOINT = 'https://query.wikidata.org/sparql';
-const USER_AGENT = 'open-garden-data-verify/0.1 (https://github.com/thedude459/open-garden-data)';
+const USER_AGENT = 'hedgerow-data-verify/0.1 (https://github.com/hedgerow-garden/hedgerow-data)';
 
 export function buildQuery(names) {
   const values = names.map((n) => JSON.stringify(n)).join(' ');

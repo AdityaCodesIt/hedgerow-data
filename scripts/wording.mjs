@@ -110,7 +110,7 @@ export function citedValues(pests, companions) {
 
 async function fetchPage(url) {
   const res = await fetch(url, {
-    headers: { 'user-agent': 'open-garden-data wording check' },
+    headers: { 'user-agent': 'hedgerow-data wording check' },
     signal: AbortSignal.timeout(30_000),
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
