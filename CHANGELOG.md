@@ -42,6 +42,9 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Documentation
 
+- Releases start with the **Prepare release** workflow, which cuts the
+  changelog entry and opens its pull request; a released version now needs a
+  Summary, checked on that pull request (CONTRIBUTING).
 - CONTRIBUTING says how to cite a guide or paper.
 
 ### Security

@@ -389,6 +389,19 @@ test('the changelog makes release notes in the template layout', () => {
   assert.match(cut, /^## v0\.3\.0 \(2026-12-01\)$/m);
   assert.throws(() => cutChangelog(cut, '0.3.0', '2026-12-02'), /already has v0\.3\.0/);
   assert.throws(() => cutChangelog(text, 'soon', '2026-12-02'), /1\.2\.3/);
+  assert.throws(() => cutChangelog(text, '0.3.0', '2026-02-30'), /real day/);
+  assert.throws(() => cutChangelog(text, '0.3.0', undefined), /real day/);
+  // A released version needs a Summary; an empty one is cut, then caught.
+  const bare = cutChangelog(
+    text.replace('Okra and better pea spacing.\n', ''),
+    '0.3.0',
+    '2026-12-01',
+  );
+  assert.match(
+    changelogProblems(bare).join('\n'),
+    /v0\.3\.0 \(2026-12-01\)" needs a "### Summary"/,
+  );
+  assert.deepEqual(changelogProblems(cut), []);
 
   const notes = changelogNotes(cut, '0.3.0');
   // The release is titled with the version; the notes start with the Summary.

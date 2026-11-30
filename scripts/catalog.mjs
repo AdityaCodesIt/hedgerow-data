@@ -547,6 +547,10 @@ export function changelogProblems(text) {
         );
       }
     }
+    // A release's notes open with its Summary: write it in the preparation PR.
+    if (e.version && !changelogNotes(text, e.version)) {
+      problems.push(`"## ${e.heading}" needs a "### Summary" of what matters most.`);
+    }
   }
   return problems;
 }
@@ -555,6 +559,17 @@ export function changelogProblems(text) {
 export function cutChangelog(text, version, date) {
   if (!/^\d+\.\d+\.\d+$/.test(version))
     throw new Error(`Version must look like 1.2.3, got ${version}`);
+  const [year, month, day] = /^\d{4}-\d{2}-\d{2}$/.test(date ?? '')
+    ? date.split('-').map(Number)
+    : [];
+  const parsed = new Date(Date.UTC(year, month - 1, day));
+  if (
+    parsed.getUTCFullYear() !== year ||
+    parsed.getUTCMonth() !== month - 1 ||
+    parsed.getUTCDate() !== day
+  ) {
+    throw new Error(`Release date must be a real day as YYYY-MM-DD, got ${date}`);
+  }
   if (changelogEntries(text).some((e) => e.version === version)) {
     throw new Error(`CHANGELOG.md already has v${version}`);
   }

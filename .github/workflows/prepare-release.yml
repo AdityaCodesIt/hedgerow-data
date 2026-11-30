@@ -1,0 +1,173 @@
+name: Prepare release
+
+# Cut Unreleased into a version entry and open a pull request to review it
+# (CONTRIBUTING.md, "Changelog and releases"). Write its Summary there, merge
+# it, then run the Release workflow with the same version.
+#
+# The pull request is opened with the workflow's own token, so GitHub runs no
+# CI on it until someone pushes to it: writing the Summary does that. Its
+# changelog check fails until the Summary is written. The repository setting
+# "Allow GitHub Actions to create and approve pull requests" must be on.
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version to prepare, e.g. 0.3.3'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+# One at a time: two versions prepared at once would both cut Unreleased.
+concurrency:
+  group: prepare-release
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    name: validate release
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      version: ${{ steps.validate.outputs.version }}
+      branch: ${{ steps.validate.outputs.branch }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - name: Check the version, branch, and changelog
+        id: validate
+        env:
+          INPUT: ${{ inputs.version }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VERSION="${INPUT#v}"
+          if [[ ! "${VERSION}" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "Version must look like 0.3.3, got ${INPUT}" >&2
+            exit 1
+          fi
+          if [[ "${GITHUB_REF}" != "refs/heads/main" ]]; then
+            echo "Prepare the release from main (got ${GITHUB_REF})" >&2
+            exit 1
+          fi
+          if gh release view "v${VERSION}" --repo "${GITHUB_REPOSITORY}" > /dev/null 2>&1; then
+            echo "Release v${VERSION} already exists" >&2
+            exit 1
+          fi
+          if git ls-remote --exit-code --tags origin "refs/tags/v${VERSION}" > /dev/null 2>&1; then
+            echo "Tag v${VERSION} already exists" >&2
+            exit 1
+          fi
+          if grep -qE "^## v${VERSION}( |$)" CHANGELOG.md; then
+            echo "CHANGELOG.md already has an entry for v${VERSION}" >&2
+            exit 1
+          fi
+          node scripts/catalog.mjs changelog-check
+          echo "version=${VERSION}" >> "${GITHUB_OUTPUT}"
+          echo "branch=release/v${VERSION}" >> "${GITHUB_OUTPUT}"
+
+  branch:
+    name: create preparation branch
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    env:
+      VERSION: ${{ needs.validate.outputs.version }}
+      BRANCH: ${{ needs.validate.outputs.branch }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+          # No dependency cache in a job that can push, as in release.yml.
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts
+      - name: Create or reuse the preparation branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh auth setup-git
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git ls-remote --exit-code --heads origin "refs/heads/${BRANCH}" > /dev/null 2>&1; then
+            echo "Branch ${BRANCH} already exists; reusing it." >> "${GITHUB_STEP_SUMMARY}"
+            exit 0
+          fi
+          node scripts/catalog.mjs cut "${VERSION}" "$(date -u +%F)"
+          npx prettier --write CHANGELOG.md
+          git switch -c "${BRANCH}"
+          git add CHANGELOG.md
+          git diff --cached --check
+          git commit -m "Prepare v${VERSION}"
+          git push --set-upstream origin "${BRANCH}"
+
+  pull-request:
+    name: open preparation PR
+    needs: [validate, branch]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pull-requests: write
+    env:
+      VERSION: ${{ needs.validate.outputs.version }}
+      BRANCH: ${{ needs.validate.outputs.branch }}
+    steps:
+      - name: Find or open the preparation pull request
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          existing="$(
+            gh pr list --repo "${GITHUB_REPOSITORY}" \
+              --head "${BRANCH}" --base main --state open \
+              --json url --jq '.[0].url // empty'
+          )"
+          if [[ -n "${existing}" ]]; then
+            echo "Preparation pull request already open: ${existing}" >> "${GITHUB_STEP_SUMMARY}"
+            exit 0
+          fi
+
+          cat > pr-body.md <<EOF
+          ## What changed
+
+          Prepares **v${VERSION}**: **Unreleased** in CHANGELOG.md becomes
+          \`## v${VERSION}\`, with a new empty **Unreleased** above it.
+
+          Write the \`### Summary\` (one or two sentences on what matters most),
+          and check every line reads well for app developers and contributors.
+          CI starts with that push; its \`changelog\` check fails until the
+          Summary is written.
+
+          ## Sources
+
+          No data changes; the entries come from the merged pull requests.
+
+          ## Noticed
+
+          None.
+
+          ## Checklist
+
+          - [ ] The Summary says what matters most
+          - [ ] \`npm run validate\` and \`npm test\` pass
+          - [ ] After merging, run **Release** with \`${VERSION}\`
+          EOF
+          url="$(
+            gh pr create --repo "${GITHUB_REPOSITORY}" \
+              --base main --head "${BRANCH}" \
+              --title "Prepare v${VERSION}" --body-file pr-body.md
+          )"
+          echo "Preparation pull request: ${url}" >> "${GITHUB_STEP_SUMMARY}"
