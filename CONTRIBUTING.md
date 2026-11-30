@@ -145,14 +145,19 @@ up; Open Garden's roadmap says which version each of its features needs.
 
 **To release** (a maintainer):
 
-1. In a pull request, cut the entry and write its Summary:
+1. Run **Actions → Prepare release → Run workflow** on `main` with the
+   version (`0.3.0`). It renames **Unreleased** to `## v0.3.0 (date)`, starts
+   a new empty **Unreleased**, and opens a pull request for it. Write the
+   Summary there and merge it. The workflow opens the pull request with its
+   own token, so CI starts only when you push the Summary, and the
+   `changelog` check fails while the Summary is empty. It refuses a version
+   whose tag, release, or entry exists, and prepares one version at a time.
+   It needs **Settings → Actions → General → Allow GitHub Actions to create
+   and approve pull requests**. To cut an entry by hand instead:
 
    ```bash
    node scripts/catalog.mjs cut 0.3.0 "$(date +%F)"
    ```
-
-   This renames **Unreleased** to `## v0.3.0 (date)` and starts a new empty
-   **Unreleased**. Merge it.
 
 2. Run **Actions → Release → Run workflow** on `main` with the version
    (`0.3.0`). The release workflow builds the catalog and packs the icons
