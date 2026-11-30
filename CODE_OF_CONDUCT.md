@@ -1,6 +1,6 @@
 # Code of conduct
 
-Open Garden is a project for households and the people who help build it. We
+Hedgerow is a project for households and the people who help build it. We
 want everyone who takes part — in issues, pull requests, discussions, and the
 plant dataset — to be treated with respect.
 
@@ -12,7 +12,7 @@ as its code of conduct. Read it in full there; in short:
 
 - **Encouraged:** be welcoming and considerate, assume good intent, take
   responsibility for your mistakes, and focus on what helps the people who use
-  Open Garden.
+  Hedgerow.
 - **Restricted:** harassment, personal attacks, discriminatory jokes or
   language, and publishing other people's private information are not
   acceptable.
@@ -27,7 +27,7 @@ elsewhere.
 
 Report unacceptable behavior privately to the project maintainer through
 GitHub: open a
-[private security advisory](https://github.com/thedude459/open-garden-data/security/advisories/new)
+[private security advisory](https://github.com/hedgerow-garden/hedgerow-data/security/advisories/new)
 and start the title with **"Conduct:"**, or contact the maintainer through
 their GitHub profile. Do not report conduct issues in public issues.
 

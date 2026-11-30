@@ -51,7 +51,7 @@ Only the SVG files were taken, unchanged:
 | `sweet-pepper.svg`     | `green-bell-pepper`   |
 | `winter-squash.svg`    | `butternut-squash`    |
 
-## Drawn for open-garden-data
+## Drawn for hedgerow-data
 
 Drawn for this repository to match the style guide in [README.md](README.md),
 and dedicated to the public domain (CC0) with the rest of it:

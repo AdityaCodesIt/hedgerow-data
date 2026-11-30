@@ -42,6 +42,7 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Documentation
 
+- The dataset is now **hedgerow-data**, for the Hedgerow app (formerly Open Garden), at [hedgerow-garden/hedgerow-data](https://github.com/hedgerow-garden/hedgerow-data). Links, the schemas' `$id`, and the docs use the new names. Release files keep their names (`open-garden-catalog-<version>.json`, `open-garden-icons-<version>.zip`), and releases from v0.3.3 on are signed by `hedgerow-garden/hedgerow-data`, which Hedgerow 0.4.0 and later accept. Verify releases up to v0.3.2 with `--owner thedude459`.
 - Releases start with the **Prepare release** workflow, which cuts the
   changelog entry and opens its pull request; a released version now needs a
   Summary, checked on that pull request (CONTRIBUTING).

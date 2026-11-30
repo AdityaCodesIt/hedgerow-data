@@ -7,7 +7,7 @@ version = 1
 [[annotations]]
 path = "**"
 precedence = "aggregate"
-SPDX-FileCopyrightText = "Open Garden contributors"
+SPDX-FileCopyrightText = "Hedgerow contributors"
 SPDX-License-Identifier = "CC0-1.0"
 
 # Icons from OpenFarm's open-crop-icons (CC0), exactly those icons/CREDITS.md

@@ -1,6 +1,6 @@
-# Open Garden Data
+# Hedgerow Data
 
-[![Validate](https://github.com/thedude459/open-garden-data/actions/workflows/validate.yml/badge.svg)](https://github.com/thedude459/open-garden-data/actions/workflows/validate.yml)
+[![Validate](https://github.com/hedgerow-garden/hedgerow-data/actions/workflows/validate.yml/badge.svg)](https://github.com/hedgerow-garden/hedgerow-data/actions/workflows/validate.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-green)](LICENSE)
 
 An open dataset of garden crops for home growers: sowing windows relative to
@@ -8,7 +8,7 @@ frost, spacing, crop families for rotation, growth habit, and companion pairs.
 It is dedicated to the public domain under [CC0 1.0](LICENSE), so anyone can
 use it for anything, no attribution required.
 
-[Open Garden](https://github.com/thedude459/open-garden) uses it as its plant
+[Hedgerow](https://github.com/hedgerow-garden/hedgerow) uses it as its plant
 catalog, but nothing here depends on that app.
 
 ## Layout
@@ -32,15 +32,19 @@ frost.
 
 ## Releases
 
-Each [release](https://github.com/thedude459/open-garden-data/releases)
+Each [release](https://github.com/hedgerow-garden/hedgerow-data/releases)
 attaches `open-garden-catalog-<version>.json`, `open-garden-icons-<version>.zip`
 (the crop icons in `icons/`, with their credits and style guide), their
 SHA-256s, and a build provenance attestation covering both. Its notes come from [CHANGELOG.md](CHANGELOG.md), followed
 by a generated list of the crops and fields that changed. Verify a download with:
 
 ```bash
-gh attestation verify open-garden-catalog-0.1.0.json --owner thedude459
+gh attestation verify open-garden-catalog-<version>.json --owner hedgerow-garden
 ```
+
+Releases up to v0.3.2 were signed before the repository moved to
+hedgerow-garden, as `thedude459/open-garden-data`: verify those with
+`--owner thedude459`.
 
 Versions follow semver: minor versions add crops, fields, or list values; a
 major version removes or renames something or changes what it means. Crop and
