@@ -15,6 +15,7 @@ this repository and the app's, each with a horizon (Now, Next, Later).
   Open an issue for each right away, in the repository whose files would
   change (the app's for app code): type Feature or Task, the `needs triage`
   label and its `area:` labels, saying what, why, rough size (S under a day,
-  M a few days, L longer), and the pull request it was noticed in. List them
+  M a few days, L longer), and the pull request it was noticed in, and add it to the project (`gh project item-add 1
+--owner hedgerow-garden --url <issue>`). List them
   in the pull request under **Noticed**, linking each issue. Bugs go in an
   issue too (type Bug, labels `bug` and `needs triage`).
