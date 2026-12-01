@@ -60,5 +60,26 @@ npm test
 npm run build -- 0.1.0
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request, and
-[ROADMAP.md](ROADMAP.md) for which crops and fields are wanted next.
+See [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. The
+[Hedgerow roadmap](https://github.com/orgs/hedgerow-garden/projects/1) shows which crops and fields are wanted next;
+issues labelled
+[`good first issue`](https://github.com/hedgerow-garden/hedgerow-data/labels/good%20first%20issue)
+and [`help wanted`](https://github.com/hedgerow-garden/hedgerow-data/labels/help%20wanted)
+are good places to start.
+
+## Sources and license
+
+The data is CC0 so anyone can use it, which means every value must come from
+a source whose terms allow that: contributor curation in your own words, USDA
+PLANTS (public domain), Wikidata (CC0), and OpenFarm's CC0 records, each
+checked. Extension guides, papers, and seed packets are used for facts only,
+written in our own words and cited in `references`. The full list, with
+licenses, is in [sources.yaml](sources.yaml).
+
+Not used: Growstuff, Permapeople, and Practical Plants (CC BY-SA would force
+the whole dataset to share-alike), PFAF (restrictive terms), and Perenual
+(needs a key; its zone and sowing data is thin).
+
+The dataset lives apart from the app so its license, contributors, and
+releases are its own: gardeners can fix a sowing window without touching
+TypeScript, and other apps can use it without Hedgerow.
