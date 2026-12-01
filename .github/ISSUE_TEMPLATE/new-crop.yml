@@ -1,6 +1,7 @@
 name: Add a crop
 description: Ask for a crop or variety that is missing.
-labels: [new-crop]
+type: Feature
+labels: ['area: crops', needs triage]
 body:
   - type: input
     id: crop

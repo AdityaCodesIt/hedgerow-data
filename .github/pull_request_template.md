@@ -8,7 +8,7 @@
 
 ## Noticed
 
-<!-- Ideas outside this change (data gaps, performance, pipeline), each also added under Ideas in ROADMAP.md. "None" if none. -->
+<!-- Ideas outside this change (data gaps, performance, pipeline), each also opened as an issue with `needs triage`; link them. "None" if none. -->
 
 ## Checklist
 

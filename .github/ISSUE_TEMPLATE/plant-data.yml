@@ -1,6 +1,7 @@
 name: Plant data correction
 description: A plant's sowing window, spacing, zones, or other details are wrong or missing.
-labels: [plant-data]
+type: Task
+labels: ['area: crops', needs triage]
 body:
   - type: markdown
     attributes:

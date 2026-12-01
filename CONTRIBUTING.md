@@ -138,10 +138,11 @@ Say what your pull request changes in a line under **Unreleased** in
 Improvements, Bug fixes, Documentation, Known issues, Deprecated features),
 in plain words: "Adds okra", "Fixes the pea spacing", or "Explains how to draw
 an icon". The `changelog` CI check asks for it; label a pull request that
-changes only scripts, CI, or the roadmap `skip-changelog`.
+changes only scripts, CI, or contributor docs `skip-changelog`.
 
 **When:** a release whenever the data has changed in a way apps should pick
-up; Hedgerow's roadmap says which version each of its features needs.
+up; the [Hedgerow roadmap](https://github.com/orgs/hedgerow-garden/projects/1) shows which app features wait on which
+data.
 
 **To release** (a maintainer):
 
@@ -190,11 +191,11 @@ By opening a pull request you agree to release your contribution under
 
 While working, watch for data gaps, performance gains, and pipeline or CI
 improvements outside the change at hand. Do not make them in the same pull
-request. Add each as one line under
-[Ideas](ROADMAP.md#ideas) in `ROADMAP.md` (what, why, rough size), and list
-them in the pull request under **Noticed**. Bugs go in a
+request. Open an issue for each (type Feature or Task, the `needs triage`
+label and its `area:` labels, with what, why, and rough size), and list them
+in the pull request under **Noticed**. Bugs go in a
 [GitHub issue](https://github.com/hedgerow-garden/hedgerow-data/issues/new/choose)
-with the `bug` label instead.
+of type Bug.
 
 To report a problem without editing YAML, open a
 [plant data issue](https://github.com/hedgerow-garden/hedgerow-data/issues/new/choose).
