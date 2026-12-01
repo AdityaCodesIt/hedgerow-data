@@ -58,9 +58,12 @@ jobs:
       - run: npm ci --ignore-scripts
       - name: CHANGELOG.md is well formed
         run: node scripts/catalog.mjs changelog-check
-      - name: The pull request adds its line to CHANGELOG.md
-        # Dependabot's updates and changes to scripts, CI, or contributor docs only
-        # (label skip-changelog) need no entry.
+      - name: The pull request adds its line to CHANGELOG.md, if it needs one
+        # Dependabot's updates are exempt. Whether any other change needs a
+        # line is decided from its files (scripts/changelog-needed.mjs): CI,
+        # scripts, tests, and contributor docs need none. Contributors from
+        # forks cannot add labels, so skip-changelog is only a maintainer's
+        # override.
         if: >-
           github.event_name == 'pull_request' &&
           github.event.pull_request.user.login != 'dependabot[bot]' &&
@@ -68,8 +71,30 @@ jobs:
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
-          if ! git diff --name-only "${BASE_SHA}...HEAD" | grep -qx 'CHANGELOG.md'; then
-            echo "Add a line to CHANGELOG.md under Unreleased, in the section it belongs to," >&2
-            echo "or label the pull request skip-changelog if it changes only scripts, CI, or contributor docs." >&2
-            exit 1
+          git diff --name-only "${BASE_SHA}...HEAD" > "${RUNNER_TEMP}/files.txt"
+          if grep -qx 'CHANGELOG.md' "${RUNNER_TEMP}/files.txt"; then
+            echo "CHANGELOG.md has a line for this change."
+            exit 0
           fi
+          git show "${BASE_SHA}:package.json" > "${RUNNER_TEMP}/base-package.json"
+          decision="$(node scripts/changelog-needed.mjs "${RUNNER_TEMP}/files.txt" \
+            "${RUNNER_TEMP}/base-package.json" package.json)"
+          if [[ "${decision}" == "not-needed" ]]; then
+            echo "Only contributors see these changes (CI, scripts, tests, contributor docs), so no CHANGELOG.md line is needed." \
+              | tee -a "${GITHUB_STEP_SUMMARY}"
+            exit 0
+          fi
+          {
+            echo "### CHANGELOG.md needs a line"
+            echo
+            echo "People using the dataset could notice changes to:"
+            echo
+            tail -n +2 <<< "${decision}" | head -n 10 | while IFS= read -r file; do
+              printf -- "- \`%s\`\n" "${file}"
+            done
+            echo
+            echo "Add a line under **Unreleased** in CHANGELOG.md, in the section it belongs to, in plain words."
+            echo "If you think nobody using the dataset would notice this change, say so in the pull request;"
+            echo "a maintainer will add the \`skip-changelog\` label."
+          } | tee -a "${GITHUB_STEP_SUMMARY}" >&2
+          exit 1

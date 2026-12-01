@@ -137,8 +137,19 @@ Say what your pull request changes in a line under **Unreleased** in
 [CHANGELOG.md](CHANGELOG.md), under the section it belongs to (New features,
 Improvements, Bug fixes, Documentation, Known issues, Deprecated features),
 in plain words: "Adds okra", "Fixes the pea spacing", or "Explains how to draw
-an icon". The `changelog` CI check asks for it; label a pull request that
-changes only scripts, CI, or contributor docs `skip-changelog`.
+an icon". The `changelog` CI check works out from the changed files whether
+your pull request needs a line (`scripts/changelog-needed.mjs`), so you never
+need a label:
+
+- **A line needed** for anything a release ships: crops, the other data
+  files, the schema, the icons and their credits, the README, and the
+  license.
+- **No line needed** when every change is to CI (`.github/`), the scripts
+  and their tests, contributor docs, the icon library (`icons/library/`), or
+  only the `scripts` and `devDependencies` of `package.json`.
+- If the check asks for a line you think nobody using the dataset would
+  notice, say so in the pull request; a maintainer adds the `skip-changelog`
+  label, which overrides it.
 
 **When:** a release whenever the data has changed in a way apps should pick
 up; the [Hedgerow roadmap](https://github.com/orgs/hedgerow-garden/projects/1) shows which app features wait on which
