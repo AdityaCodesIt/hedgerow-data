@@ -189,6 +189,20 @@ By opening a pull request you agree to release your contribution under
 
 ## Making a change
 
+**Claim it first.** Comment on the issue you're taking (or open one: a
+[plant data issue](https://github.com/hedgerow-garden/hedgerow-data/issues/new/choose)),
+so two people don't research the same crop. Issues labelled
+[`good first issue`](https://github.com/hedgerow-garden/hedgerow-data/labels/good%20first%20issue)
+are good places to start.
+
+**A small fix needs no setup.** To correct a value in one crop, open its file
+under `crops/` on GitHub, click the pencil, edit, and choose "Propose
+changes". GitHub forks the repository for you and opens the pull request; CI
+checks it.
+
+**For anything bigger, work locally** with Node.js **24.15** (see `.nvmrc`):
+fork the repository, branch from `main`, then:
+
 1. Edit or add a file under `crops/`. The file name is the crop id
    (`crops/pole-bean.yaml` has `id: pole-bean`); variety ids start with the
    crop id (`pole-bean-kentucky-wonder`).
@@ -198,7 +212,15 @@ By opening a pull request you agree to release your contribution under
    [icons/CREDITS.md](icons/CREDITS.md): an icon taken from open-crop-icons
    also goes in the OpenFarm list in `REUSE.toml`, which `npm test` checks.
 3. Run `npm ci`, then `npm run validate` and `npm test`.
-4. Open a pull request. CI runs the same checks.
+4. Open a pull request against `main` and fill in the template, sources
+   included.
+
+**After you open it.** On a first contribution, GitHub holds CI until a
+maintainer approves it to run; after that it runs on its own. You never need
+to add labels: the `changelog` check says whether your change needs a
+CHANGELOG line. If a check fails for a reason that isn't yours, say so in a
+comment. A maintainer reviews, usually within a few days, and may make small
+fixes on your branch (leave "Allow edits by maintainers" ticked).
 
 While working, watch for data gaps, performance gains, and pipeline or CI
 improvements outside the change at hand. Do not make them in the same pull
