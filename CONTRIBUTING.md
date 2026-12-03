@@ -233,6 +233,25 @@ of type Bug.
 To report a problem without editing YAML, open a
 [plant data issue](https://github.com/hedgerow-garden/hedgerow-data/issues/new/choose).
 
+## Reviewing a contribution
+
+For maintainers, before approving a first contribution's CI and before
+merging:
+
+- **Read every file changed, not only the YAML.** Look hard at anything
+  under `.github/`, `scripts/`, `package.json`, or `package-lock.json`: those
+  run in CI or decide what is installed. The `dependencies` check lists every
+  package a pull request adds and fails on a known-bad one; the lockfile check
+  keeps every package on the npm registry.
+- **Check the values, not only the format.** CI checks the schema and the
+  sources' licenses, not whether advice is safe. Be wary of pest controls,
+  products, and rates that are unusual, conventional where an organic option
+  exists, or not in the cited source.
+- **Icons are checked for scripts and links out,** but open a new icon to see
+  that it is the drawing it claims to be.
+- **Don't run a contribution on your own machine before reading it.**
+  `npm ci` runs install scripts; CI has no secrets, your machine does.
+
 ## Conduct
 
 This project follows the [Contributor Covenant 3.0](CODE_OF_CONDUCT.md).
