@@ -45,6 +45,22 @@ test('icons: catches a missing icon, a stray file, and an unsafe or broken drawi
     join(dir, 'library', 'c.svg'),
     '<svg viewBox="0 0 1 1"><use href="https://x.example/a.svg#b"/></svg>',
   );
+  writeFileSync(
+    join(dir, 'library', 'g.svg'),
+    '<svg viewBox="0 0 1 1"><style>@import "https://x.example/a.css";</style></svg>',
+  );
+  writeFileSync(
+    join(dir, 'library', 'h.svg'),
+    '<svg viewBox="0 0 1 1"><rect style="fill:url(https://x.example/p.svg#a)"/></svg>',
+  );
+  writeFileSync(
+    join(dir, 'library', 'i.svg'),
+    '<svg viewBox="0 0 1 1"><a><set attributeName="href" to="javascript:x()"/></a></svg>',
+  );
+  writeFileSync(
+    join(dir, 'library', 'j.svg'),
+    '<svg viewBox="0 0 1 1"><rect fill="url(#grad)"/></svg>',
+  );
   writeFileSync(join(dir, 'library', 'd.svg'), '<svg width="1"/>');
   writeFileSync(join(dir, 'library', 'e.svg'), '<html></html>');
   const errors = checkIcons(['tomato', 'basil'], dir).join('\n');
@@ -53,6 +69,11 @@ test('icons: catches a missing icon, a stray file, and an unsafe or broken drawi
   assert.match(errors, /icons\/library\/a.svg: only drawing elements/);
   assert.match(errors, /icons\/library\/b.svg: only drawing elements/);
   assert.match(errors, /icons\/library\/c.svg: only drawing elements/);
+  for (const file of ['g', 'h', 'i']) {
+    assert.match(errors, new RegExp(`icons/library/${file}.svg: only drawing elements`));
+  }
+  // A fill that points inside the drawing is fine.
+  assert.doesNotMatch(errors, /icons\/library\/j.svg/);
   assert.match(errors, /icons\/library\/d.svg: needs a viewBox/);
   assert.match(errors, /icons\/library\/e.svg: must start with <svg/);
   assert.match(errors, /icons\/library\/f.svg: must start with <svg/);

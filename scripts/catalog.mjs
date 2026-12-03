@@ -779,9 +779,14 @@ function idSet(list, file, errors) {
   return ids;
 }
 
-/** Icon files are drawings only, so a page can show them without risk. */
+/**
+ * Icon files are drawings only, so a page can show them without risk: no
+ * scripts, event handlers, embedded documents or images, links out, styles
+ * that load from elsewhere (`@import`, `url(` with a scheme), or animation
+ * that rewrites a link (`<set>` or `<animate>` on `href`).
+ */
 const UNSAFE_SVG =
-  /<script|<foreignObject|<image|<iframe|\son[a-z]+\s*=|(?:xlink:)?href\s*=\s*["'](?!#)/i;
+  /<script|<foreignObject|<image|<iframe|\son[a-z]+\s*=|(?:xlink:)?href\s*=\s*["'](?!#)|@import|url\(\s*["']?[a-z][a-z0-9+.-]*:|<(?:set|animate)\b[^>]*attributeName\s*=\s*["'](?:xlink:)?href/i;
 /** No icon may be larger than this; the style guide asks for far less. */
 const ICON_MAX_BYTES = 150_000;
 
