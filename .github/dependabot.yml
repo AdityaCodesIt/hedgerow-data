@@ -1,3 +1,5 @@
+# Weekly, 14 days after a release (cooldown): most hijacked releases are
+# caught and pulled within days. Security updates skip the cooldown.
 version: 2
 updates:
   - package-ecosystem: npm
@@ -8,6 +10,14 @@ updates:
       default-days: 14
     labels:
       - dependencies
+    # Minor and patch updates in one weekly pull request; majors and
+    # security updates stay separate, so one can't hold up the others.
+    groups:
+      npm-minor-patch:
+        applies-to: version-updates
+        update-types:
+          - minor
+          - patch
   - package-ecosystem: github-actions
     directory: /
     schedule:
@@ -16,3 +26,11 @@ updates:
       default-days: 14
     labels:
       - dependencies
+    # Minor and patch updates in one weekly pull request; majors and
+    # security updates stay separate, so one can't hold up the others.
+    groups:
+      github-actions-minor-patch:
+        applies-to: version-updates
+        update-types:
+          - minor
+          - patch
