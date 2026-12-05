@@ -112,6 +112,18 @@ test('a perennial needs hardiness zones, in order', () => {
   assert.deepEqual(validate(data), []);
 });
 
+test('only a fall sowing may name the coldest zone it works in', () => {
+  const data = clone(load());
+  const tomato = tomatoOf(data).crop;
+  tomato.windows.transplant.minZone = 8;
+  assert.match(validate(data).join('\n'), /windows.transplant.minZone is only for a fall sowing/);
+  delete tomato.windows.transplant.minZone;
+  tomato.windows.fallSow = { frost: 'first', weeksEarliest: -8, weeksLatest: -6, minZone: 14 };
+  assert.match(validate(data).join('\n'), /minZone/);
+  tomato.windows.fallSow.minZone = 8;
+  assert.deepEqual(validate(data), []);
+});
+
 test('trees need rootstocks, and only trees may have them', () => {
   const data = clone(load());
   const apple = data.crops.find((c) => c.crop.id === 'apple').crop;

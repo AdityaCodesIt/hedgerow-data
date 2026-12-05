@@ -21,6 +21,12 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
+- **`minZone` on a fall sowing window:** the coldest USDA hardiness zone
+  where a fall sowing works, for crops whose plants must live through the
+  winter. Fava bean's fall window now says zone 8, as most plants die below
+  about −10 °C. An app can hide the window where the property is colder.
+  Apps that ignore the field still read the window as before (#106).
+
 - **Three more fruit crops:** quince, mulberry, and serviceberry (saskatoon),
   with drawn icons. Values from Wisconsin, Utah State, NC State, and Florida
   extension guides and the RHS. Quince's spacing comes from a garden guide,

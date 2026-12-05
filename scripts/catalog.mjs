@@ -134,6 +134,10 @@ export function validate(data, schema = readSchema()) {
       if (w.weeksEarliest > w.weeksLatest)
         errors.push(`${at}: windows.${method} starts after it ends`);
     }
+    for (const [method, w] of Object.entries(crop.windows)) {
+      if (method !== 'fallSow' && w.minZone !== undefined)
+        errors.push(`${at}: windows.${method}.minZone is only for a fall sowing that overwinters`);
+    }
     if (crop.windows.fallSow && crop.windows.fallSow.frost !== 'first') {
       errors.push(
         `${at}: windows.fallSow is a fall sowing, counted from the first fall frost (frost: first)`,
