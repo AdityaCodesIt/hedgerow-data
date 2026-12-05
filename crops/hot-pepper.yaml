@@ -21,8 +21,8 @@ minSoilTemperatureC: 21
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.6
-  mid: 1.05
-  end: 0.9
+  mid: 1.1
+  end: 0.8
   stageDays: { initial: 25, development: 35, mid: 40, late: 20 }
 windows:
   indoorStart: { frost: last, weeksEarliest: -10, weeksLatest: -8 }
@@ -35,7 +35,7 @@ varieties:
   - id: hot-pepper-cayenne
     name: Cayenne
     daysToMaturity: { min: 70, max: 85 }
-notes: Grown like sweet pepper but likes it warmer; seeds sprout slowly in cool soil. Fruit grows hotter as it ripens, and dry spells at fruiting raise the heat further.
+notes: Grown like sweet pepper but likes it warmer; seeds sprout slowly in cool soil. Fruit grows hotter as it ripens, and dry spells at fruiting raise the heat further. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, chili pepper; stage lengths from FAO-56.
 sources:
   - source: wikidata
     fields: [scientificName, family]

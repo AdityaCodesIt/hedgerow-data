@@ -17,9 +17,9 @@ spacingCm:
   betweenRows: 300
 soilPh: { min: 5.5, max: 7.0 }
 cropCoefficients:
-  initial: 0.3
-  mid: 0.85
-  end: 0.45
+  initial: 0.35
+  mid: 0.95
+  end: 0.7
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
 varieties:
@@ -50,7 +50,7 @@ varieties:
   - id: grape-einset
     name: Einset
     notes: Seedless; productive and hardy, and keeps well, though the skin is thick.
-notes: American and cold-hardy hybrid grapes for eating, juice, and wine; hardiness depends on the variety, from Marquette and Bluebell (zone 3 to 4) to Concord (zone 5). European wine grapes need milder winters. Needs full sun, at least 150 frost-free days, a trellis, and hard pruning every winter, removing about 90 percent of the new growth. Values from Illinois, Minnesota, Oregon State, Penn State, and Cornell guides and Fedco Trees (2026); crop coefficients from FAO-56 Table 12 (table grapes).
+notes: American and cold-hardy hybrid grapes for eating, juice, and wine; hardy to zone 3 to 4 (Marquette, Bluebell) or zone 5 (Concord). European wine grapes need milder winters. Needs full sun, 150 or more frost-free days, a trellis, and hard winter pruning of about 90 percent of new growth. Values from Illinois, Minnesota, Oregon State, Penn State, and Cornell guides and Fedco Trees (2026). Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1019–1058, medium-cover table grapes.
 sources:
   - source: wikidata
     fields: [scientificName, family]

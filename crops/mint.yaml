@@ -17,15 +17,15 @@ spacingCm:
   betweenRows: 60
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
-  initial: 0.6
-  mid: 1.15
-  end: 1.1
+  initial: 0.5
+  mid: 1.0
+  end: 0.95
 windows:
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 1 }
 varieties:
   - id: mint-spearmint
     name: Spearmint
-notes: Spreads fast by underground runners; grow it in a container, or sink a barrier 25 to 30 cm deep around it. Usually planted from divisions or nursery plants, since it does not come true from seed. Tolerates part shade. Mulch it over cold winters, and replace the bed when plants turn woody after several years. Prone to mint rust and verticillium wilt. Values from New Hampshire and Virginia Tech extension guides.
+notes: Spreads fast by underground runners; grow it in a container, or sink a barrier 25 to 30 cm deep around it. Usually planted from divisions or nursery plants, since it does not come true from seed. Tolerates part shade. Mulch it over cold winters, and replace the bed when plants turn woody after several years. Prone to mint rust and verticillium wilt. Values from New Hampshire and Virginia Tech guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, spearmint.
 sources:
   - source: wikidata
     fields: [scientificName, family]
