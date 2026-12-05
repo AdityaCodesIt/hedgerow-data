@@ -28,9 +28,9 @@ rootstocks:
         notes: A plum seedling rootstock for European plums, hardy to zone 3.
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
-  initial: 0.45
-  mid: 0.9
-  end: 0.65
+  initial: 0.5
+  mid: 0.95
+  end: 0.55
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
 varieties:
@@ -49,7 +49,7 @@ varieties:
   - id: plum-french-damson
     name: French Damson
     notes: A European damson recommended by Cornell; ripens after Stanley.
-notes: European plum. Many are self-fruitful but bear more with a second European variety nearby. Japanese plums (zones 5 to 9) need a Japanese or American plum to pollinate them, as European plum pollen does not work. Poor in wet or heavy soil. Values from Utah State, Alabama, New Hampshire, and Cornell extension guides; crop coefficients from FAO-56 Table 12 (stone fruit).
+notes: European plum. Many are self-fruitful but bear more with a second European variety nearby. Japanese plums (zones 5 to 9) need a Japanese or American plum to pollinate them, as European plum pollen does not work. Poor in wet or heavy soil. Values from Utah State, Alabama, New Hampshire, and Cornell extension guides; crop coefficients from López-Urrea et al. (2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]

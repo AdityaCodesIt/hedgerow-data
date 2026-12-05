@@ -100,7 +100,7 @@
     },
     "rootstocks": {
       "type": "object",
-      "description": "Trees only: size and spacing by rootstock, which sets a tree's final size more than its variety does. spacingCm stays the default for an unknown rootstock (use the semi-dwarf values).",
+      "description": "Trees only: size and spacing by rootstock, which sets a tree's final size more than its variety does. spacingCm and cropCoefficients stay the default for an unknown rootstock (use the semi-dwarf values).",
       "additionalProperties": false,
       "minProperties": 1,
       "properties": {
@@ -182,7 +182,7 @@
     },
     "cropCoefficients": {
       "type": "object",
-      "description": "Crop coefficients (Kc) for watering by water balance: the crop uses reference evapotranspiration (ET0) times Kc. Values follow FAO Irrigation and Drainage Paper 56, Table 12 (Kc) and Table 11 (stage lengths).",
+      "description": "Crop coefficients (Kc) for watering by water balance: the crop uses reference evapotranspiration (ET0) times Kc. Values follow FAO Irrigation and Drainage Paper 56, Table 12 (Kc) and Table 11 (stage lengths), or the Irrigation Science reviews that update it for fruit crops (Paredes et al. 2024; López-Urrea et al. 2024).",
       "additionalProperties": false,
       "required": ["initial", "mid", "end"],
       "properties": {
@@ -356,6 +356,9 @@
       "properties": {
         "spacingCm": {
           "$ref": "#/properties/spacingCm"
+        },
+        "cropCoefficients": {
+          "$ref": "#/properties/cropCoefficients"
         },
         "heightM": {
           "type": "object",

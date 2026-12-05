@@ -71,9 +71,9 @@ rootstocks:
         notes: Vigorous and tolerates heavy, wet soil; suits Asian pears, but is less winter hardy than other pear rootstocks. Sources differ on its fire blight tolerance.
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
-  initial: 0.45
-  mid: 0.95
-  end: 0.7
+  initial: 0.4
+  mid: 0.75
+  end: 0.5
   stageDays: { initial: 20, development: 70, mid: 90, late: 30 }
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
@@ -89,7 +89,7 @@ varieties:
   - id: pear-seckel
     name: Seckel
     notes: The one pear Cornell does not call very prone to fire blight.
-notes: Needs a second variety nearby for pollination. Pick European pears mature but still firm and let them ripen indoors; tree-ripened pears turn gritty at the core. Starts fruiting in three to six years. All but Seckel are very prone to fire blight, so avoid wet, very acid, or overfed soil. Varieties from Cornell.
+notes: Needs a second variety nearby for pollination. Pick European pears mature but still firm and let them ripen indoors; tree-ripened pears turn gritty at the core. Starts fruiting in three to six years. All but Seckel are very prone to fire blight, so avoid wet, very acid, or overfed soil. Varieties from Cornell. Crop coefficients from López-Urrea et al. (2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]

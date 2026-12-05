@@ -29,8 +29,8 @@ rootstocks:
 soilPh: { min: 6.0, max: 6.5 }
 cropCoefficients:
   initial: 0.45
-  mid: 0.9
-  end: 0.65
+  mid: 0.95
+  end: 0.6
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
 varieties:
@@ -52,7 +52,7 @@ varieties:
   - id: nectarine-nectacrest
     name: Nectacrest
     notes: White flesh.
-notes: A smooth-skinned peach, grown the same way; self-fruitful. Like peach it blooms early, so spring frost can take the crop, and it is prone to brown rot and blight. Prune every year to an open centre, in late spring when the next few days will be dry and above 16 °C, as canker enters fresh cuts in cool weather. Values from Oregon State, Alabama, Penn State, and Cornell extension guides; crop coefficients from FAO-56 Table 12 (stone fruit).
+notes: A smooth-skinned peach, grown the same way; self-fruitful. Like peach it blooms early, so spring frost can take the crop, and it is prone to brown rot and blight. Prune every year to an open centre, in late spring when the next few days will be dry and above 16 °C, as canker enters fresh cuts in cool weather. Values from Oregon State, Alabama, Penn State, and Cornell extension guides; crop coefficients from López-Urrea et al. (2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]

@@ -43,6 +43,12 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Improvements
 
+- **Crop coefficients by rootstock:** a rootstock class may now give its
+  own `cropCoefficients`, with the crop's values as the default for an
+  unknown rootstock. Peach and sweet cherry have them for dwarf, semi-dwarf,
+  and standard trees. Apple, pear, apricot, plum, nectarine, almond,
+  blueberry, and blackberry take updated values for garden spacing. All come
+  from López-Urrea et al. (2024).
 - **Winter vegetables from Oregon State's _Winter Vegetable Production_
   (PNW 548):** soil pH for arugula, radicchio, and fava bean; higher minimum
   soil pH for garlic, broccoli, cabbage, cauliflower, and Brussels sprouts;

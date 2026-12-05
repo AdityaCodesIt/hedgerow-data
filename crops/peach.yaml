@@ -18,10 +18,12 @@ spacingCm:
 rootstocks:
   dwarf:
     spacingCm: { inRow: 300, betweenRows: 450 }
+    cropCoefficients: { initial: 0.45, mid: 1.05, end: 0.7 }
     heightM: { min: 2, max: 3.5 }
     yearsToFruit: { min: 2, max: 3 }
   semiDwarf:
     spacingCm: { inRow: 450, betweenRows: 550 }
+    cropCoefficients: { initial: 0.45, mid: 0.95, end: 0.6 }
     heightM: { min: 3.5, max: 5 }
     yearsToFruit: { min: 3, max: 4 }
     named:
@@ -31,6 +33,7 @@ rootstocks:
         notes: Semi-dwarf, about 40 to 75 percent the size of trees on Guardian depending on site; resists peach tree short life and Armillaria root rot.
   standard:
     spacingCm: { inRow: 600, betweenRows: 750 }
+    cropCoefficients: { initial: 0.35, mid: 0.8, end: 0.5 }
     heightM: { min: 5, max: 7 }
     yearsToFruit: { min: 3, max: 5 }
     named:
@@ -56,8 +59,8 @@ rootstocks:
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.45
-  mid: 0.9
-  end: 0.65
+  mid: 0.95
+  end: 0.6
   stageDays: { initial: 20, development: 70, mid: 90, late: 30 }
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
@@ -88,7 +91,7 @@ varieties:
   - id: peach-eden
     name: Eden
     notes: White flesh; the latest of Cornell's white picks.
-notes: Self-fertile, so one tree is enough. It blooms early, and a late spring frost can take the crop even where the tree itself is hardy; plant on a slope rather than in a frost pocket. Flower buds die near -26 °C, so crops are reliable only in zone 6 and warmer. Fruits on last year's wood, so prune hard every year to an open centre, in late spring when the next few days will be dry and above 16 °C. Varieties from Cornell.
+notes: Self-fertile, so one tree is enough. It blooms early, and a late spring frost can take the crop even where the tree itself is hardy; plant on a slope rather than in a frost pocket. Flower buds die near -26 °C, so crops are reliable only in zone 6 and warmer. Fruits on last year's wood, so prune hard every year to an open centre, in late spring when the next few days will be dry and above 16 °C. Varieties from Cornell. Crop coefficients by rootstock from López-Urrea et al. (2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]
