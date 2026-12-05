@@ -20,11 +20,12 @@ cropCoefficients:
   initial: 0.35
   mid: 0.85
   end: 0.5
+soilPh: { min: 7.0, max: 7.5 }
 windows:
   indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
   directSow: { frost: last, weeksEarliest: -5, weeksLatest: 0 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
-notes: German (annual) chamomile, picked for tea as the flowers open fully. Seed needs light to germinate, so press it onto the surface. Thrives in poor, well-drained soil and self-sows freely. Values from Wisconsin, University of California, and Texas A&M guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+notes: German (annual) chamomile, picked for tea as the flowers open fully. Seed needs light to germinate, so press it onto the surface. Thrives in sandy, well-drained soil that is neutral to slightly alkaline, and self-sows freely. Values from Wisconsin, University of California, Texas A&M, and Virginia Tech guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
 sources:
   - source: wikidata
     fields: [scientificName, family]
