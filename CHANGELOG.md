@@ -27,8 +27,8 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   as no extension guide gives one, and its `notes` say so.
 - **Eight more crops:** globe artichoke, sunflower, dandelion, purple
   coneflower (echinacea), lemon verbena, ginger, turmeric, and miner's
-  lettuce, with
-  three new families, Verbenaceae, Zingiberaceae, and Montiaceae. Values
+  lettuce, with three new families, Verbenaceae, Zingiberaceae, and
+  Montiaceae. Values
   from Cornell, Utah State, Arizona, Minnesota, Georgia, Clemson, Penn State,
   Illinois, NC State, Virginia Tech, and Wisconsin extension guides and
   SARE's Northeast crop production manual. Dandelion's sowing times,
@@ -43,6 +43,8 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Improvements
 
+- **Haskap's soil pH:** 5.0 to 7.0, from a University of Saskatchewan
+  trial; it tolerates alkaline soil to about pH 8 (#59).
 - Every file states its licence and copyright holder in a machine-readable
   way ([REUSE](https://reuse.software), `REUSE.toml` and `LICENSES/`), checked
   in CI: CC0 throughout, and icons from OpenFarm's open-crop-icons credited
