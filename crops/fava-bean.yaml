@@ -12,16 +12,24 @@ sun: full
 water: moderate
 feeding: light
 spacingCm:
-  inRow: 25
+  inRow: 15
   betweenRows: 60
 sowingDepthCm: 2.5
+soilPh: { min: 5.8, max: 7.0 }
 cropCoefficients:
   initial: 0.5
   mid: 1.15
   end: 1.1
 windows:
   directSow: { frost: last, weeksEarliest: -6, weeksLatest: -2 }
-notes: Broad bean, a cool-season crop grown like peas rather than like warm-season beans; plants take frost down to about -7 to -9 °C and grow 60 to 120 cm tall. The guides say to sow in early spring as soon as the soil can be worked, so the window here is pea's. Where winters are mild it is also sown in fall to overwinter. Values from Oregon State and University of California guides; crop coefficients from FAO-56 Table 12 (fresh faba bean).
+varieties:
+  - id: fava-bean-broad-windsor
+    name: Broad Windsor
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: fava-bean-sweet-lorane
+    name: Sweet Lorane
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+notes: Broad bean, a cool-season crop grown like peas rather than like warm-season beans; plants take frost down to about -7 to -9 °C and grow 60 to 120 cm tall. Sow in early spring as soon as the soil can be worked; the window is pea's. Where winters are mild, sow in early fall so plants enter winter small, with six leaves or fewer, as small plants are hardier. Inoculate the seed. Values from Oregon State and University of California guides; crop coefficients from FAO-56 Table 12 (fresh faba bean).
 sources:
   - source: wikidata
     fields: [scientificName, family]

@@ -25,6 +25,22 @@ windows:
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 0 }
   fallSow: { frost: first, weeksEarliest: -13, weeksLatest: -10 }
 daysToMaturity: { min: 60, max: 80 }
+varieties:
+  - id: collards-bulldog
+    name: Bulldog
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: collards-champion
+    name: Champion
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: collards-flash
+    name: Flash
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: collards-hi-crop
+    name: Hi-crop
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: collards-vates
+    name: Vates
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: Seed comes up slowly in cold spring soil, so start spring plants indoors and sow in place in late summer for fall. Pick the lower leaves and the plant keeps growing; it stands through frost and light freezes. Values from Clemson and Penn State extension guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
 sources:
   - source: wikidata

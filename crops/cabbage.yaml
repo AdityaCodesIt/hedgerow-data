@@ -18,7 +18,7 @@ sowingDepthCm: 1
 germinationDays: { min: 5, max: 10 }
 temperatureC: { min: 4, optimal: 18, max: 24 }
 minSoilTemperatureC: 7
-soilPh: { min: 6.0, max: 7.5 }
+soilPh: { min: 6.3, max: 7.5 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
@@ -32,7 +32,28 @@ varieties:
   - id: cabbage-golden-acre
     name: Golden Acre
     daysToMaturity: { min: 60, max: 65 }
-notes: Water evenly; heads split after a dry spell followed by heavy rain. Harvest when heads feel firm.
+  - id: cabbage-deadon
+    name: Deadon
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: cabbage-january-king
+    name: January King
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: cabbage-marabel
+    name: Marabel
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: cabbage-ruby-perfection
+    name: Ruby Perfection
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: cabbage-wirosa
+    name: Wirosa
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: cabbage-mammoth-red-rock
+    name: Mammoth Red Rock
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: cabbage-ruby-ball-improved
+    name: Ruby Ball Improved
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+notes: Water evenly; heads split after a dry spell followed by heavy rain. Harvest when heads feel firm. Keep soil at pH 6.3 or above, and lime it above pH 7 where clubroot is in the soil (Oregon State).
 sources:
   - source: wikidata
     fields: [scientificName, family]

@@ -31,6 +31,21 @@ daysToMaturity: { min: 60, max: 90 }
 varieties:
   - id: parsley-giant-of-italy
     name: Giant of Italy
+  - id: parsley-deep-green
+    name: Deep Green
+    notes: A winter variety for west of the Cascades, from Oregon State's list. Curly.
+  - id: parsley-forest-green
+    name: Forest Green
+    notes: A winter variety for west of the Cascades, from Oregon State's list. Curly.
+  - id: parsley-moss-curled
+    name: Moss Curled
+    notes: A winter variety for west of the Cascades, from Oregon State's list. Curly.
+  - id: parsley-deep-green-italian
+    name: Deep Green Italian
+    notes: A winter variety for west of the Cascades, from Oregon State's list. Flat-leaved.
+  - id: parsley-plain-italian-dark-green
+    name: Plain Italian Dark Green
+    notes: A winter variety for west of the Cascades, from Oregon State's list. Flat-leaved.
 notes: Very slow to germinate; soaking seed overnight helps. Grows in part shade. It flowers and turns bitter in its second year, so most gardeners sow it fresh each year. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
 sources:
   - source: wikidata

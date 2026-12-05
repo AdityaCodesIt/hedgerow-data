@@ -18,7 +18,7 @@ sowingDepthCm: 1
 germinationDays: { min: 5, max: 10 }
 temperatureC: { min: 4, optimal: 18, max: 24 }
 minSoilTemperatureC: 7
-soilPh: { min: 6.0, max: 7.0 }
+soilPh: { min: 6.3, max: 7.0 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
@@ -32,7 +32,34 @@ varieties:
   - id: broccoli-waltham-29
     name: Waltham 29
     daysToMaturity: { min: 70, max: 80 }
-notes: Cut the main head while the buds are tight, before they show yellow; side shoots follow for weeks. Hot weather makes heads loose and quick to flower.
+  - id: broccoli-rudolph
+    name: Rudolph
+    notes: An early sprouting broccoli for overwintering; ready before Mendocino in Oregon State trials.
+  - id: broccoli-red-blaze
+    name: Red Blaze
+    notes: An early sprouting broccoli for overwintering; ready before Mendocino in Oregon State trials.
+  - id: broccoli-rioja
+    name: Rioja
+    notes: An early sprouting broccoli for overwintering; ready before Mendocino in Oregon State trials.
+  - id: broccoli-mendocino
+    name: Mendocino
+    notes: A later sprouting broccoli for overwintering in Oregon State trials.
+  - id: broccoli-red-arrow
+    name: Red Arrow
+    notes: A later sprouting broccoli for overwintering in Oregon State trials.
+  - id: broccoli-purple-reign
+    name: Purple Reign
+    notes: A later sprouting broccoli for overwintering in Oregon State trials.
+  - id: broccoli-red-fire
+    name: Red Fire
+    notes: A later sprouting broccoli for overwintering in Oregon State trials.
+  - id: broccoli-bonarda
+    name: Bonarda
+    notes: A later sprouting broccoli for overwintering in Oregon State trials.
+  - id: broccoli-burgundy
+    name: Burgundy
+    notes: A sprouting broccoli for overwintering west of the Cascades, from Oregon State's list.
+notes: Cut the main head while the buds are tight, before they show yellow; side shoots follow for weeks. Hot weather makes heads loose and quick to flower. Keep soil at pH 6.3 or above, and lime it above pH 7 where clubroot is in the soil (Oregon State).
 sources:
   - source: wikidata
     fields: [scientificName, family]

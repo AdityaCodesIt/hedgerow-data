@@ -23,7 +23,7 @@ cropCoefficients:
 windows:
   directSow: { frost: last, weeksEarliest: -2, weeksLatest: 4 }
 daysToMaturity: { min: 120, max: 120 }
-notes: Scorzonera, a long black-skinned root grown like salsify. Needs deep, loose soil worked 45 to 60 cm down for straight roots, and even moisture. The guide says to sow as soon as the soil can be worked, so the window is that of salsify. Values from Utah State extension. Crop coefficients are FAO-56 Table 12's root and tuber group values.
+notes: Scorzonera, a long black-skinned root grown like salsify. Needs deep, loose soil worked 45 to 60 cm down for straight roots, and even moisture. The guide says to sow as soon as the soil can be worked, so the window is that of salsify. Values from Utah State extension. Crop coefficients are FAO-56 Table 12's root and tuber group values. Unlike salsify it is a perennial, though grown like salsify (Oregon State).
 sources:
   - source: wikidata
     fields: [scientificName, family]

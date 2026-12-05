@@ -34,6 +34,39 @@ varieties:
   - id: lettuce-buttercrunch
     name: Buttercrunch
     daysToMaturity: { min: 55, max: 65 }
+  - id: lettuce-cardinale
+    name: Cardinale
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: lettuce-merveille-de-quatre-saisons
+    name: Merveille de Quatre Saisons
+    notes: A winter variety for west of the Cascades, from Oregon State's list. Also sold as Continuity.
+  - id: lettuce-flashy-trouts-back
+    name: Flashy Trout's Back
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: lettuce-hungarian-winter-pink
+    name: Hungarian Winter Pink
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: lettuce-jadeite
+    name: Jadeite
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: lettuce-new-red-fire
+    name: New Red Fire
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: lettuce-red-tinged-winter
+    name: Red-Tinged Winter
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: lettuce-romaine-dark-green
+    name: Romaine Dark Green
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: lettuce-top-gun
+    name: Top Gun
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: lettuce-victoria
+    name: Victoria
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: lettuce-winter-density
+    name: Winter Density
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: A cool-season crop that bolts in summer heat. Sow small batches every two to three weeks; part shade helps in hot climates. Seed needs light to germinate, so cover it only lightly.
 sources:
   - source: wikidata

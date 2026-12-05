@@ -26,6 +26,28 @@ windows:
   directSow: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
   fallSow: { frost: first, weeksEarliest: -9, weeksLatest: -8 }
 daysToMaturity: { min: 50, max: 80 }
+varieties:
+  - id: turnip-gilfeather
+    name: Gilfeather
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: turnip-hakurei
+    name: Hakurei
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: turnip-just-right
+    name: Just Right
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: turnip-purple-prince
+    name: Purple Prince
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: turnip-tokyo-cross
+    name: Tokyo Cross
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: turnip-purple-top-white-globe
+    name: Purple Top White Globe
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: turnip-white-egg
+    name: White Egg
+    notes: Small and thick-skinned; can be eaten raw when picked small.
 notes: Always sown in place. Pull roots at 5 to 7 cm across; the leaves are good as greens at any size, though picking many slows the root. Tastes best when it grows fast in cool weather; even moisture keeps roots from cracking or turning bitter. Values from Utah State, Clemson, Colorado State, and Penn State extension guides; crop coefficients from FAO-56 Table 12.
 sources:
   - source: wikidata

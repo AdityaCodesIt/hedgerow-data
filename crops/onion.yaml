@@ -29,6 +29,19 @@ windows:
   directSow: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
 daysToMaturity: { min: 90, max: 120 }
+varieties:
+  - id: onion-bianco-di-maggio
+    name: Bianco di Maggio
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: onion-desert-sunrise
+    name: Desert Sunrise
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: onion-red-rock
+    name: Red Rock
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: onion-walla-walla
+    name: Walla Walla
+    notes: Sown in late summer to overwinter west of the Cascades; plants should go into winter only about pencil-thick, or they bolt.
 notes: Bulbs form in response to day length, so choose a type for your latitude. Short-day onions suit mild-winter regions; long-day onions suit the north. Direct sowing here means planting sets (small bulbs), 2–3 cm deep.
 sources:
   - source: wikidata

@@ -31,6 +31,54 @@ varieties:
   - id: leek-american-flag
     name: American Flag
     daysToMaturity: { min: 100, max: 120 }
+  - id: leek-bandit
+    name: Bandit
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: leek-belton
+    name: Belton
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: leek-blue-solaize
+    name: Blue Solaize
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: leek-curling
+    name: Curling
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: leek-giant-musselburg
+    name: Giant Musselburg
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: leek-gladius
+    name: Gladius
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: leek-king-richard
+    name: King Richard
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: leek-king-sieg
+    name: King Sieg
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: leek-lexton
+    name: Lexton
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: leek-liege
+    name: Liege
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: leek-mechelen
+    name: Mechelen
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: leek-megaton
+    name: Megaton
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: leek-pancho
+    name: Pancho
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: leek-siegfried-frost
+    name: Siegfried Frost
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: leek-tadorna
+    name: Tadorna
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: leek-verdonnet
+    name: Verdonnet
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: Plant seedlings deep, or mound soil around the stems as they grow, to get long white shanks. Stands in the ground through frost for a late harvest. Crop coefficients are FAO-56 Table 12's small-vegetable group values; FAO-56 does not list leek.
 sources:
   - source: wikidata

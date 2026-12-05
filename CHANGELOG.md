@@ -43,6 +43,16 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Improvements
 
+- **Winter vegetables from Oregon State's _Winter Vegetable Production_
+  (PNW 548):** soil pH for arugula, radicchio, and fava bean; higher minimum
+  soil pH for garlic, broccoli, cabbage, cauliflower, and Brussels sprouts;
+  closer spacing for fava bean and salsify; fall sowing for fava bean in its
+  notes; and about 170 varieties popular for winter growing west of the
+  Cascades, across 29 crops.
+- **Pawpaw and fig:** pawpaw takes full sun, wider rows, 16 more varieties,
+  and three pests (Japanese beetle, brown marmorated stink bug, spotted wing
+  drosophila), from Alabama Extension's _Pawpaw Production Guide_. Fig gets
+  crop coefficients from Paredes et al. (2024).
 - **A horseradish icon** in `icons/library/`, drawn to the style guide, so
   horseradish can join the catalog when its values have a source.
 - **Hazelnut, from the Upper Midwest Hazelnut Development Initiative's guides
