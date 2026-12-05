@@ -49,6 +49,19 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Improvements
 
+- **Crop coefficients for every crop.** The 16 that had none now have them
+  (#101):
+  - artichoke from FAO-56 and Pereira et al. (2021);
+  - a close relative's for garlic chives (chives), lovage (celery), marjoram
+    (oregano), sage (rosemary), dandelion (endive), echinacea (yarrow), and
+    quince (pear);
+  - crops grown the same way for mulberry (stone fruit at its density),
+    serviceberry (highbush blueberry), and edamame (green beans);
+  - FAO-56's small-vegetable values as a general guideline for miner's
+    lettuce, watercress, comfrey, lemongrass, and lemon verbena.
+
+  Each crop's `notes` say where its values come from.
+
 - **Crop coefficients for the last crops without them on #59:**
   - pawpaw takes cherimoya's, a relative, as none are published for pawpaw;
   - French marigold's come from a field trial in Brazil;

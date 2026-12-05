@@ -17,10 +17,14 @@ spacingCm:
 sowingDepthCm: 2.5
 minSoilTemperatureC: 16
 soilPh: { min: 5.8, max: 6.8 }
+cropCoefficients:
+  initial: 0.5
+  mid: 1.05
+  end: 0.9
 windows:
   directSow: { frost: last, weeksEarliest: 3, weeksLatest: 7 }
 daysToMaturity: { min: 70, max: 90 }
-notes: Vegetable soybean, picked while the pods are plump and still green. Bushes stand 35 to 60 cm and need no support. Plants flower as days shorten, so sowing one variety again later does not spread the harvest; sow early and late varieties together instead. Values from Utah State and Penn State extension guides.
+notes: Vegetable soybean, picked while the pods are plump and still green. Bushes stand 35 to 60 cm and need no support. Plants flower as days shorten, so sowing one variety again later does not spread the harvest; sow early and late varieties together instead. Values from Utah State and Penn State extension guides. Crop coefficients are FAO-56's green bean values, as both are picked green.
 sources:
   - source: wikidata
     fields: [scientificName, family]

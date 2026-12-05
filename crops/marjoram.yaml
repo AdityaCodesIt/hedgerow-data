@@ -14,10 +14,14 @@ feeding: light
 spacingCm:
   inRow: 25
   betweenRows: 30
+cropCoefficients:
+  initial: 0.4
+  mid: 0.9
+  end: 0.8
 windows:
   indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
-notes: Milder than oregano. A tender perennial grown as an annual outside mild winters; it grows 15 to 30 cm tall and does well in pots. Values from Clemson, Missouri, and Texas A&M extension guides.
+notes: Milder than oregano. A tender perennial grown as an annual outside mild winters; it grows 15 to 30 cm tall and does well in pots. Values from Clemson, Missouri, and Texas A&M extension guides. Crop coefficients are oregano's, the same genus (Pereira et al. 2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]
