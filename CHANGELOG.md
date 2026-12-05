@@ -21,8 +21,9 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
-- **Seven more crops:** globe artichoke, sunflower, dandelion, purple
-  coneflower (echinacea), lemon verbena, ginger, and miner's lettuce, with
+- **Eight more crops:** globe artichoke, sunflower, dandelion, purple
+  coneflower (echinacea), lemon verbena, ginger, turmeric, and miner's
+  lettuce, with
   three new families, Verbenaceae, Zingiberaceae, and Montiaceae. Values
   from Cornell, Utah State, Arizona, Minnesota, Georgia, Clemson, Penn State,
   Illinois, NC State, Virginia Tech, and Wisconsin extension guides and
