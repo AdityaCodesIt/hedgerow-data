@@ -43,6 +43,14 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Improvements
 
+- **Herbs from UNH's _The Herb Garden_ and Virginia Tech's _Herb Culture and
+  Use_:** soil pH for chamomile (7.0 to 7.5) and, from Virginia Tech's range
+  for most herbs (6.3 to 6.8), for lemon balm, sage, echinacea, garlic
+  chives, lovage, and lemon verbena. Lovage gets a late-summer sowing window
+  (10 to 6 weeks before the first frost). Lemon verbena is spaced 90 cm (was
+  40, from a garden-supplier guide). Basil gets the variety Spicy Globe, and
+  the notes for mint, sage, thyme, chives, lemon balm, and lovage say how
+  often to divide or replace plants (#59).
 - **Haskap's soil pH:** 5.0 to 7.0, from a University of Saskatchewan
   trial; it tolerates alkaline soil to about pH 8 (#59).
 - **Almond:** a heavy feeder, bearing 3 to 6 years after planting (was 3 to

@@ -15,9 +15,11 @@ feeding: moderate
 spacingCm:
   inRow: 75
   betweenRows: 75
+soilPh: { min: 6.3, max: 6.8 }
 windows:
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 1 }
-notes: A tall celery-flavored perennial, 90 to 120 cm, for rich, fairly moist soil; light shade helps in hot summers. Seed is sown in late summer, and young plants or divisions are set out in early spring; the window is that of chives, since the guides give no frost-anchored date. Zones come from seed-company guides (Johnny's Seeds), as extension guides give none. Values from Maryland, Illinois, and Missouri extension guides.
+  fallSow: { frost: first, weeksEarliest: -10, weeksLatest: -6 }
+notes: A tall celery-flavored perennial, 90 to 120 cm, for rich, fairly moist soil; light shade helps in hot summers. Sow seed in late summer, written here as 10 to 6 weeks before the first frost; set out young plants or divisions in early spring. Divide clumps every 2 to 4 years, and cut off flowers for bushier growth. Zones from Johnny's Seeds, as extension guides give none. Values from Maryland, Illinois, Missouri, UNH, and Virginia Tech guides; soil pH is Virginia Tech's range for most herbs.
 sources:
   - source: wikidata
     fields: [scientificName, family]

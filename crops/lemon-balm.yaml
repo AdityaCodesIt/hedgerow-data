@@ -19,10 +19,11 @@ cropCoefficients:
   initial: 0.6
   mid: 1.05
   end: 1.0
+soilPh: { min: 6.3, max: 6.8 }
 windows:
   indoorStart: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
-notes: A lemon-scented mint relative that forms large clumps and grows in sun or part shade. It self-sows freely, so cut off the flowers; cutting hard after flowering also brings fresh leaves. Seed is slow to germinate. Values from Wisconsin and Clemson extension guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+notes: A lemon-scented mint relative that forms large clumps and grows in sun or part shade. It self-sows freely, so cut off the flowers; cutting hard after flowering also brings fresh leaves. Divide clumps every 2 to 4 years. Seed is slow to germinate. Values from Wisconsin, Clemson, New Hampshire, and Virginia Tech guides; soil pH is Virginia Tech's range for most herbs. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
 sources:
   - source: wikidata
     fields: [scientificName, family]
