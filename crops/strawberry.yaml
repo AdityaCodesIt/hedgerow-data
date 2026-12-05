@@ -18,7 +18,7 @@ spacingCm:
 soilPh: { min: 5.5, max: 6.5 }
 cropCoefficients:
   initial: 0.4
-  mid: 0.85
+  mid: 0.8
   end: 0.75
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
@@ -49,7 +49,7 @@ varieties:
   - id: strawberry-seascape
     name: Seascape
     notes: Day-neutral; the largest berries and the most productive of Cornell's day-neutral picks.
-notes: Planted as bare-root crowns, with the crown level with the soil. June-bearing types fruit from the second season; remove their first-year flowers. Day-neutral types such as Albion fruit through summer from the first year. Replant every three or four years. Hardy to zone 3 if covered with straw when nights near -7 °C. Avoid beds where tomatoes, potatoes, peppers, eggplants, or strawberries grew lately, as they carry verticillium wilt. Varieties from Cornell.
+notes: Plant bare-root crowns level with the soil. June-bearing types fruit from the second season; remove their first-year flowers. Day-neutral types such as Albion fruit through summer from the first year. Replant every three or four years. Hardy to zone 3 if covered with straw when nights near -7 °C. Avoid beds that grew tomatoes, potatoes, peppers, eggplants, or strawberries lately (verticillium wilt). Varieties from Cornell. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 sources:
   - source: wikidata
     fields: [scientificName, family]

@@ -21,8 +21,8 @@ minSoilTemperatureC: 16
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.6
-  mid: 1.15
-  end: 0.8
+  mid: 1.1
+  end: 1.0
   stageDays: { initial: 35, development: 40, mid: 50, late: 30 }
 windows:
   indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
@@ -33,7 +33,7 @@ varieties:
     name: Cherry
     daysToMaturity: { min: 55, max: 65 }
     spacingCm: { inRow: 45 }
-notes: Frost kills it. Wait until nights stay above 10 °C before planting out.
+notes: Frost kills it. Wait until nights stay above 10 °C before planting out. Crop coefficients from FAO-56, updated by Pereira et al. (2021), for fresh-market tomatoes.
 sources:
   - source: wikidata
     fields: [scientificName, family]

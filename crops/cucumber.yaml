@@ -21,8 +21,8 @@ minSoilTemperatureC: 16
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.6
-  mid: 1.0
-  end: 0.75
+  mid: 1.05
+  end: 0.8
   stageDays: { initial: 20, development: 30, mid: 40, late: 15 }
 windows:
   indoorStart: { frost: last, weeksEarliest: -4, weeksLatest: -3 }
@@ -33,7 +33,7 @@ varieties:
   - id: cucumber-marketmore-76
     name: Marketmore 76
     daysToMaturity: { min: 60, max: 70 }
-notes: Spacing assumes plants grown up a trellis; allow about twice as much in-row space when they sprawl. Dislikes root disturbance, so start indoors in individual pots.
+notes: Spacing assumes plants grown up a trellis; allow about twice as much in-row space when they sprawl. Dislikes root disturbance, so start indoors in individual pots. Crop coefficients from FAO-56, updated by Pereira et al. (2021), for fresh-market cucumbers.
 sources:
   - source: wikidata
     fields: [scientificName, family]

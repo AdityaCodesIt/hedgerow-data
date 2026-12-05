@@ -22,7 +22,7 @@ soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.5
   mid: 1.05
-  end: 0.75
+  end: 0.85
   stageDays: { initial: 25, development: 35, mid: 40, late: 20 }
 windows:
   indoorStart: { frost: last, weeksEarliest: -4, weeksLatest: -3 }
@@ -33,7 +33,7 @@ varieties:
   - id: melon-hales-best-jumbo
     name: "Hale's Best Jumbo"
     daysToMaturity: { min: 80, max: 90 }
-notes: Includes cantaloupe and honeydew. Needs a long, hot season; black plastic mulch helps in cool areas. Water less as fruit ripens for sweeter melons; cantaloupes are ripe when they slip from the vine.
+notes: Includes cantaloupe and honeydew. Needs a long, hot season; black plastic mulch helps in cool areas. Water less as fruit ripens for sweeter melons; cantaloupes are ripe when they slip from the vine. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 sources:
   - source: wikidata
     fields: [scientificName, family]

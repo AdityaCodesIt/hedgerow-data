@@ -21,7 +21,7 @@ minSoilTemperatureC: 16
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.5
-  mid: 0.95
+  mid: 1.0
   end: 0.75
   stageDays: { initial: 25, development: 35, mid: 25, late: 15 }
 windows:
@@ -33,7 +33,7 @@ varieties:
   - id: summer-squash-black-beauty
     name: Black Beauty
     daysToMaturity: { min: 50, max: 60 }
-notes: Bush-type plants, including zucchini. Pick fruit young and often; one or two plants feed most households.
+notes: Bush-type plants, including zucchini. Pick fruit young and often; one or two plants feed most households. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 sources:
   - source: wikidata
     fields: [scientificName, family]

@@ -21,8 +21,8 @@ minSoilTemperatureC: 7
 soilPh: { min: 6.3, max: 7.0 }
 cropCoefficients:
   initial: 0.7
-  mid: 1.05
-  end: 0.95
+  mid: 1.1
+  end: 1.1
   stageDays: { initial: 35, development: 45, mid: 40, late: 15 }
 windows:
   indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
@@ -59,7 +59,7 @@ varieties:
   - id: broccoli-burgundy
     name: Burgundy
     notes: A sprouting broccoli for overwintering west of the Cascades, from Oregon State's list.
-notes: Cut the main head while the buds are tight, before they show yellow; side shoots follow for weeks. Hot weather makes heads loose and quick to flower. Keep soil at pH 6.3 or above, and lime it above pH 7 where clubroot is in the soil (Oregon State).
+notes: Cut the main head while the buds are tight, before they show yellow; side shoots follow for weeks. Hot weather makes heads loose and quick to flower. Keep soil at pH 6.3 or above, and lime it above pH 7 where clubroot is in the soil (Oregon State). Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 sources:
   - source: wikidata
     fields: [scientificName, family]

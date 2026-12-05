@@ -19,8 +19,8 @@ minSoilTemperatureC: 18
 soilPh: { min: 5.5, max: 6.5 }
 cropCoefficients:
   initial: 0.5
-  mid: 1.15
-  end: 0.65
+  mid: 1.1
+  end: 0.6
   stageDays: { initial: 20, development: 30, mid: 60, late: 40 }
 windows:
   indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
@@ -30,7 +30,7 @@ varieties:
   - id: sweet-potato-beauregard
     name: Beauregard
     daysToMaturity: { min: 90, max: 100 }
-notes: Grown from slips (rooted sprouts) rather than seed; indoor start here means sprouting slips from a stored root. Needs warm soil and a long season. Too much nitrogen gives leaves instead of roots. Cure the roots somewhere warm for a week or two before storing.
+notes: Grown from slips (rooted sprouts) rather than seed; indoor start here means sprouting slips from a stored root. Needs warm soil and a long season. Too much nitrogen gives leaves instead of roots. Cure the roots somewhere warm for a week or two before storing. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 sources:
   - source: wikidata
     fields: [scientificName, family]

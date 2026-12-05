@@ -22,14 +22,14 @@ minSoilTemperatureC: 10
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.7
-  mid: 1.0
-  end: 1.0
+  mid: 1.05
+  end: 0.9
 windows:
   indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
   directSow: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 1 }
 daysToMaturity: { min: 60, max: 90 }
-notes: Cut leaves to a few centimetres above the soil and they regrow all season. Divide clumps about every four years. The flowers are edible too. Crop coefficients are FAO-56 Table 12's green onion values, with the small-vegetable initial value; FAO-56 does not list chives.
+notes: Cut leaves to a few centimetres above the soil and they regrow all season. Divide clumps about every four years. The flowers are edible too. Crop coefficients are green onions' (Pereira et al. 2021), with FAO-56's small-vegetable initial value; no study lists chives.
 sources:
   - source: wikidata
     fields: [scientificName, family]

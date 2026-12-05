@@ -21,8 +21,8 @@ minSoilTemperatureC: 21
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.4
-  mid: 1.0
-  end: 0.75
+  mid: 1.05
+  end: 0.7
   stageDays: { initial: 20, development: 30, mid: 30, late: 30 }
 windows:
   indoorStart: { frost: last, weeksEarliest: -4, weeksLatest: -3 }
@@ -33,7 +33,7 @@ varieties:
   - id: watermelon-sugar-baby
     name: Sugar Baby
     daysToMaturity: { min: 75, max: 80 }
-notes: Needs heat and space; small "icebox" types such as Sugar Baby suit shorter seasons. Ripe when the spot resting on the ground turns creamy yellow and the nearest tendril dries.
+notes: Needs heat and space; small "icebox" types such as Sugar Baby suit shorter seasons. Ripe when the spot resting on the ground turns creamy yellow and the nearest tendril dries. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 sources:
   - source: wikidata
     fields: [scientificName, family]

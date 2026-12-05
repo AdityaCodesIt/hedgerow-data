@@ -19,7 +19,7 @@ sowingDepthCm: 5
 soilPh: { min: 6.5, max: 7.0 }
 cropCoefficients:
   initial: 0.7
-  mid: 1.0
+  mid: 1.05
   end: 0.7
 windows:
   directSow: { frost: first, weeksEarliest: -2, weeksLatest: 4 }
@@ -39,7 +39,7 @@ varieties:
   - id: garlic-premium-northern-white
     name: Premium Northern White
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: Grown from cloves planted in fall, pointed end up, and harvested the next summer when the lower leaves turn brown. Grown as an annual crop. Hardneck types such as Music suit cold winters; softneck types suit mild ones. Oregon State gives pH 6.5 as the minimum.
+notes: Grown from cloves planted in fall, pointed end up, and harvested the next summer when the lower leaves turn brown. Grown as an annual crop. Hardneck types such as Music suit cold winters; softneck types suit mild ones. Oregon State gives pH 6.5 as the minimum. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 sources:
   - source: wikidata
     fields: [scientificName, family]
