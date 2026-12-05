@@ -21,10 +21,14 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
+- **Three more fruit crops:** quince, mulberry, and serviceberry (saskatoon),
+  with drawn icons. Values from Wisconsin, Utah State, NC State, and Florida
+  extension guides and the RHS. Quince's spacing comes from a garden guide,
+  as no extension guide gives one, and its `notes` say so.
 - **Eight more crops:** globe artichoke, sunflower, dandelion, purple
   coneflower (echinacea), lemon verbena, ginger, turmeric, and miner's
-  lettuce, with
-  three new families, Verbenaceae, Zingiberaceae, and Montiaceae. Values
+  lettuce, with three new families, Verbenaceae, Zingiberaceae, and
+  Montiaceae. Values
   from Cornell, Utah State, Arizona, Minnesota, Georgia, Clemson, Penn State,
   Illinois, NC State, Virginia Tech, and Wisconsin extension guides and
   SARE's Northeast crop production manual. Dandelion's sowing times,
@@ -39,6 +43,24 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Improvements
 
+- **Haskap's soil pH:** 5.0 to 7.0, from a University of Saskatchewan
+  trial; it tolerates alkaline soil to about pH 8 (#59).
+- **Almond:** a heavy feeder, bearing 3 to 6 years after planting (was 3 to
+  4), from Utah State; spaced 4.9 by 6.4 m (was 4.6 by 6.1), from UC; soil pH
+  5.8 to 7.0, from a fertilizer maker's guide; and a new variety, Carmel. Its
+  notes add that it is very salt-sensitive and runs short of iron and zinc
+  above pH 7.5, from the Almond Board of California (#59).
+- **Fruit from Cornell's _Guide to Growing Fruit at Home_:** 98 new varieties
+  across 22 fruit crops, the first for nectarine, mulberry, quince, and
+  serviceberry. Red currant and gooseberry are heavy feeders (were moderate).
+  Strawberry is hardy to zone 3 if mulched (was 4). Apricot bears from about
+  year 4, nectarine and plum from about year 5. The notes add pollination,
+  pruning, fire blight, bird, and bearing advice, and say where guides differ
+  on pollination (apricot, quince). Gooseberry's Hinnomaki Red is now spelled
+  Hinnonmäki Red; its id is unchanged (#59).
+- **Serviceberry's soil pH:** 5.5 to 7.0 (was 6.0 to 7.0), from Montana
+  State's _Growing Serviceberries_. Its notes add that it tolerates alkaline
+  soil to pH 8 and builds to a full crop at eight years (#59).
 - Every file states its licence and copyright holder in a machine-readable
   way ([REUSE](https://reuse.software), `REUSE.toml` and `LICENSES/`), checked
   in CI: CC0 throughout, and icons from OpenFarm's open-crop-icons credited

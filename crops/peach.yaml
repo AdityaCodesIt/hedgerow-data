@@ -64,7 +64,31 @@ windows:
 varieties:
   - id: peach-redhaven
     name: Redhaven
-notes: Self-fertile, so one tree is enough. It blooms early, and a late spring frost can take the crop even where the tree itself is hardy; plant on a slope rather than in a frost pocket. Fruits on last year's wood, so prune every year to an open centre.
+  - id: peach-harrow-diamond
+    name: Harrow Diamond
+    notes: Yellow flesh; the earliest to ripen of Cornell's picks.
+  - id: peach-brighton
+    name: Brighton
+    notes: Yellow flesh; ripens just before Redhaven.
+  - id: peach-madison
+    name: Madison
+    notes: Yellow flesh; ripens after Redhaven.
+  - id: peach-canadian-harmony
+    name: Canadian Harmony
+    notes: Yellow flesh; ripens after Madison.
+  - id: peach-cresthaven
+    name: Cresthaven
+    notes: Yellow flesh; the latest of Cornell's yellow picks.
+  - id: peach-surecrop
+    name: Surecrop
+    notes: White flesh; the earliest of Cornell's white picks.
+  - id: peach-raritan-rose
+    name: Raritan Rose
+    notes: White flesh.
+  - id: peach-eden
+    name: Eden
+    notes: White flesh; the latest of Cornell's white picks.
+notes: Self-fertile, so one tree is enough. It blooms early, and a late spring frost can take the crop even where the tree itself is hardy; plant on a slope rather than in a frost pocket. Flower buds die near -26 °C, so crops are reliable only in zone 6 and warmer. Fruits on last year's wood, so prune hard every year to an open centre, in late spring when the next few days will be dry and above 16 °C. Varieties from Cornell.
 sources:
   - source: wikidata
     fields: [scientificName, family]

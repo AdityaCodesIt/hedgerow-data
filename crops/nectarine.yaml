@@ -18,6 +18,7 @@ spacingCm:
 rootstocks:
   standard:
     spacingCm: { inRow: 450, betweenRows: 550 }
+    yearsToFruit: { min: 5, max: 5 }
     named:
       - id: guardian
         name: Guardian
@@ -32,7 +33,26 @@ cropCoefficients:
   end: 0.65
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
-notes: A smooth-skinned peach, grown the same way; self-fruitful. Like peach it blooms early, so spring frost can take the crop, and it is prone to brown rot and blight. Prune every year to an open centre. Values from Oregon State, Alabama, and Penn State extension guides; crop coefficients from FAO-56 Table 12 (stone fruit).
+varieties:
+  - id: nectarine-pocahontas
+    name: Pocahontas
+    notes: Yellow flesh; the earliest to ripen of Cornell's picks.
+  - id: nectarine-mericrest
+    name: Mericrest
+    notes: Yellow flesh; ripens after Pocahontas.
+  - id: nectarine-nectared-4
+    name: Nectared 4
+    notes: Yellow flesh; ripens after Mericrest.
+  - id: nectarine-nectared-6
+    name: Nectared 6
+    notes: Yellow flesh; the latest of Cornell's yellow picks.
+  - id: nectarine-morton
+    name: Morton
+    notes: White flesh; ripens before Nectacrest.
+  - id: nectarine-nectacrest
+    name: Nectacrest
+    notes: White flesh.
+notes: A smooth-skinned peach, grown the same way; self-fruitful. Like peach it blooms early, so spring frost can take the crop, and it is prone to brown rot and blight. Prune every year to an open centre, in late spring when the next few days will be dry and above 16 °C, as canker enters fresh cuts in cool weather. Values from Oregon State, Alabama, Penn State, and Cornell extension guides; crop coefficients from FAO-56 Table 12 (stone fruit).
 sources:
   - source: wikidata
     fields: [scientificName, family]

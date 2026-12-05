@@ -1,0 +1,32 @@
+id: serviceberry
+names:
+  en: Serviceberry
+scientificName: Amelanchier alnifolia
+wikidataId: Q164158
+family: rosaceae
+habit: shrub
+use: fruit
+lifeCycle: perennial
+frostTolerance: hardy
+hardinessZones: { min: 2, max: 7 }
+sun: full
+water: moderate
+feeding: light
+spacingCm:
+  inRow: 180
+  betweenRows: 360
+soilPh: { min: 5.5, max: 7.0 }
+windows:
+  transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+varieties:
+  - id: serviceberry-smoky
+    name: Smoky
+    notes: Among the best flavoured (Cornell).
+  - id: serviceberry-pembina
+    name: Pembina
+    notes: Among the best flavoured (Cornell).
+notes: Also called saskatoon or juneberry. A native shrub, 2 to 3 m tall, with blueberry-like fruit in early summer. Self-fruitful and very cold hardy; tolerates alkaline soil to pH 8. Fruits best in full sun; avoid clay. Bears lightly at two years, well from three to five, fully at eight, for up to 20. Fruit forms on stems 2 to 4 years old, so cut out a third of the old wood each late winter. Drip watering limits leaf spot; net it against birds. Values from Utah State, Wisconsin, Montana, and Cornell.
+sources:
+  - source: wikidata
+    fields: [scientificName, family]
+  - source: hand-curation

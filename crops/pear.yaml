@@ -80,7 +80,16 @@ windows:
 varieties:
   - id: pear-bartlett
     name: Bartlett
-notes: Needs a second variety nearby for pollination. Pick European pears mature but still firm and let them ripen indoors; tree-ripened pears turn gritty at the core. Starts fruiting in three to six years.
+  - id: pear-gorham
+    name: Gorham
+    notes: Recommended by Cornell; ripens after Bartlett.
+  - id: pear-bosc
+    name: Bosc
+    notes: Recommended by Cornell; the latest of its picks. Incompatible with quince rootstock.
+  - id: pear-seckel
+    name: Seckel
+    notes: The one pear Cornell does not call very prone to fire blight.
+notes: Needs a second variety nearby for pollination. Pick European pears mature but still firm and let them ripen indoors; tree-ripened pears turn gritty at the core. Starts fruiting in three to six years. All but Seckel are very prone to fire blight, so avoid wet, very acid, or overfed soil. Varieties from Cornell.
 sources:
   - source: wikidata
     fields: [scientificName, family]

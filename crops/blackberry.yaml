@@ -25,7 +25,16 @@ windows:
 varieties:
   - id: blackberry-triple-crown
     name: Triple Crown
-notes: Canes fruit in their second year, then die back; cut them out after harvest. Thornless trailing types such as Triple Crown need a trellis. Rubus fruticosus names the wider blackberry group; garden blackberries are hybrids within it.
+  - id: blackberry-chester
+    name: Chester
+    notes: Thornless; canes are hurt at about -23 to -26 °C, but it yields well enough to crop after some damage.
+  - id: blackberry-hull
+    name: Hull
+    notes: Thornless; canes are hurt at about -23 to -26 °C.
+  - id: blackberry-black-satin
+    name: Black Satin
+    notes: Thornless; canes are hurt at about -21 to -23 °C.
+notes: Canes fruit in their second year, then die back; cut them out after harvest. Thornless trailing types such as Triple Crown need a trellis, and are only marginally hardy in the Northeast, so give them a sheltered spot. Rubus fruticosus names the wider blackberry group; garden blackberries are hybrids within it. Varieties from Cornell.
 sources:
   - source: wikidata
     fields: [scientificName, family]

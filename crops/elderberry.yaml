@@ -32,7 +32,22 @@ varieties:
   - id: elderberry-york
     name: York
     notes: An older variety with the largest berries of the American kinds; ripens early.
-notes: American elderberry, a large shrub 2 to 2.5 m tall and wide. Only partly self-fruitful, so plant two varieties for good crops. Tolerates some shade but fruits best in full sun; prune every year. In zone 3 it survives but may not ripen. Values from Utah State, Minnesota, and Wisconsin extension guides; crop coefficients from FAO-56 Table 12 (berries, bushes).
+  - id: elderberry-adams-1
+    name: Adams 1
+    notes: Hardy to zone 4; vigorous, with large clusters ripening in early September.
+  - id: elderberry-johns
+    name: Johns
+    notes: Large clusters and berries.
+  - id: elderberry-nova
+    name: Nova
+    notes: Large clusters and berries.
+  - id: elderberry-scotia
+    name: Scotia
+    notes: Large clusters and berries.
+  - id: elderberry-kent
+    name: Kent
+    notes: Large clusters and berries.
+notes: American elderberry, a large shrub 2 to 2.5 m tall and wide. Only partly self-fruitful, so plant two varieties within about 18 m. It flowers in late June, so spring frost seldom takes the crop. Shallow roots, so hoe no deeper than 5 cm. Fruits best in full sun; prune every year. In zone 3 it survives but may not ripen. Values from Utah State, Minnesota, Wisconsin, and Cornell extension guides; crop coefficients from FAO-56 Table 12 (berries, bushes).
 sources:
   - source: wikidata
     fields: [scientificName, family]

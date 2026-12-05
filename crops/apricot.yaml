@@ -18,6 +18,7 @@ spacingCm:
 rootstocks:
   standard:
     spacingCm: { inRow: 550, betweenRows: 670 }
+    yearsToFruit: { min: 4, max: 4 }
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.45
@@ -38,7 +39,16 @@ varieties:
   - id: apricot-moorpark
     name: Moorpark
     notes: An old winter-hardy, later-blooming variety.
-notes: Usually self-fruitful, but crops better with a second variety that blooms at the same time. It blooms very early, so spring frost often takes the crop even in zones where the tree is hardy; choose later-blooming varieties and a slope, not a frost pocket. Poor in wet or heavy soil. Values from Utah State and New Hampshire extension; crop coefficients from FAO-56 Table 12 (stone fruit).
+  - id: apricot-harcot
+    name: Harcot
+    notes: The earliest to ripen of Cornell's picks for the Northeast.
+  - id: apricot-harlayne
+    name: Harlayne
+    notes: Recommended for the Northeast by Cornell; ripens after Harogem.
+  - id: apricot-goldcot
+    name: Goldcot
+    notes: The latest to ripen of Cornell's picks for the Northeast.
+notes: Sources differ on pollination; Cornell says it needs a second variety, others that most are self-fruitful, so plant two that bloom together. It blooms very early, so spring frost often takes the crop even in zones where the tree is hardy; choose later-blooming varieties and a slope, not a frost pocket. Poor in wet or heavy soil. Values from Utah State, New Hampshire, and Cornell extension; crop coefficients from FAO-56 Table 12 (stone fruit).
 sources:
   - source: wikidata
     fields: [scientificName, family]

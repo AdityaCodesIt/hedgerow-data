@@ -29,7 +29,28 @@ varieties:
     name: Marquette
   - id: grape-bluebell
     name: Bluebell
-notes: American and cold-hardy hybrid grapes for eating, juice, and wine; hardiness depends on the variety, from Marquette and Bluebell (zone 3 to 4) to Concord (zone 5). American varieties are the hardiest and most disease resistant; European wine grapes need milder winters. Needs a trellis and pruning every year. Values from Illinois, Minnesota, Oregon State, and Penn State guides and the Fedco Trees catalog (2026); crop coefficients from FAO-56 Table 12 (table grapes).
+  - id: grape-niagara
+    name: Niagara
+    notes: The leading white American grape; less hardy than Concord and somewhat prone to disease.
+  - id: grape-delaware
+    name: Delaware
+    notes: Red, for eating and white wine; ripens two weeks before Concord. The skin cracks, the leaves catch fungal disease, and it needs deep, fertile soil.
+  - id: grape-ontario
+    name: Ontario
+    notes: White; the best early American grape, but less hardy than Concord.
+  - id: grape-cayuga
+    name: Cayuga
+    notes: A white wine hybrid, less prone to powdery mildew and black rot than most.
+  - id: grape-canadice
+    name: Canadice
+    notes: Seedless red; hardy and productive, but the berries are small and bunch rot is common.
+  - id: grape-himrod
+    name: Himrod
+    notes: Seedless white; vigorous, with moderate disease resistance.
+  - id: grape-einset
+    name: Einset
+    notes: Seedless; productive and hardy, and keeps well, though the skin is thick.
+notes: American and cold-hardy hybrid grapes for eating, juice, and wine; hardiness depends on the variety, from Marquette and Bluebell (zone 3 to 4) to Concord (zone 5). European wine grapes need milder winters. Needs full sun, at least 150 frost-free days, a trellis, and hard pruning every winter, removing about 90 percent of the new growth. Values from Illinois, Minnesota, Oregon State, Penn State, and Cornell guides and Fedco Trees (2026); crop coefficients from FAO-56 Table 12 (table grapes).
 sources:
   - source: wikidata
     fields: [scientificName, family]
