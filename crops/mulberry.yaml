@@ -1,0 +1,27 @@
+id: mulberry
+names:
+  en: Mulberry
+scientificName: Morus alba
+wikidataId: Q157307
+family: moraceae
+habit: tree
+use: fruit
+lifeCycle: perennial
+frostTolerance: hardy
+hardinessZones: { min: 4, max: 9 }
+sun: full
+water: moderate
+feeding: light
+spacingCm:
+  inRow: 600
+  betweenRows: 600
+rootstocks:
+  standard:
+    spacingCm: { inRow: 600, betweenRows: 600 }
+windows:
+  transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+notes: A fast-growing tree with sweet berries through early summer. Northern cultivars are white mulberry or white-red crosses; black mulberry tastes best but needs zone 7 or warmer. Left alone, white mulberry reaches 15 m or more and seeds itself, so prune it to size; spacing assumes a pruned tree. Fallen fruit stains, so keep it away from paths and patios. It grows in poor, sandy soil and fruits in three or four years. Values from Wisconsin, NC State, and Florida extension guides.
+sources:
+  - source: wikidata
+    fields: [scientificName, family]
+  - source: hand-curation

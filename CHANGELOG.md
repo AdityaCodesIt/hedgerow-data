@@ -21,6 +21,10 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
+- **Three more fruit crops:** quince, mulberry, and serviceberry (saskatoon),
+  with drawn icons. Values from Wisconsin, Utah State, NC State, and Florida
+  extension guides and the RHS. Quince's spacing comes from a garden guide,
+  as no extension guide gives one, and its `notes` say so.
 - **Eight more crops:** globe artichoke, sunflower, dandelion, purple
   coneflower (echinacea), lemon verbena, ginger, turmeric, and miner's
   lettuce, with

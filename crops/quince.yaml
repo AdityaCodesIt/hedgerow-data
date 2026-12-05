@@ -1,0 +1,27 @@
+id: quince
+names:
+  en: Quince
+scientificName: Cydonia oblonga
+wikidataId: Q43300
+family: rosaceae
+habit: tree
+use: fruit
+lifeCycle: perennial
+frostTolerance: hardy
+hardinessZones: { min: 4, max: 9 }
+sun: full
+water: moderate
+feeding: moderate
+spacingCm:
+  inRow: 450
+  betweenRows: 450
+rootstocks:
+  standard:
+    spacingCm: { inRow: 450, betweenRows: 450 }
+windows:
+  transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+notes: A small tree, rarely over 6 m, grown for hard, fragrant fruit that is cooked for jelly, paste, and baking. One tree fruits on its own; it starts bearing in two or three years. It needs a long season, so late kinds may not ripen near zone 4, and it is very prone to fire blight, so avoid heavy nitrogen and cut out blighted shoots. Values from Wisconsin's uncommon-fruit guide and the RHS; spacing from garden guides (Old Farmer's Almanac), as extension guides give none.
+sources:
+  - source: wikidata
+    fields: [scientificName, family]
+  - source: hand-curation
