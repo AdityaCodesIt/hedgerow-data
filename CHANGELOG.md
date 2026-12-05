@@ -43,6 +43,8 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Improvements
 
+- **A horseradish icon** in `icons/library/`, drawn to the style guide, so
+  horseradish can join the catalog when its values have a source.
 - **Hazelnut, from the Upper Midwest Hazelnut Development Initiative's guides
   (Minnesota and Wisconsin):** soil pH 5.6 to 7.2, hedgerow spacing of 1.8 m in
   the row and 4.6 m between rows (was 3 m in the row), light feeding (was
