@@ -19,6 +19,10 @@ rootstocks:
   standard:
     spacingCm: { inRow: 300, betweenRows: 460 }
 soilPh: { min: 5.5, max: 6.5 }
+cropCoefficients:
+  initial: 0.65
+  mid: 0.85
+  end: 0.7
 windows:
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 2 }
 varieties:
@@ -91,7 +95,7 @@ varieties:
   - id: pawpaw-421
     name: '421'
     notes: The most productive variety in Alabama A&M's trials; found beside Highway 421 near Bristol, Tennessee.
-notes: A native understory tree 4.5 to 9 m tall. Not self-pollinating, so plant two unrelated varieties within about 9 m; flies and beetles pollinate it, and hand pollination helps. Fruits best in full sun, but shade young trees in their first year. Not drought tolerant; give it 2.5 to 5 cm of water a week. Suckers into a patch. Grafted trees bear in about five years, seedlings in up to 10. Values from Clemson, Maryland, Penn State, Illinois, Missouri, Alabama, NC State, and Cornell guides.
+notes: A native understory tree, 4.5 to 9 m. Plant two unrelated varieties within about 9 m; flies and beetles pollinate it, and hand pollinating helps. Fruits best in full sun; shade it its first year. Not drought tolerant; give 2.5 to 5 cm of water a week. Suckers into a patch. Grafted trees bear in 5 years. Values from Clemson, Maryland, Penn State, Illinois, Missouri, Alabama, NC State, and Cornell. Crop coefficients are cherimoya's, a relative (Paredes et al. 2024); none are published for pawpaw.
 sources:
   - source: wikidata
     fields: [scientificName, family]

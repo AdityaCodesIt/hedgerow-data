@@ -43,6 +43,16 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Improvements
 
+- **Crop coefficients for the last crops without them on #59:**
+  - pawpaw takes cherimoya's, a relative, as none are published for pawpaw;
+  - French marigold's come from a field trial in Brazil;
+  - tansy takes yarrow's;
+  - calendula, borage, nasturtium, and sweet alyssum take FAO-56's
+    small-vegetable values as a general guideline.
+
+  Sweet alyssum also gets a general minimum soil temperature for sowing
+  (10 °C). Each crop's `notes` say where its values come from.
+
 - **Fava bean's fall sowing:** 7 to 3 weeks before the first frost, where
   winters are mild, from UC trials in California's Central Valley (Brasier et
   al. 2024) set against NOAA's frost dates for the two trial sites. Also a

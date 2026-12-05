@@ -19,12 +19,16 @@ germinationDays: { min: 5, max: 15 }
 temperatureC: { min: 5, optimal: 18, max: 27 }
 minSoilTemperatureC: 16
 soilPh: { min: 6.0, max: 7.0 }
+cropCoefficients:
+  initial: 0.7
+  mid: 1.05
+  end: 0.95
 windows:
   indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
   directSow: { frost: last, weeksEarliest: -2, weeksLatest: 0 }
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 0 }
 daysToMaturity: { min: 45, max: 60 }
-notes: Pot marigold. Flowers best in cool weather and may stall in midsummer heat; cut back and it blooms again in fall. Days to maturity are days to first bloom. Soil temperature for sowing from UNH Extension, "How to grow calendula".
+notes: Pot marigold. Flowers best in cool weather and may stall in midsummer heat; cut back and it blooms again in fall. Days to maturity are days to first bloom. Soil temperature for sowing from UNH Extension, "How to grow calendula". Crop coefficients are FAO-56's small-vegetable group values, a general guideline, as no study measures calendula; Pereira et al. (2024) found herbs fall in the vegetables' range.
 sources:
   - source: wikidata
     fields: [scientificName, family]
