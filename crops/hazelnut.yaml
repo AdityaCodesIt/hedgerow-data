@@ -11,13 +11,96 @@ frostTolerance: hardy
 hardinessZones: { min: 3, max: 9 }
 sun: full
 water: moderate
-feeding: moderate
+feeding: light
 spacingCm:
-  inRow: 300
+  inRow: 180
   betweenRows: 460
+soilPh: { min: 5.6, max: 7.2 }
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
-notes: American hazelnut and its hybrids, hardy to zone 3 or 4; European filberts are less hardy. Every hazelnut needs another to pollinate it, so plant two or three within about 15 m. Starts bearing in about five or six years. Usually kept as a shrub about 4.5 m tall and 3 m wide; in orchards space plants 4.5 to 6 m apart. Values from Utah State and Oregon State guides.
+varieties:
+  - id: hazelnut-rose9-2
+    name: Rose9-2
+    notes: UMHDI hybrid selection, hardy to zone 3.
+  - id: hazelnut-pricew41
+    name: PriceW41
+    notes: UMHDI hybrid selection, hardy to zone 3.
+  - id: hazelnut-minar342
+    name: Minar342
+    notes: UMHDI hybrid selection, hardy to zone 3.
+  - id: hazelnut-rose18-10
+    name: Rose18-10
+    notes: UMHDI hybrid selection, hardy to zone 3.
+  - id: hazelnut-spc-2d5
+    name: SpC-2D5
+    notes: UMHDI hybrid selection, hardy to zone 3.
+  - id: hazelnut-stapn2-7
+    name: StapN2-7
+    notes: UMHDI hybrid selection, hardy to zone 3.
+  - id: hazelnut-sheprosy
+    name: ShepRosy
+    notes: UMHDI hybrid selection, hardy to zone 3.
+  - id: hazelnut-cuddy2-28
+    name: Cuddy2-28
+    notes: UMHDI hybrid selection, hardy to zone 3.
+  - id: hazelnut-gibs5-15
+    name: Gibs5-15
+    notes: UMHDI hybrid selection, hardy to zone 3.
+  - id: hazelnut-eric4-21
+    name: Eric4-21
+    notes: UMHDI hybrid selection, hardy to zone 3.
+  - id: hazelnut-handfats
+    name: HandFats
+    notes: UMHDI hybrid selection, hardy to zone 3.
+  - id: hazelnut-grand-traverse
+    name: Grand Traverse
+    notes: Hybrid, hardy to zone 5 (Arbor Day Foundation, Great Plains Nursery).
+  - id: hazelnut-hhc1
+    name: HHC1
+    notes: Hybrid, hardy to zone 5 (Arbor Day Foundation, Great Plains Nursery).
+  - id: hazelnut-raritan
+    name: Raritan
+    notes: European hazelnut from Rutgers, bred to resist eastern filbert blight; zones 6 to 7, on trial in 5. Its catkins are frost-tender, so plant it with American or hybrid hazelnuts to pollinate it.
+  - id: hazelnut-monmouth
+    name: Monmouth
+    notes: European hazelnut from Rutgers, bred to resist eastern filbert blight; zones 6 to 7, on trial in 5. Its catkins are frost-tender, so plant it with American or hybrid hazelnuts to pollinate it.
+  - id: hazelnut-hunterdon
+    name: Hunterdon
+    notes: European hazelnut from Rutgers, bred to resist eastern filbert blight; zones 6 to 7, on trial in 5. Its catkins are frost-tender, so plant it with American or hybrid hazelnuts to pollinate it.
+  - id: hazelnut-somerset
+    name: Somerset
+    notes: European hazelnut from Rutgers, bred to resist eastern filbert blight; zones 6 to 7, on trial in 5. Its catkins are frost-tender, so plant it with American or hybrid hazelnuts to pollinate it.
+  - id: hazelnut-andrew
+    name: Andrew
+    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4.
+  - id: hazelnut-aldara
+    name: Aldara
+    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4.
+  - id: hazelnut-marion
+    name: Marion
+    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4.
+  - id: hazelnut-northern-blais
+    name: Northern Blais
+    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4.
+  - id: hazelnut-dermis
+    name: Dermis
+    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4.
+  - id: hazelnut-dawn
+    name: Dawn
+    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4.
+  - id: hazelnut-frank
+    name: Frank
+    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4.
+  - id: hazelnut-kiara
+    name: Kiara
+    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4.
+  - id: hazelnut-photon
+    name: Photon
+    notes: Hybrid from Z's Nutty Ridge, hardy to zone 4.
+  - id: hazelnut-nitka
+    name: Nitka
+    notes: Hybrid from Z's Nutty Ridge, hardy to zone 4.
+notes: American hazelnut and its hybrids. Natives are hardy to zone 3; European cultivars only to zone 7, and in the East most die of eastern filbert blight. Plant two or more varieties; none pollinates itself. First nuts in year four, full crop from year eight. Bushes reach 3.7 m tall, nearly as wide. Lime below pH 5.6. Drought tolerant once established, but water 2.5 cm a week the first year and keep a 1 m strip weed-free for three. Squirrels and jays take nuts. From UMHDI, Utah State, Oregon State.
 sources:
   - source: wikidata
     fields: [scientificName, family]
