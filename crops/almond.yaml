@@ -13,12 +13,13 @@ sun: full
 water: moderate
 feeding: heavy
 spacingCm:
-  inRow: 460
-  betweenRows: 610
+  inRow: 490
+  betweenRows: 640
 rootstocks:
   standard:
-    spacingCm: { inRow: 460, betweenRows: 610 }
+    spacingCm: { inRow: 490, betweenRows: 640 }
     yearsToFruit: { min: 3, max: 6 }
+soilPh: { min: 5.8, max: 7.0 }
 cropCoefficients:
   initial: 0.4
   mid: 0.9
@@ -32,10 +33,13 @@ varieties:
   - id: almond-mission
     name: Mission
     notes: Also sold as Texas. Ripens 40 to 60 days after Nonpareil, with a hard shell and strongly flavored kernels.
+  - id: almond-carmel
+    name: Carmel
+    notes: A smaller tree than Nonpareil, so it is planted closer; widely spaced trees may never fill their space.
   - id: almond-all-in-one
     name: All-in-One
     notes: Paper-shelled and sweet; sold as hardy to zone 5, partly dwarfing, and self-fruitful.
-notes: Not self-fruitful; plant a second almond variety, or a peach that blooms at the same time. It blooms very early, and frost below about -2 °C kills the flowers, so it suits warm, low sites with 400 to 500 hours below 7 °C in winter. Needs deep, well-drained soil; very salt-sensitive, and above pH 7.5 it runs short of iron and zinc, where peach-almond hybrid rootstocks do better than peach. Values from Utah State, UC, the Almond Board, and Oregon State; crop coefficients from FAO-56 Table 12.
+notes: Not self-fruitful; plant a second variety, or a peach that blooms at the same time. It blooms very early, and frost below about -2 °C kills the flowers, so it suits warm, low sites with 400 to 500 hours below 7 °C in winter. Needs deep, well-drained soil; very salt-sensitive, and above pH 7.5 short of iron and zinc. Values from Utah State, UC, the Almond Board, and Oregon State; soil pH from a fertilizer maker (Yara), as no extension guide gives it; crop coefficients from FAO-56 Table 12.
 sources:
   - source: wikidata
     fields: [scientificName, family]
