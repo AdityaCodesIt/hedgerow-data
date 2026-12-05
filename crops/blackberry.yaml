@@ -17,8 +17,8 @@ spacingCm:
   betweenRows: 300
 soilPh: { min: 5.5, max: 7.0 }
 cropCoefficients:
-  initial: 0.3
-  mid: 1.05
+  initial: 0.35
+  mid: 0.9
   end: 0.5
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
@@ -34,7 +34,7 @@ varieties:
   - id: blackberry-black-satin
     name: Black Satin
     notes: Thornless; canes are hurt at about -21 to -23 °C.
-notes: Canes fruit in their second year, then die back; cut them out after harvest. Thornless trailing types such as Triple Crown need a trellis, and are only marginally hardy in the Northeast, so give them a sheltered spot. Rubus fruticosus names the wider blackberry group; garden blackberries are hybrids within it. Varieties from Cornell.
+notes: Canes fruit in their second year, then die back; cut them out after harvest. Thornless trailing types such as Triple Crown need a trellis, and are only marginally hardy in the Northeast, so give them a sheltered spot. Rubus fruticosus names the wider blackberry group; garden blackberries are hybrids within it. Varieties from Cornell. Crop coefficients from López-Urrea et al. (2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]

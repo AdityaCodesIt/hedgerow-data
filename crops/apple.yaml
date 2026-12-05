@@ -124,9 +124,9 @@ rootstocks:
         notes: Grown from seed of a hardy variety (zone 3); excellent hardiness, anchorage, and soil tolerance.
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
-  initial: 0.45
-  mid: 0.95
-  end: 0.7
+  initial: 0.35
+  mid: 0.65
+  end: 0.4
   stageDays: { initial: 20, development: 70, mid: 90, late: 30 }
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
@@ -166,7 +166,7 @@ varieties:
   - id: apple-goldrush
     name: GoldRush
     notes: Very resistant to apple scab; the latest to ripen of Cornell's picks, and sets fruit most years.
-notes: The rootstock sets the final size, so check it when buying; the default spacing is for a semi-dwarf tree. Most apples need a second variety nearby that blooms at the same time; plant three, as a few (Jonagold, Rhode Island Greening) give pollen that sets no fruit. Trees start fruiting in two to five years. Thin fruit to one every 10 to 15 cm within a month of bloom, or the tree crops only every other year. Varieties from Cornell.
+notes: The rootstock sets the final size, so check it when buying; the default spacing is for a semi-dwarf tree. Most apples need a second variety nearby that blooms at the same time; plant three, as a few (Jonagold, Rhode Island Greening) give pollen that sets no fruit. Trees start fruiting in two to five years. Thin fruit to one every 10 to 15 cm within a month of bloom, or the tree crops only every other year. Varieties from Cornell. Crop coefficients from López-Urrea et al. (2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]

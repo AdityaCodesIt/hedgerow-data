@@ -139,9 +139,19 @@ export function validate(data, schema = readSchema()) {
         `${at}: windows.fallSow is a fall sowing, counted from the first fall frost (frost: first)`,
       );
     }
-    const kc = crop.cropCoefficients;
-    if (kc && (kc.mid < kc.initial || kc.mid < kc.end)) {
-      errors.push(`${at}: cropCoefficients.mid is the peak; it cannot be below initial or end`);
+    const kcSets = [['cropCoefficients', crop.cropCoefficients]];
+    for (const [size, r] of Object.entries(crop.rootstocks ?? {}))
+      kcSets.push([`rootstocks.${size}.cropCoefficients`, r.cropCoefficients]);
+    for (const [path, kc] of kcSets) {
+      if (kc && (kc.mid < kc.initial || kc.mid < kc.end))
+        errors.push(`${at}: ${path}.mid is the peak; it cannot be below initial or end`);
+    }
+    const semiKc = crop.rootstocks?.semiDwarf?.cropCoefficients;
+    const cropKc = crop.cropCoefficients;
+    if (semiKc && !['initial', 'mid', 'end'].every((k) => cropKc?.[k] === semiKc[k])) {
+      errors.push(
+        `${at}: cropCoefficients is the default for an unknown rootstock and must match rootstocks.semiDwarf`,
+      );
     }
     if (crop.soilPh && crop.soilPh.min > crop.soilPh.max) {
       errors.push(`${at}: soilPh.min is above max`);

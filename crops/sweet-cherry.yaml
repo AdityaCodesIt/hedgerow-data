@@ -18,6 +18,7 @@ spacingCm:
 rootstocks:
   dwarf:
     spacingCm: { inRow: 300, betweenRows: 450 }
+    cropCoefficients: { initial: 0.6, mid: 1.0, end: 0.7 }
     heightM: { min: 2.5, max: 3.5 }
     yearsToFruit: { min: 2, max: 4 }
     named:
@@ -27,6 +28,7 @@ rootstocks:
         notes: The most dwarfing Gisela; only for the best soils, with fair anchorage. USDA zone 5.
   semiDwarf:
     spacingCm: { inRow: 450, betweenRows: 600 }
+    cropCoefficients: { initial: 0.55, mid: 0.9, end: 0.65 }
     heightM: { min: 4, max: 6 }
     yearsToFruit: { min: 3, max: 5 }
     named:
@@ -54,6 +56,7 @@ rootstocks:
         notes: Winter hardy (USDA zone 5), with good anchorage; tolerates heavy, wet soil and drought better than the Gisela rootstocks.
   standard:
     spacingCm: { inRow: 750, betweenRows: 900 }
+    cropCoefficients: { initial: 0.5, mid: 0.85, end: 0.6 }
     heightM: { min: 8, max: 12 }
     yearsToFruit: { min: 5, max: 7 }
     named:
@@ -69,9 +72,9 @@ rootstocks:
         notes: Tolerates wet, heavy soil better than Mahaleb or Gisela 5, but is not winter hardy; semi-vigorous in Europe, full size in the Pacific Northwest.
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
-  initial: 0.45
-  mid: 0.95
-  end: 0.7
+  initial: 0.55
+  mid: 0.9
+  end: 0.65
   stageDays: { initial: 20, development: 70, mid: 90, late: 30 }
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
@@ -90,7 +93,7 @@ varieties:
   - id: sweet-cherry-hedelfingen
     name: Hedelfingen
     notes: The latest to ripen of Cornell's picks for the Northeast.
-notes: Most sweet cherries need a pollination partner; Stella is self-fertile and pollinates most others. Net trees as fruit colours, or birds take the crop. Prune in late spring, after flowering. Sour cherries (Prunus cerasus) are hardier and self-fertile, and are a separate crop. Varieties from Cornell.
+notes: Most sweet cherries need a pollination partner; Stella is self-fertile and pollinates most others. Net trees as fruit colours, or birds take the crop. Prune in late spring, after flowering. Sour cherries (Prunus cerasus) are hardier and self-fertile, and are a separate crop. Varieties from Cornell. Crop coefficients by rootstock from López-Urrea et al. (2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]
