@@ -21,6 +21,16 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
+- **Eight more crops:** globe artichoke, sunflower, dandelion, purple
+  coneflower (echinacea), lemon verbena, ginger, turmeric, and miner's
+  lettuce, with
+  three new families, Verbenaceae, Zingiberaceae, and Montiaceae. Values
+  from Cornell, Utah State, Arizona, Minnesota, Georgia, Clemson, Penn State,
+  Illinois, NC State, Virginia Tech, and Wisconsin extension guides and
+  SARE's Northeast crop production manual. Dandelion's sowing times,
+  spacing, and zones and lemon verbena's spacing come from seed-company or
+  garden-supplier guides, as no extension guide gives them, and their
+  `notes` say so. Sunflower's crop coefficients are from FAO-56.
 - **References** (`references.yaml`): every guide, paper, database, and
   regulation the dataset cites, once, with its address, 45 in all. Companion
   pairs, pest regions, and `occursIn` cite them by id in `references`, so an
