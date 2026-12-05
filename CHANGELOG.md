@@ -21,6 +21,30 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
+### Improvements
+
+### Bug fixes
+
+### Documentation
+
+### Security
+
+### Known issues
+
+### Deprecated features
+
+## v0.4.0 (2026-12-05)
+
+### Summary
+
+Eleven more crops, from quince and serviceberry to ginger and turmeric, and
+crop coefficients for every crop, most from the recent reviews that update
+FAO-56, with fruit trees' set by rootstock. A fall sowing can now name the
+coldest hardiness zone it works in, as fava bean's does, and every source
+the dataset cites is listed once in `references.yaml`.
+
+### New features
+
 - **`minZone` on a fall sowing window:** the coldest USDA hardiness zone
   where a fall sowing works, for crops whose plants must live through the
   winter. Fava bean's fall window now says zone 8, as most plants die below
