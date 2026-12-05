@@ -53,6 +53,8 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   and three pests (Japanese beetle, brown marmorated stink bug, spotted wing
   drosophila), from Alabama Extension's _Pawpaw Production Guide_. Fig gets
   crop coefficients from Paredes et al. (2024).
+- **Garlic chives:** a minimum soil temperature for sowing (10 °C) and fall
+  sowing in its notes, from UNH Extension.
 - **A horseradish icon** in `icons/library/`, drawn to the style guide, so
   horseradish can join the catalog when its values have a source.
 - **Hazelnut, from the Upper Midwest Hazelnut Development Initiative's guides
