@@ -21,6 +21,24 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
+### Improvements
+
+### Bug fixes
+
+### Documentation
+
+### Security
+
+### Known issues
+
+### Deprecated features
+
+## v0.4.0 (2026-12-05)
+
+### Summary
+
+### New features
+
 - **`minZone` on a fall sowing window:** the coldest USDA hardiness zone
   where a fall sowing works, for crops whose plants must live through the
   winter. Fava bean's fall window now says zone 8, as most plants die below
