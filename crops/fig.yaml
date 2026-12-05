@@ -16,6 +16,10 @@ spacingCm:
   inRow: 300
   betweenRows: 460
 soilPh: { min: 6.0, max: 6.5 }
+cropCoefficients:
+  initial: 0.4
+  mid: 0.8
+  end: 0.4
 windows:
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 4 }
 varieties:
@@ -28,7 +32,7 @@ varieties:
   - id: fig-brunswick
     name: Brunswick
     notes: Also called Magnolia. Large fruit that splits in hot, humid weather, so best for preserves; fairly cold hardy.
-notes: Grown as a bush or small tree. Choose a variety that sets fruit without pollination, such as Celeste, Brown Turkey, or Marseilles. Temperatures near -18 °C kill parts of the plant, so give it a sunny, sheltered spot; it starts bearing in about five or six years. Values from North Carolina State, Georgia, and Oregon State guides.
+notes: Grown as a bush or small tree. Choose a variety that sets fruit without pollination, such as Celeste, Brown Turkey, or Marseilles. Temperatures near -18 °C kill parts of the plant, so give it a sunny, sheltered spot; it starts bearing in about five or six years. Values from North Carolina State, Georgia, and Oregon State guides; crop coefficients from Paredes et al. (2024), Irrigation Science, doi:10.1007/s00271-024-00925-7 (CC BY 4.0), for a mature planting.
 sources:
   - source: wikidata
     fields: [scientificName, family]

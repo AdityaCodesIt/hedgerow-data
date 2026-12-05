@@ -12,7 +12,7 @@ sun: full
 water: moderate
 feeding: moderate
 spacingCm:
-  inRow: 10
+  inRow: 8
   betweenRows: 45
 sowingDepthCm: 1.3
 germinationDays: { min: 14, max: 20 }
@@ -24,7 +24,14 @@ cropCoefficients:
 windows:
   directSow: { frost: last, weeksEarliest: -2, weeksLatest: 4 }
 daysToMaturity: { min: 110, max: 150 }
-notes: A long, slender root with an oyster-like flavor, sown in place in spring and dug in fall; frost improves it, and roots can stay in the ground into winter. Needs deep, loose soil. Values from Maryland, Penn State, and Washington State extension guides. Crop coefficients are FAO-56 Table 12's root and tuber group values; FAO-56 does not list salsify.
+varieties:
+  - id: salsify-fiore-blu
+    name: Fiore Blu
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: salsify-mammoth-sandwich-island
+    name: Mammoth Sandwich Island
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+notes: A long, slender root with an oyster-like flavor, sown in place in spring and dug in fall; frost improves it, and roots can stay in the ground into winter. Needs deep, loose soil. Values from Maryland, Penn State, and Washington State extension guides. Crop coefficients are FAO-56 Table 12's root and tuber group values; FAO-56 does not list salsify. Oregon State thins seedlings to 5 to 8 cm.
 sources:
   - source: wikidata
     fields: [scientificName, family]

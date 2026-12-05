@@ -16,6 +16,10 @@ spacingCm:
   inRow: 180
   betweenRows: 460
 soilPh: { min: 5.6, max: 7.2 }
+cropCoefficients:
+  initial: 0.45
+  mid: 0.9
+  end: 0.55
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
 varieties:
@@ -100,7 +104,7 @@ varieties:
   - id: hazelnut-nitka
     name: Nitka
     notes: Hybrid from Z's Nutty Ridge, hardy to zone 4.
-notes: American hazelnut and its hybrids. Natives are hardy to zone 3; European cultivars only to zone 7, and in the East most die of eastern filbert blight. Plant two or more varieties; none pollinates itself. First nuts in year four, full crop from year eight. Bushes reach 3.7 m tall, nearly as wide. Lime below pH 5.6. Drought tolerant once established, but water 2.5 cm a week the first year and keep a 1 m strip weed-free for three. Squirrels and jays take nuts. From UMHDI, Utah State, Oregon State.
+notes: American hazelnut and its hybrids. Natives are hardy to zone 3; European ones only to zone 7, and in the East most die of eastern filbert blight. Plant two or more varieties to cross-pollinate. First nuts in year four, full crop from year eight. Bushes grow 3.7 m tall. Lime below pH 5.6. Water 2.5 cm a week the first year; keep a 1 m strip weed-free for three. Squirrels and jays take nuts. From UMHDI, Utah State, Oregon State; Kc from López-Urrea et al. 2024 (Irrigation Science), mature bush.
 sources:
   - source: wikidata
     fields: [scientificName, family]

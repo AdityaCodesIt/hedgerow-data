@@ -32,6 +32,24 @@ varieties:
   - id: spinach-bloomsdale
     name: Bloomsdale
     daysToMaturity: { min: 45, max: 50 }
+  - id: spinach-abundant-bloomsdale
+    name: Abundant Bloomsdale
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: spinach-gazelle
+    name: Gazelle
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: spinach-giant-winter
+    name: Giant Winter
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: spinach-hammerhead
+    name: Hammerhead
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: spinach-long-standing-bloomsdale
+    name: Long Standing Bloomsdale
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: spinach-winter-bloomsdale
+    name: Winter Bloomsdale
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: A cool-season crop that bolts as days lengthen and warm. Sow again in late summer for a fall crop.
 sources:
   - source: wikidata

@@ -32,6 +32,18 @@ varieties:
   - id: radish-cherry-belle
     name: Cherry Belle
     daysToMaturity: { min: 22, max: 25 }
+  - id: radish-french-breakfast
+    name: French Breakfast
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: radish-misato-rose
+    name: Misato Rose
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: radish-pink-beauty
+    name: Pink Beauty
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: radish-starburst
+    name: Starburst
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: Fast and easy. Sow a short row every week or two; roots turn woody and hot if left in the ground or grown in summer heat.
 sources:
   - source: wikidata

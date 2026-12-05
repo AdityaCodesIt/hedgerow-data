@@ -32,6 +32,33 @@ varieties:
   - id: kale-lacinato
     name: Lacinato
     daysToMaturity: { min: 55, max: 65 }
+  - id: kale-darkibor
+    name: Darkibor
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: kale-dazzling-blue
+    name: Dazzling Blue
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: kale-north-star-polaris
+    name: North Star Polaris
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: kale-red-chidori
+    name: Red Chidori
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: kale-red-ursa
+    name: Red Ursa
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: kale-redbor
+    name: Redbor
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: kale-white-russian
+    name: White Russian
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: kale-wild-garden-lacinato
+    name: Wild Garden Lacinato
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: kale-winterbor
+    name: Winterbor
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: Pick the outer leaves and let the centre keep growing. Light frost sweetens the leaves, and plants often crop into winter. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
 sources:
   - source: wikidata

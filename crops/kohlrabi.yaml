@@ -29,6 +29,25 @@ windows:
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: -1 }
   fallSow: { frost: first, weeksEarliest: -8, weeksLatest: -4 }
 daysToMaturity: { min: 40, max: 60 }
+varieties:
+  - id: kohlrabi-azur-star
+    name: Azur Star
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: kohlrabi-delicacy-purple
+    name: Delicacy Purple
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: kohlrabi-kossak
+    name: Kossak
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: kohlrabi-laurentian
+    name: Laurentian
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: kohlrabi-superschmelz
+    name: Superschmelz
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: kohlrabi-york
+    name: York
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: Grown for its swollen stem; pick it at 5 to 8 cm across, before it turns woody. A week or more of nights below about 10 °C can make young plants bolt, and summer heat makes the stems tough, so grow it in spring or fall. Values from Utah State, Minnesota, and Colorado State extension guides. Crop coefficients are FAO-56 Table 12's small-vegetable group values; FAO-56 does not list kohlrabi.
 sources:
   - source: wikidata

@@ -25,6 +25,13 @@ windows:
   directSow: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
   fallSow: { frost: first, weeksEarliest: -11, weeksLatest: -8 }
 daysToMaturity: { min: 60, max: 90 }
+varieties:
+  - id: rutabaga-joan
+    name: Joan
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: rutabaga-purple-top
+    name: Purple Top
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: Slower than turnip and sweetest when the roots fill out in cool fall weather, so it is mostly sown in summer to mature a few weeks after the first frost; a spring crop works only where summers stay cool. Pull roots at about 10 cm across. Values from Utah State and Clemson extension guides; crop coefficients from FAO-56 Table 12.
 sources:
   - source: wikidata

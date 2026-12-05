@@ -27,6 +27,22 @@ windows:
   directSow: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
 daysToMaturity: { min: 60, max: 90 }
+varieties:
+  - id: florence-fennel-orion
+    name: Orion
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: florence-fennel-perfection
+    name: Perfection
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: florence-fennel-preludio
+    name: Preludio
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: florence-fennel-romy
+    name: Romy
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: florence-fennel-victorio
+    name: Victorio
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: The bulbing fennel, not the seed fennel grown as an herb. Keep the soil evenly moist; drought, root damage, long days, and heat make it bolt, so pick a slow-bolting variety and time it to mature in cool weather. Sow a short row every three to four weeks for a steady supply. Values from Utah State extension. Crop coefficients are FAO-56 Table 12's small-vegetable group values; FAO-56 does not list fennel.
 sources:
   - source: wikidata

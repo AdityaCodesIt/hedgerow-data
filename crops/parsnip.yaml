@@ -30,6 +30,21 @@ varieties:
   - id: parsnip-hollow-crown
     name: Hollow Crown
     daysToMaturity: { min: 100, max: 120 }
+  - id: parsnip-albion
+    name: Albion
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: parsnip-cobham-improved
+    name: Cobham Improved
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: parsnip-javelin
+    name: Javelin
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: parsnip-lancer
+    name: Lancer
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: parsnip-white-gem
+    name: White Gem
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: Use fresh seed each year; it loses vigour fast and is slow to come up. Leave roots in the ground until after a few frosts for the sweetest flavor. The sap can irritate skin in sunlight, so wear gloves when handling the leaves.
 sources:
   - source: wikidata

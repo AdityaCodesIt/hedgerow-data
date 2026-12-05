@@ -24,6 +24,19 @@ cropCoefficients:
 windows:
   directSow: { frost: last, weeksEarliest: -3, weeksLatest: 4 }
 daysToMaturity: { min: 50, max: 90 }
+varieties:
+  - id: endive-full-heart-batavian
+    name: Full Heart Batavian
+    notes: A winter variety for west of the Cascades, from Oregon State's list. An escarole.
+  - id: endive-lorca
+    name: Lorca
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: endive-ruffec
+    name: Ruffec
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: endive-salanca
+    name: Salanca
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: Curly endive and broad-leaved escarole, grown like lettuce but more bitter; tying the outer leaves over the heart for a week or two before harvest blanches it milder. Values from Washington State and Penn State extension guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
 sources:
   - source: wikidata

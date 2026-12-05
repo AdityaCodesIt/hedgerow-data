@@ -30,6 +30,21 @@ varieties:
   - id: swiss-chard-bright-lights
     name: Bright Lights
     daysToMaturity: { min: 55, max: 60 }
+  - id: swiss-chard-fordhook-giant
+    name: Fordhook Giant
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: swiss-chard-rhubarb
+    name: Rhubarb
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: swiss-chard-ruby-red
+    name: Ruby Red
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: swiss-chard-virgo
+    name: Virgo
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: swiss-chard-brilliant-lights
+    name: Brilliant Lights
+    notes: Stems in a mix of colors from red to gold.
 notes: Leafy beet relative grown for its leaves and stems. Pick outer leaves and it keeps producing from spring into fall; it tolerates more heat than spinach. Crop coefficients are FAO-56 Table 12's small-vegetable group values; FAO-56 does not list chard.
 sources:
   - source: wikidata

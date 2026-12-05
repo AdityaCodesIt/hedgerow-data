@@ -17,13 +17,14 @@ spacingCm:
   betweenRows: 30
 sowingDepthCm: 0.6
 germinationDays: { min: 7, max: 14 }
+minSoilTemperatureC: 10
 soilPh: { min: 6.3, max: 6.8 }
 windows:
   indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
   directSow: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 1 }
 daysToMaturity: { min: 80, max: 90 }
-notes: Flat, mildly garlic-flavored leaves and white late-summer flowers. It self-sows heavily and can spread, so cut the flower heads before they set seed. Clumps can be divided in early spring. The guides give no frost-anchored dates, so the windows are those of chives. Values from Wisconsin, New Hampshire, Clemson, and Virginia Tech guides; soil pH is Virginia Tech's range for most herbs.
+notes: Flat, mildly garlic-flavored leaves and white late-summer flowers. It self-sows heavily and can spread, so cut the flower heads before they set seed. Clumps can be divided in early spring. It can also be sown in fall as soon as the seed ripens. The guides give no frost-anchored dates, so the windows are those of chives. Values from Wisconsin, New Hampshire, Clemson, and Virginia Tech guides; soil pH is Virginia Tech's range for most herbs.
 sources:
   - source: wikidata
     fields: [scientificName, family]

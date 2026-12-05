@@ -31,6 +31,21 @@ varieties:
   - id: carrot-danvers
     name: Danvers
     daysToMaturity: { min: 65, max: 75 }
+  - id: carrot-bolero
+    name: Bolero
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: carrot-napoli
+    name: Napoli
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: carrot-merida
+    name: Merida
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: carrot-red-core-chantenay
+    name: Red Core Chantenay
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: carrot-yaya
+    name: YaYa
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: Sow where it will grow; carrots do not transplant. Keep the seedbed moist until seedlings appear, and thin to the in-row spacing. Grown as an annual; it flowers in its second year.
 sources:
   - source: wikidata

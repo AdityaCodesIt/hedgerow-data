@@ -31,6 +31,27 @@ varieties:
   - id: beet-detroit-dark-red
     name: Detroit Dark Red
     daysToMaturity: { min: 55, max: 65 }
+  - id: beet-3-root-grex
+    name: 3 Root Grex
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: beet-bulls-blood
+    name: Bulls Blood
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: beet-chioggia
+    name: Chioggia
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: beet-pink-stem-lutz
+    name: Pink Stem Lutz
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: beet-red-ace
+    name: Red Ace
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: beet-shiraz
+    name: Shiraz
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
+  - id: beet-touchstone-gold
+    name: Touchstone Gold
+    notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: Each seed is a cluster that sends up several seedlings; thin to one. The young leaves are good to eat too.
 sources:
   - source: wikidata
