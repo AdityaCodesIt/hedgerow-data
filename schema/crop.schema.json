@@ -346,6 +346,12 @@
           "type": "integer",
           "minimum": -52,
           "maximum": 52
+        },
+        "minZone": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 13,
+          "description": "The coldest USDA hardiness zone where this sowing works, for a fall sowing whose plants must live through the winter. Leave out where any zone will do."
         }
       }
     },

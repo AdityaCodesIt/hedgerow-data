@@ -16,10 +16,14 @@ spacingCm:
   inRow: 75
   betweenRows: 75
 soilPh: { min: 6.3, max: 6.8 }
+cropCoefficients:
+  initial: 0.7
+  mid: 1.05
+  end: 1.0
 windows:
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 1 }
   fallSow: { frost: first, weeksEarliest: -10, weeksLatest: -6 }
-notes: A tall celery-flavored perennial, 90 to 120 cm, for rich, fairly moist soil; light shade helps in hot summers. Sow seed in late summer, written here as 10 to 6 weeks before the first frost; set out young plants or divisions in early spring. Divide clumps every 2 to 4 years, and cut off flowers for bushier growth. Zones from Johnny's Seeds, as extension guides give none. Values from Maryland, Illinois, Missouri, UNH, and Virginia Tech guides; soil pH is Virginia Tech's range for most herbs.
+notes: A tall celery-flavored perennial, 90 to 120 cm, for rich, fairly moist soil; shade helps in hot summers. Sow seed in late summer (10 to 6 weeks before the first frost); plant divisions in early spring. Divide clumps every 2 to 4 years, and cut off flowers for bushier growth. Zones from Johnny's Seeds, as extension guides give none. Values from Maryland, Illinois, Missouri, UNH, and Virginia Tech guides; soil pH is Virginia Tech's range for most herbs. Crop coefficients are celery's (FAO-56).
 sources:
   - source: wikidata
     fields: [scientificName, family]

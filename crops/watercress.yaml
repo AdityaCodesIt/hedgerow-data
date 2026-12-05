@@ -16,10 +16,14 @@ spacingCm:
   betweenRows: 20
 sowingDepthCm: 0.6
 soilPh: { min: 6.5, max: 7.5 }
+cropCoefficients:
+  initial: 0.7
+  mid: 1.05
+  end: 0.95
 windows:
   directSow: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
-notes: A perennial of stream banks, usually grown as an annual in gardens. Its soil must stay wet, so grow it at a water's edge or in a container standing in water that is changed often. Seed germinates best in cool, wet conditions; stem cuttings root quickly. Values from Utah State extension.
+notes: A perennial of stream banks, usually grown as an annual in gardens. Its soil must stay wet, so grow it at a water's edge or in a container standing in water that is changed often. Seed germinates best in cool, wet conditions; stem cuttings root quickly. Values from Utah State extension. Crop coefficients are FAO-56's small-vegetable values, a general guideline.
 sources:
   - source: wikidata
     fields: [scientificName, family]

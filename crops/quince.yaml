@@ -18,6 +18,10 @@ spacingCm:
 rootstocks:
   standard:
     spacingCm: { inRow: 450, betweenRows: 450 }
+cropCoefficients:
+  initial: 0.4
+  mid: 0.75
+  end: 0.5
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
 varieties:
@@ -36,7 +40,7 @@ varieties:
   - id: quince-smyrna
     name: Smyrna
     notes: Widely sold (Cornell).
-notes: A small tree, rarely over 6 m, grown for hard, fragrant fruit cooked for jelly, paste, and baking. Sources differ on pollination; the RHS says one tree fruits alone, Cornell that a second gives good crops. Bears in two or three years. Flower buds die below about -26 °C, and late kinds may not ripen near zone 4. Very prone to fire blight, so avoid heavy nitrogen. Values from Wisconsin, the RHS, and Cornell; spacing from the Old Farmer's Almanac, as extension guides give none.
+notes: A small tree, rarely over 6 m, grown for hard, fragrant fruit for jelly, paste, and baking. The RHS says one tree fruits alone; Cornell, that a second gives good crops. Bears in 2 or 3 years. Flower buds die below about -26 °C, and late kinds may not ripen near zone 4. Very prone to fire blight, so avoid heavy nitrogen. Values from Wisconsin, the RHS, and Cornell; spacing from the Old Farmer's Almanac, as extension guides give none. Crop coefficients are pear's (López-Urrea et al. 2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]

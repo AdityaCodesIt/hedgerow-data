@@ -18,6 +18,10 @@ spacingCm:
 rootstocks:
   standard:
     spacingCm: { inRow: 600, betweenRows: 600 }
+cropCoefficients:
+  initial: 0.5
+  mid: 0.95
+  end: 0.55
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
 varieties:
@@ -33,7 +37,7 @@ varieties:
   - id: mulberry-victoria
     name: Victoria
     notes: White mulberry with very good fruit.
-notes: A fast-growing tree with sweet berries through early summer. Northern cultivars are white mulberry; black mulberry tastes best but needs zone 7 or warmer. Left alone it reaches 15 m or more and seeds itself, so prune it to size; spacing assumes a pruned tree. Fallen fruit stains. It takes poor, wet, dry, alkaline, or salty soil, part shade, and frost pockets, fruits in three or four years, and draws birds off other fruit. Values from Wisconsin, NC State, Florida, and Cornell.
+notes: A fast-growing tree with sweet early-summer berries. Northern cultivars are white mulberry; black mulberry tastes best but needs zone 7 or warmer. Unpruned it reaches 15 m and seeds itself; spacing assumes a pruned tree. It takes poor, wet, dry, alkaline, or salty soil and part shade, fruits in 3 or 4 years, and draws birds off other fruit. Values from Wisconsin, NC State, Florida, and Cornell. Crop coefficients are stone fruit's at its density (López-Urrea et al. 2024), a general guideline.
 sources:
   - source: wikidata
     fields: [scientificName, family]

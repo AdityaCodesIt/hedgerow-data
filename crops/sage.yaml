@@ -16,12 +16,16 @@ spacingCm:
   inRow: 60
   betweenRows: 60
 soilPh: { min: 6.3, max: 6.8 }
+cropCoefficients:
+  initial: 0.3
+  mid: 1.0
+  end: 0.85
 windows:
   indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
   directSow: { frost: last, weeksEarliest: 0, weeksLatest: 1 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
 daysToMaturity: { min: 75, max: 75 }
-notes: A woody, short-lived perennial; replace plants every 3 or 4 years as they turn leggy. Needs excellent drainage and tolerates drought. Cut it back in spring and through summer for fresh shoots, never more than half the plant at once; a few frosts before picking improve the flavor. Days to maturity are to the first harvest. Values from Wisconsin, Clemson, Missouri, Texas A&M, and Virginia Tech guides; soil pH is Virginia Tech's range for most herbs.
+notes: A woody, short-lived perennial; replace plants every 3 or 4 years as they turn leggy. Needs sharp drainage; tolerates drought. Cut it back in spring and summer for fresh shoots, never more than half at once; a few frosts before picking improve the flavor. Days to maturity are to the first harvest. Values from Wisconsin, Clemson, Missouri, Texas A&M, and Virginia Tech guides; soil pH is Virginia Tech's range for most herbs. Crop coefficients are rosemary's, also a Salvia (Pereira et al. 2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]

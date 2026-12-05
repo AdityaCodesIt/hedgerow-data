@@ -21,6 +21,12 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
+- **`minZone` on a fall sowing window:** the coldest USDA hardiness zone
+  where a fall sowing works, for crops whose plants must live through the
+  winter. Fava bean's fall window now says zone 8, as most plants die below
+  about −10 °C. An app can hide the window where the property is colder.
+  Apps that ignore the field still read the window as before (#106).
+
 - **Three more fruit crops:** quince, mulberry, and serviceberry (saskatoon),
   with drawn icons. Values from Wisconsin, Utah State, NC State, and Florida
   extension guides and the RHS. Quince's spacing comes from a garden guide,
@@ -42,6 +48,19 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   them. Citations that named only "UMN" or "Clemson" now say which guide.
 
 ### Improvements
+
+- **Crop coefficients for every crop.** The 16 that had none now have them
+  (#101):
+  - artichoke from FAO-56 and Pereira et al. (2021);
+  - a close relative's for garlic chives (chives), lovage (celery), marjoram
+    (oregano), sage (rosemary), dandelion (endive), echinacea (yarrow), and
+    quince (pear);
+  - crops grown the same way for mulberry (stone fruit at its density),
+    serviceberry (highbush blueberry), and edamame (green beans);
+  - FAO-56's small-vegetable values as a general guideline for miner's
+    lettuce, watercress, comfrey, lemongrass, and lemon verbena.
+
+  Each crop's `notes` say where its values come from.
 
 - **Crop coefficients for the last crops without them on #59:**
   - pawpaw takes cherimoya's, a relative, as none are published for pawpaw;
