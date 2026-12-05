@@ -22,7 +22,7 @@ soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.7
   mid: 1.0
-  end: 0.95
+  end: 1.0
   stageDays: { initial: 20, development: 30, mid: 15, late: 10 }
 windows:
   indoorStart: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
@@ -67,7 +67,7 @@ varieties:
   - id: lettuce-winter-density
     name: Winter Density
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: A cool-season crop that bolts in summer heat. Sow small batches every two to three weeks; part shade helps in hot climates. Seed needs light to germinate, so cover it only lightly.
+notes: A cool-season crop that bolts in summer heat. Sow small batches every two to three weeks; part shade helps in hot climates. Seed needs light to germinate, so cover it only lightly. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 sources:
   - source: wikidata
     fields: [scientificName, family]

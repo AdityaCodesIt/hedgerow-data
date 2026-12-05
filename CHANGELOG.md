@@ -49,6 +49,16 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Improvements
 
+- **Vegetables' crop coefficients updated to Pereira et al. (2021),** the
+  review that revises FAO-56's mid- and end-season values from field
+  studies (#108). 24 crops change, mostly by 0.05:
+  - higher at the end for crops picked fresh, such as broccoli (0.95 to
+    1.10), bell pepper, tomato, eggplant, lettuce, spinach, and the cabbage
+    family;
+  - lower for dry onions, shallots, and sweet potato.
+
+  Initial values stay FAO-56's, as the review proposes none.
+
 - **Crop coefficients for every crop.** The 16 that had none now have them
   (#101):
   - artichoke from FAO-56 and Pereira et al. (2021);

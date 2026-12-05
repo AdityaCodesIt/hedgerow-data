@@ -21,8 +21,8 @@ minSoilTemperatureC: 18
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.6
-  mid: 1.05
-  end: 0.9
+  mid: 1.1
+  end: 1.05
   stageDays: { initial: 25, development: 35, mid: 40, late: 20 }
 windows:
   indoorStart: { frost: last, weeksEarliest: -10, weeksLatest: -8 }
@@ -32,7 +32,7 @@ varieties:
   - id: sweet-pepper-california-wonder
     name: California Wonder
     daysToMaturity: { min: 70, max: 75 }
-notes: Slow to germinate and needs warm soil. Plant out once nights stay above about 13 °C; cold nights stall growth.
+notes: Slow to germinate and needs warm soil. Plant out once nights stay above about 13 °C; cold nights stall growth. Crop coefficients from FAO-56, updated by Pereira et al. (2021), for bell peppers.
 sources:
   - source: wikidata
     fields: [scientificName, family]

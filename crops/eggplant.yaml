@@ -22,7 +22,7 @@ soilPh: { min: 5.5, max: 7.0 }
 cropCoefficients:
   initial: 0.6
   mid: 1.05
-  end: 0.9
+  end: 1.0
   stageDays: { initial: 30, development: 45, mid: 40, late: 25 }
 windows:
   indoorStart: { frost: last, weeksEarliest: -10, weeksLatest: -8 }
@@ -32,7 +32,7 @@ varieties:
   - id: eggplant-black-beauty
     name: Black Beauty
     daysToMaturity: { min: 75, max: 85 }
-notes: Needs more heat than tomatoes or peppers. Plant out only once nights stay warm; a cold spell stunts plants for weeks.
+notes: Needs more heat than tomatoes or peppers. Plant out only once nights stay warm; a cold spell stunts plants for weeks. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 sources:
   - source: wikidata
     fields: [scientificName, family]

@@ -22,7 +22,7 @@ soilPh: { min: 6.3, max: 7.5 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
-  end: 0.95
+  end: 1.05
   stageDays: { initial: 20, development: 30, mid: 20, late: 10 }
 windows:
   indoorStart: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
@@ -41,7 +41,7 @@ varieties:
   - id: brussels-sprouts-nautic
     name: Nautic
     notes: Sprouts ready from late December, holding in the field into late February west of the Cascades.
-notes: A long-season crop for a fall harvest; frost improves the flavor. Pick sprouts from the bottom of the stem up as they firm. Keep soil at pH 6.3 or above, and lime it above pH 7 where clubroot is in the soil (Oregon State).
+notes: A long-season crop for a fall harvest; frost improves the flavor. Pick sprouts from the bottom of the stem up as they firm. Keep soil at pH 6.3 or above, and lime it above pH 7 where clubroot is in the soil (Oregon State). Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 sources:
   - source: wikidata
     fields: [scientificName, family]

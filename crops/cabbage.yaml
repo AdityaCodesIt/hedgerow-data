@@ -22,7 +22,7 @@ soilPh: { min: 6.3, max: 7.5 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
-  end: 0.95
+  end: 1.0
   stageDays: { initial: 40, development: 60, mid: 50, late: 15 }
 windows:
   indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
@@ -53,7 +53,7 @@ varieties:
   - id: cabbage-ruby-ball-improved
     name: Ruby Ball Improved
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: Water evenly; heads split after a dry spell followed by heavy rain. Harvest when heads feel firm. Keep soil at pH 6.3 or above, and lime it above pH 7 where clubroot is in the soil (Oregon State).
+notes: Water evenly; heads split after a dry spell followed by heavy rain. Harvest when heads feel firm. Keep soil at pH 6.3 or above, and lime it above pH 7 where clubroot is in the soil (Oregon State). Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 sources:
   - source: wikidata
     fields: [scientificName, family]
