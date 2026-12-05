@@ -45,6 +45,9 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 - **Haskap's soil pH:** 5.0 to 7.0, from a University of Saskatchewan
   trial; it tolerates alkaline soil to about pH 8 (#59).
+- **Almond:** a heavy feeder, bearing 3 to 6 years after planting (was 3 to
+  4), from Utah State. Its notes add that it is very salt-sensitive and runs
+  short of iron and zinc above pH 7.5, from the Almond Board of California.
 - Every file states its licence and copyright holder in a machine-readable
   way ([REUSE](https://reuse.software), `REUSE.toml` and `LICENSES/`), checked
   in CI: CC0 throughout, and icons from OpenFarm's open-crop-icons credited
