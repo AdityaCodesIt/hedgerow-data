@@ -56,6 +56,9 @@
 - id: malvaceae
   name: Malvaceae
   commonName: Mallow family (okra)
+- id: montiaceae
+  name: Montiaceae
+  commonName: Miner's lettuce family (miner's lettuce)
 - id: moraceae
   name: Moraceae
   commonName: Mulberry family (fig, mulberry)
@@ -83,3 +86,6 @@
 - id: vitaceae
   name: Vitaceae
   commonName: Grape family (grape)
+- id: zingiberaceae
+  name: Zingiberaceae
+  commonName: Ginger family (ginger)
