@@ -40,7 +40,10 @@ varieties:
   - id: sour-cherry-meteor
     name: Meteor
     notes: Naturally dwarf, so it suits a home orchard.
-notes: Tart or pie cherry, such as Montmorency. Self-fruitful, so one tree is enough, and hardier than sweet cherry. Sweet and sour cherries cannot pollinate each other. Compact varieties such as North Star stay near 3 m. Values from Penn State, Oregon State, Illinois, Minnesota, and New Hampshire extension guides; crop coefficients from FAO-56 Table 12 (cherries).
+  - id: sour-cherry-balaton
+    name: Balaton
+    notes: Recommended by Cornell; ripens after Montmorency.
+notes: Tart or pie cherry, such as Montmorency. Self-fruitful, so one tree is enough, and hardier than sweet cherry. Sweet and sour cherries cannot pollinate each other. Compact varieties such as North Star stay near 3 m. Values from Penn State, Oregon State, Illinois, Minnesota, New Hampshire, and Cornell extension guides; crop coefficients from FAO-56 Table 12 (cherries).
 sources:
   - source: wikidata
     fields: [scientificName, family]

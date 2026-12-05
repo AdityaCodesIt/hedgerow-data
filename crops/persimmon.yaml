@@ -28,7 +28,16 @@ varieties:
   - id: persimmon-yates
     name: Yates
     notes: Grafted and self-pollinating; fast-growing, with sweet fruit ripening in early September.
-notes: A native fruit tree hardy to zone 5. Sources differ on pollination; some named varieties bear alone, but planting two trees gives the most reliable crop. Fruit ripens late in fall and is astringent until fully soft. Asian persimmons are less hardy, surviving only to about -12 °C. Values from Illinois, Oregon State, Penn State, Missouri, North Carolina State, and Mississippi State guides.
+  - id: persimmon-garretson
+    name: Garretson
+    notes: A superior American persimmon for the north; heavy bloom, ripening in early October.
+  - id: persimmon-john-rick
+    name: John Rick
+    notes: Larger, better-looking fruit than Garretson.
+  - id: persimmon-early-golden
+    name: Early Golden
+    notes: Good fruit, though less productive than others.
+notes: A native fruit tree hardy to zone 5. Sources differ on pollination; some named varieties bear alone, but two trees give the most reliable crop. Fruit ripens late in fall and is astringent until fully soft; in the north, grow early varieties. Too much nitrogen can make the fruit drop. Asian persimmons survive only to about -12 °C. Values from Illinois, Oregon State, Penn State, Missouri, NC State, Mississippi State, and Cornell guides.
 sources:
   - source: wikidata
     fields: [scientificName, family]

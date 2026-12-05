@@ -78,7 +78,19 @@ windows:
 varieties:
   - id: sweet-cherry-stella
     name: Stella
-notes: Most sweet cherries need a pollination partner; Stella is self-fertile. Net trees as fruit colours, or birds take the crop. Sour cherries (Prunus cerasus) are hardier and self-fertile, and are a separate crop.
+  - id: sweet-cherry-emperor-francis
+    name: Emperor Francis
+    notes: Recommended for the Northeast by Cornell; ripens after Stella.
+  - id: sweet-cherry-royalton
+    name: Royalton
+    notes: Recommended for the Northeast by Cornell; midseason.
+  - id: sweet-cherry-hartland
+    name: Hartland
+    notes: Recommended for the Northeast by Cornell; midseason.
+  - id: sweet-cherry-hedelfingen
+    name: Hedelfingen
+    notes: The latest to ripen of Cornell's picks for the Northeast.
+notes: Most sweet cherries need a pollination partner; Stella is self-fertile and pollinates most others. Net trees as fruit colours, or birds take the crop. Prune in late spring, after flowering. Sour cherries (Prunus cerasus) are hardier and self-fertile, and are a separate crop. Varieties from Cornell.
 sources:
   - source: wikidata
     fields: [scientificName, family]

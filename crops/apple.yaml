@@ -133,7 +133,40 @@ windows:
 varieties:
   - id: apple-honeycrisp
     name: Honeycrisp
-notes: The rootstock sets the final size, so check it when buying; the default spacing is for a semi-dwarf tree. Most apples need a second, different variety nearby that blooms at the same time. Trees start fruiting in two to five years.
+  - id: apple-williams-pride
+    name: Williams Pride
+    notes: Resists apple scab; the earliest to ripen of Cornell's picks.
+  - id: apple-sansa
+    name: Sansa
+    notes: Resists apple scab; easy to prune and sets fruit most years.
+  - id: apple-gala
+    name: Gala
+    notes: Prone to fire blight.
+  - id: apple-jonamac
+    name: Jonamac
+    notes: Easy to prune and sets fruit most years.
+  - id: apple-freedom
+    name: Freedom
+    notes: Very resistant to apple scab, so it needs less spraying than McIntosh.
+  - id: apple-priscilla
+    name: Priscilla
+    notes: Resists apple scab.
+  - id: apple-liberty
+    name: Liberty
+    notes: Very resistant to apple scab and cedar-apple rust; Cornell suggests it in place of McIntosh.
+  - id: apple-empire
+    name: Empire
+    notes: Easy to prune and sets fruit most years.
+  - id: apple-golden-delicious
+    name: Golden Delicious
+    notes: Grows a clear central leader with wide crotches, so it is easy to prune; prone to cedar-apple rust.
+  - id: apple-keepsake
+    name: Keepsake
+    notes: Late ripening.
+  - id: apple-goldrush
+    name: GoldRush
+    notes: Very resistant to apple scab; the latest to ripen of Cornell's picks, and sets fruit most years.
+notes: The rootstock sets the final size, so check it when buying; the default spacing is for a semi-dwarf tree. Most apples need a second variety nearby that blooms at the same time; plant three, as a few (Jonagold, Rhode Island Greening) give pollen that sets no fruit. Trees start fruiting in two to five years. Thin fruit to one every 10 to 15 cm within a month of bloom, or the tree crops only every other year. Varieties from Cornell.
 sources:
   - source: wikidata
     fields: [scientificName, family]

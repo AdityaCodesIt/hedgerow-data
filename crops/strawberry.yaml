@@ -8,7 +8,7 @@ habit: herbaceous
 use: fruit
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 4, max: 9 }
+hardinessZones: { min: 3, max: 9 }
 sun: full
 water: moderate
 feeding: moderate
@@ -25,7 +25,31 @@ windows:
 varieties:
   - id: strawberry-albion
     name: Albion
-notes: Planted as bare-root crowns, with the crown level with the soil. June-bearing types fruit once a year from the second season; remove their first-year flowers. Day-neutral types such as Albion fruit through summer from the first year. Replant every three or four years as yields fall.
+  - id: strawberry-earliglow
+    name: Earliglow
+    notes: June-bearing; among the earliest, and perhaps the best flavoured.
+  - id: strawberry-northeaster
+    name: Northeaster
+    notes: June-bearing, early; resists red stele and verticillium wilt and copes with clay soil.
+  - id: strawberry-allstar
+    name: Allstar
+    notes: June-bearing; large, sweet berries; resists red stele and verticillium wilt.
+  - id: strawberry-honeoye
+    name: Honeoye
+    notes: June-bearing, midseason; prone to red stele and verticillium wilt.
+  - id: strawberry-jewel
+    name: Jewel
+    notes: June-bearing, the most grown in the Northeast; large, well-flavoured fruit, but prone to red stele and verticillium wilt.
+  - id: strawberry-lateglow
+    name: Lateglow
+    notes: June-bearing, late; resists red stele and verticillium wilt.
+  - id: strawberry-tristar
+    name: Tristar
+    notes: Day-neutral; small to medium berries with excellent flavour; suffers in summer heat.
+  - id: strawberry-seascape
+    name: Seascape
+    notes: Day-neutral; the largest berries and the most productive of Cornell's day-neutral picks.
+notes: Planted as bare-root crowns, with the crown level with the soil. June-bearing types fruit from the second season; remove their first-year flowers. Day-neutral types such as Albion fruit through summer from the first year. Replant every three or four years. Hardy to zone 3 if covered with straw when nights near -7 °C. Avoid beds where tomatoes, potatoes, peppers, eggplants, or strawberries grew lately, as they carry verticillium wilt. Varieties from Cornell.
 sources:
   - source: wikidata
     fields: [scientificName, family]

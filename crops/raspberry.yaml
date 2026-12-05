@@ -25,7 +25,28 @@ windows:
 varieties:
   - id: raspberry-heritage
     name: Heritage
-notes: Planted as dormant canes. Summer-bearing types fruit on last year's canes; fall-bearing types such as Heritage fruit on this year's and can be cut to the ground each winter. A wire or trellis keeps rows upright. Suckers spread, so keep a mown path around the row.
+  - id: raspberry-prelude
+    name: Prelude
+    notes: Summer-bearing red, early; very hardy, but small berries and modest yields.
+  - id: raspberry-killarney
+    name: Killarney
+    notes: Summer-bearing red, early; very hardy.
+  - id: raspberry-canby
+    name: Canby
+    notes: Summer-bearing red, midseason; nearly thornless, productive, with large, firm, good berries.
+  - id: raspberry-titan
+    name: Titan
+    notes: Summer-bearing red; very productive, with large berries, but less hardy.
+  - id: raspberry-encore
+    name: Encore
+    notes: Summer-bearing red, late; hardy, with large, firm berries.
+  - id: raspberry-autumn-bliss
+    name: Autumn Bliss
+    notes: Fall-bearing red; hardy.
+  - id: raspberry-fallgold
+    name: Fallgold
+    notes: Fall-bearing yellow; hardy, with very good flavour but low yields.
+notes: Planted as dormant canes. Summer-bearing types fruit on last year's canes; fall-bearing types such as Heritage fruit on this year's and can be cut to the ground each winter. A wire or trellis keeps rows upright. Suckers spread, so keep a mown path around the row. Crops are reliable in zones 5 to 7; colder winters can kill the canes above ground. Peaks about the third year; replant after about 10. Varieties from Cornell.
 sources:
   - source: wikidata
     fields: [scientificName, family]

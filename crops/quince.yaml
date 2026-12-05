@@ -20,7 +20,23 @@ rootstocks:
     spacingCm: { inRow: 450, betweenRows: 450 }
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
-notes: A small tree, rarely over 6 m, grown for hard, fragrant fruit that is cooked for jelly, paste, and baking. One tree fruits on its own; it starts bearing in two or three years. It needs a long season, so late kinds may not ripen near zone 4, and it is very prone to fire blight, so avoid heavy nitrogen and cut out blighted shoots. Values from Wisconsin's uncommon-fruit guide and the RHS; spacing from garden guides (Old Farmer's Almanac), as extension guides give none.
+varieties:
+  - id: quince-angers
+    name: Angers
+    notes: Widely sold (Cornell); also a dwarfing rootstock for pears.
+  - id: quince-orange
+    name: Orange
+    notes: Widely sold (Cornell).
+  - id: quince-pineapple
+    name: Pineapple
+    notes: Widely sold (Cornell).
+  - id: quince-champion
+    name: Champion
+    notes: Widely sold (Cornell).
+  - id: quince-smyrna
+    name: Smyrna
+    notes: Widely sold (Cornell).
+notes: A small tree, rarely over 6 m, grown for hard, fragrant fruit cooked for jelly, paste, and baking. Sources differ on pollination; the RHS says one tree fruits alone, Cornell that a second gives good crops. Bears in two or three years. Flower buds die below about -26 °C, and late kinds may not ripen near zone 4. Very prone to fire blight, so avoid heavy nitrogen. Values from Wisconsin, the RHS, and Cornell; spacing from the Old Farmer's Almanac, as extension guides give none.
 sources:
   - source: wikidata
     fields: [scientificName, family]

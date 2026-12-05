@@ -25,7 +25,28 @@ windows:
 varieties:
   - id: blueberry-bluecrop
     name: Bluecrop
-notes: Needs acid soil, around pH 4.5 to 5.5; most garden soil must be amended or the plants grown in raised beds of acid mix. Shallow roots like mulch and steady moisture. Two different varieties crop better than one. Values are for northern highbush; rabbiteye and southern highbush suit warmer zones.
+  - id: blueberry-northland
+    name: Northland
+    notes: One of the hardiest; survives most of zone 3.
+  - id: blueberry-duke
+    name: Duke
+    notes: Zones 5 to 7; early, productive, with large, well-flavoured berries.
+  - id: blueberry-patriot
+    name: Patriot
+    notes: Zones 4 to 7; partly resists phytophthora root rot; a smaller bush with excellent fruit.
+  - id: blueberry-berkeley
+    name: Berkeley
+    notes: Zones 4 to 8; very large, mild berries in midseason that store well.
+  - id: blueberry-herbert
+    name: Herbert
+    notes: Zones 5 to 7; very large berries with very good flavour, late midseason.
+  - id: blueberry-jersey
+    name: Jersey
+    notes: Zones 4 to 8; berries keep well; resists mummyberry but is prone to fusicoccum canker.
+  - id: blueberry-elliott
+    name: Elliott
+    notes: Zones 4 to 7; the latest to ripen, around early September.
+notes: Needs acid soil, around pH 4.5 to 5.5; most garden soil must be amended or the plants grown in raised beds of acid mix. Shallow roots like mulch and steady moisture. Two different varieties crop better than one. A small crop comes in the third year and a full one by about the eighth; net the bushes, as birds take ripe fruit. Values are for northern highbush; rabbiteye and southern highbush suit warmer zones. Varieties from Cornell.
 sources:
   - source: wikidata
     fields: [scientificName, family]

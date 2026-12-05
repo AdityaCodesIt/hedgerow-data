@@ -27,7 +27,13 @@ varieties:
     name: Anna (Ananasnaya)
   - id: hardy-kiwi-issai
     name: Issai
-notes: Kiwiberry, a vigorous vine up to 12 m long with smooth, grape-sized fruit. Plants are male or female, so plant a male within about 12 m of the females; only Issai sets some fruit alone. Needs a sturdy trellis. Hardy to about -23 to -32 °C, but late spring frost can kill new shoots. Values from Utah State and Oregon State extension and the Fedco Trees catalog (2026); crop coefficients from FAO-56 Table 12 (kiwi).
+  - id: hardy-kiwi-geneva
+    name: Geneva
+    notes: Performs well in New York (Cornell).
+  - id: hardy-kiwi-meader
+    name: Meader
+    notes: Performs well in New York (Cornell).
+notes: Kiwiberry, a vigorous vine up to 12 m long with smooth, grape-sized fruit. Plants are male or female, so plant a male within about 12 m, one for up to nine females; only Issai sets some fruit alone. Needs a sturdy trellis. Hardy to about -23 to -32 °C, but late frost can kill new shoots; a north-facing site delays them. Fruits by about year four, fully after year eight. Values from Utah State, Oregon State, Cornell, and Fedco Trees (2026); crop coefficients from FAO-56 Table 12 (kiwi).
 sources:
   - source: wikidata
     fields: [scientificName, family]

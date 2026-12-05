@@ -50,6 +50,17 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   5.8 to 7.0, from a fertilizer maker's guide; and a new variety, Carmel. Its
   notes add that it is very salt-sensitive and runs short of iron and zinc
   above pH 7.5, from the Almond Board of California (#59).
+- **Fruit from Cornell's _Guide to Growing Fruit at Home_:** 98 new varieties
+  across 22 fruit crops, the first for nectarine, mulberry, quince, and
+  serviceberry. Red currant and gooseberry are heavy feeders (were moderate).
+  Strawberry is hardy to zone 3 if mulched (was 4). Apricot bears from about
+  year 4, nectarine and plum from about year 5. The notes add pollination,
+  pruning, fire blight, bird, and bearing advice, and say where guides differ
+  on pollination (apricot, quince). Gooseberry's Hinnomaki Red is now spelled
+  Hinnonmäki Red; its id is unchanged (#59).
+- **Serviceberry's soil pH:** 5.5 to 7.0 (was 6.0 to 7.0), from Montana
+  State's _Growing Serviceberries_. Its notes add that it tolerates alkaline
+  soil to pH 8 and builds to a full crop at eight years (#59).
 - Every file states its licence and copyright holder in a machine-readable
   way ([REUSE](https://reuse.software), `REUSE.toml` and `LICENSES/`), checked
   in CI: CC0 throughout, and icons from OpenFarm's open-crop-icons credited

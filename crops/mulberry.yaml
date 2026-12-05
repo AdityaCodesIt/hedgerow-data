@@ -20,7 +20,20 @@ rootstocks:
     spacingCm: { inRow: 600, betweenRows: 600 }
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
-notes: A fast-growing tree with sweet berries through early summer. Northern cultivars are white mulberry or white-red crosses; black mulberry tastes best but needs zone 7 or warmer. Left alone, white mulberry reaches 15 m or more and seeds itself, so prune it to size; spacing assumes a pruned tree. Fallen fruit stains, so keep it away from paths and patios. It grows in poor, sandy soil and fruits in three or four years. Values from Wisconsin, NC State, and Florida extension guides.
+varieties:
+  - id: mulberry-new-american
+    name: New American
+    notes: White mulberry; Cornell rates it the best for fruit.
+  - id: mulberry-trowbridge
+    name: Trowbridge
+    notes: White mulberry with very good fruit.
+  - id: mulberry-thorburn
+    name: Thorburn
+    notes: White mulberry with very good fruit.
+  - id: mulberry-victoria
+    name: Victoria
+    notes: White mulberry with very good fruit.
+notes: A fast-growing tree with sweet berries through early summer. Northern cultivars are white mulberry; black mulberry tastes best but needs zone 7 or warmer. Left alone it reaches 15 m or more and seeds itself, so prune it to size; spacing assumes a pruned tree. Fallen fruit stains. It takes poor, wet, dry, alkaline, or salty soil, part shade, and frost pockets, fruits in three or four years, and draws birds off other fruit. Values from Wisconsin, NC State, Florida, and Cornell.
 sources:
   - source: wikidata
     fields: [scientificName, family]
