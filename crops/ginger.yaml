@@ -17,11 +17,15 @@ spacingCm:
   betweenRows: 20
 minSoilTemperatureC: 13
 soilPh: { min: 6.0, max: 7.0 }
+cropCoefficients:
+  initial: 0.6
+  mid: 1.0
+  end: 0.65
 windows:
   indoorStart: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
 daysToMaturity: { min: 120, max: 180 }
-notes: Grown from rhizome pieces with two or more buds, sprouted indoors in warm, moist mix first. Frost kills it, so outdoors it grows only between frosts and gives tender baby ginger; for mature rhizomes grow it in a pot and bring it in when nights fall below 10 °C. Wisconsin gives zone 8, colder than a tender plant fits here. Part sun, steady moisture, nitrogen every 6 to 8 weeks. Values from NC State, Virginia Tech, and Wisconsin extension guides.
+notes: Grown from rhizome pieces with two or more buds, sprouted indoors in warm, moist mix first. Frost kills it, so outdoors it grows only between frosts and gives tender baby ginger; for mature rhizomes grow it in a pot and bring it in when nights fall below 10 °C. Wisconsin's zone 8 is too cold for it. Part sun, steady moisture, nitrogen every 6 to 8 weeks. Values from NC State, Virginia Tech, and Wisconsin guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228.
 sources:
   - source: wikidata
     fields: [scientificName, family]

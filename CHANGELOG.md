@@ -43,6 +43,18 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Improvements
 
+- **Crop coefficients from two Pereira et al. (2024) reviews:** ginger,
+  turmeric, and persimmon get them for the first time; mint (spearmint), hot
+  pepper (chili pepper), and grape (table grapes at garden spacing) take the
+  reviews' updated values in place of FAO-56's. Persimmon's are for Asian
+  persimmon, as no study measures the American one, and its `notes` say so
+  (#59).
+- **Black salsify's sowing window:** 4 to 2 weeks before the last frost (was
+  salsify's), and a minimum soil temperature for sowing of 4 °C, from a
+  gardening site, as no extension guide gives weeks; its `notes` say so
+  (#59).
+- **Garlic chives' indoor start** (6 to 8 weeks before the last frost) now
+  cites a seed-company guide, as no extension guide gives weeks (#59).
 - **Crop coefficients by rootstock:** a rootstock class may now give its
   own `cropCoefficients`, with the crop's values as the default for an
   unknown rootstock. Peach and sweet cherry have them for dwarf, semi-dwarf,
