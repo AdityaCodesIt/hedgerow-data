@@ -43,6 +43,13 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Improvements
 
+- **Fava bean's fall sowing:** 7 to 3 weeks before the first frost, where
+  winters are mild, from UC trials in California's Central Valley (Brasier et
+  al. 2024) set against NOAA's frost dates for the two trial sites. Also a
+  minimum soil temperature for sowing (6 °C), the hardiest varieties' cold
+  limit, a warning about favism, three more varieties (Vroma, Grano Violetta,
+  and Bell bean), and aphids among its pests, from the USDA NRCS plant guide
+  and the same trials (#59).
 - **Crop coefficients from two Pereira et al. (2024) reviews:** ginger,
   turmeric, and persimmon get them for the first time; mint (spearmint), hot
   pepper (chili pepper), and grape (table grapes at garden spacing) take the

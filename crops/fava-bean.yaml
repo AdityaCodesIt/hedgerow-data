@@ -15,6 +15,7 @@ spacingCm:
   inRow: 15
   betweenRows: 60
 sowingDepthCm: 2.5
+minSoilTemperatureC: 6
 soilPh: { min: 5.8, max: 7.0 }
 cropCoefficients:
   initial: 0.5
@@ -22,14 +23,24 @@ cropCoefficients:
   end: 1.1
 windows:
   directSow: { frost: last, weeksEarliest: -6, weeksLatest: -2 }
+  fallSow: { frost: first, weeksEarliest: -7, weeksLatest: -3 }
 varieties:
   - id: fava-bean-broad-windsor
     name: Broad Windsor
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    notes: A winter variety for west of the Cascades, from Oregon State's list. Grew the most in UC fall-sowing trials in California.
   - id: fava-bean-sweet-lorane
     name: Sweet Lorane
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: Broad bean, a cool-season crop grown like peas rather than like warm-season beans; plants take frost down to about -7 to -9 °C and grow 60 to 120 cm tall. Sow in early spring as soon as the soil can be worked; the window is pea's. Where winters are mild, sow in early fall so plants enter winter small, with six leaves or fewer, as small plants are hardier. Inoculate the seed. Values from Oregon State and University of California guides; crop coefficients from FAO-56 Table 12 (fresh faba bean).
+  - id: fava-bean-vroma
+    name: Vroma
+    notes: A large-seeded variety for fresh pods that matures early; one early pod harvest, then turn the plants in as a cover crop.
+  - id: fava-bean-grano-violetta
+    name: Grano Violetta
+    notes: An early variety, suited to a single early pod harvest.
+  - id: fava-bean-bell-bean
+    name: Bell bean
+    notes: A small-seeded type grown as a cover crop for nitrogen, not for pods.
+notes: Broad bean, a cool-season crop grown like peas, 60 to 120 cm tall; it takes frost to about -7 to -10 °C, the hardiest varieties to -15 °C. Spring sowing is pea's window. Where winters are mild, sow in fall; October sowings grew most in UC trials, 7 to 3 weeks before the median first frost there (NOAA). Inoculate the seed. Some people with G6PD deficiency fall seriously ill from eating the beans (favism). Values from Oregon State, UC, and USDA NRCS guides; crop coefficients from FAO-56.
 sources:
   - source: wikidata
     fields: [scientificName, family]
