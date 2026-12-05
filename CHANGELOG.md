@@ -43,6 +43,14 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Improvements
 
+- **A horseradish icon** in `icons/library/`, drawn to the style guide, so
+  horseradish can join the catalog when its values have a source.
+- **Hazelnut, from the Upper Midwest Hazelnut Development Initiative's guides
+  (Minnesota and Wisconsin):** soil pH 5.6 to 7.2, hedgerow spacing of 1.8 m in
+  the row and 4.6 m between rows (was 3 m in the row), light feeding (was
+  moderate), and 27 cultivars bred for cold winters or eastern filbert blight.
+  The notes add bearing age, establishment watering and weed control, and nut
+  thieves. Japanese beetle and brown marmorated stink bug now list hazelnut.
 - **Herbs from UNH's _The Herb Garden_ and Virginia Tech's _Herb Culture and
   Use_:** soil pH for chamomile (7.0 to 7.5) and, from Virginia Tech's range
   for most herbs (6.3 to 6.8), for lemon balm, sage, echinacea, garlic
