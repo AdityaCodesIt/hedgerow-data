@@ -163,6 +163,8 @@ jobs:
 
           - [ ] The Summary says what matters most
           - [ ] \`npm run validate\` and \`npm test\` pass
+          - [ ] The website (https://hedgerow-garden.github.io) still describes the data:
+            what it covers and where it comes from ("Advice you can check")
           - [ ] After merging, run **Release** with \`${VERSION}\`
           EOF
           url="$(
