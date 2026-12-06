@@ -160,7 +160,8 @@ data.
 1. Run **Actions → Prepare release → Run workflow** on `main` with the
    version (`0.3.0`). It renames **Unreleased** to `## v0.3.0 (date)`, starts
    a new empty **Unreleased**, and opens a pull request for it. Write the
-   Summary there and merge it. The workflow opens the pull request with its
+   Summary there, check that the [website](https://hedgerow-garden.github.io)
+   still describes the data, and merge it. The workflow opens the pull request with its
    own token, so CI starts only when you push the Summary, and the
    `changelog` check fails while the Summary is empty. It refuses a version
    whose tag, release, or entry exists, and prepares one version at a time.
