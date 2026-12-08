@@ -205,7 +205,16 @@ export function validate(data, schema = readSchema()) {
         errors.push(`${at}: variety "${v.id}" daysToMaturity.min is above max`);
       }
     }
+    errors.push(
+      ...checkReplacements(
+        `${at} variety`,
+        crop.varieties ?? [],
+        new Map((crop.varieties ?? []).map((v) => [v.id, v])),
+      ),
+    );
   }
+  const validCrops = data.crops.map((c) => c.crop).filter((c) => cropIds.has(c?.id));
+  errors.push(...checkReplacements('crops', validCrops, new Map(validCrops.map((c) => [c.id, c]))));
 
   const pests = data.pests ?? [];
   const pestIds = idSet(pests, 'pests.yaml', errors);
@@ -421,6 +430,10 @@ export function releaseNotes(previous, current) {
   const byField = new Map();
   const varietiesAdded = [];
   const varietiesRemoved = [];
+  // Newly retired crops and varieties: an app stops offering them (#57).
+  const deprecated = [];
+  const retired = (old, item) => item.deprecated !== undefined && old?.deprecated === undefined;
+  for (const id of added) if (retired(null, after.get(id))) deprecated.push(id);
   for (const id of kept) {
     const old = before.get(id);
     const crop = after.get(id);
@@ -431,6 +444,9 @@ export function releaseNotes(previous, current) {
     const newVarieties = byId(crop.varieties);
     for (const v of newVarieties.keys()) if (!oldVarieties.has(v)) varietiesAdded.push(v);
     for (const v of oldVarieties.keys()) if (!newVarieties.has(v)) varietiesRemoved.push(v);
+    if (retired(old, crop)) deprecated.push(id);
+    for (const [v, item] of newVarieties)
+      if (retired(oldVarieties.get(v), item)) deprecated.push(v);
     if (
       [...newVarieties].some(([v, item]) => oldVarieties.has(v) && !same(oldVarieties.get(v), item))
     )
@@ -455,6 +471,7 @@ export function releaseNotes(previous, current) {
     ...(fieldLines.length ? ['**Fields changed:**', '', ...fieldLines, ''] : []),
     ...list(`Varieties added (${varietiesAdded.length})`, varietiesAdded),
     ...list(`Varieties removed (${varietiesRemoved.length})`, varietiesRemoved),
+    ...list(`Deprecated (${deprecated.length})`, deprecated),
   ];
   if (lines.length === 2) lines.push('No crop or variety changed.', '');
   return lines.join('\n');
@@ -603,7 +620,10 @@ export function changelogNotes(text, version) {
  * where data could be added, it does not fail.
  */
 export function completeness(data, schema = readSchema()) {
-  const optional = Object.keys(schema.properties).filter((f) => !schema.required.includes(f));
+  // deprecated and replacedBy retire a crop; they are not data it lacks.
+  const optional = Object.keys(schema.properties).filter(
+    (f) => !schema.required.includes(f) && !['deprecated', 'replacedBy'].includes(f),
+  );
   // Rootstocks apply only to trees and hardiness zones only to perennials, so
   // other crops are not missing them.
   const applies = (field, crop) =>
@@ -674,6 +694,26 @@ function checkCited(at, crop, sourceKind, citable) {
   const absent = [...new Set(cited.filter((f) => crop[f] === undefined))];
   if (absent.length)
     errors.push(`${at}: references cite ${absent.join(', ')}, which it does not have`);
+  return errors;
+}
+
+/**
+ * A deprecated record may name its replacement (#57): replacedBy needs
+ * deprecated, and must name another record of the same kind (a variety of the
+ * same crop) that is not deprecated itself, so plantings can move to it.
+ */
+function checkReplacements(at, records, byId) {
+  const errors = [];
+  for (const r of records) {
+    if (r.replacedBy === undefined) continue;
+    if (r.deprecated === undefined)
+      errors.push(`${at} "${r.id}": replacedBy is only for a deprecated record`);
+    const target = byId.get(r.replacedBy);
+    if (!target || target === r)
+      errors.push(`${at} "${r.id}": replacedBy "${r.replacedBy}" is not another record here`);
+    else if (target.deprecated !== undefined)
+      errors.push(`${at} "${r.id}": replacedBy "${r.replacedBy}" is deprecated too`);
+  }
   return errors;
 }
 

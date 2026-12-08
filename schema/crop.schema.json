@@ -263,6 +263,16 @@
       "type": "string",
       "maxLength": 500
     },
+    "deprecated": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300,
+      "description": "Why the crop is retired. It stays in the dataset, since ids never change: apps keep existing plantings of it but stop offering it for new ones."
+    },
+    "replacedBy": {
+      "$ref": "#/$defs/slug",
+      "description": "The crop to offer instead of a deprecated one, so plantings can move to it. Only with deprecated."
+    },
     "sources": {
       "type": "array",
       "minItems": 1,
@@ -481,6 +491,16 @@
         "notes": {
           "type": "string",
           "maxLength": 300
+        },
+        "deprecated": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300,
+          "description": "Why the variety is retired. It stays in the dataset, since ids never change: apps keep existing plantings of it but stop offering it for new ones."
+        },
+        "replacedBy": {
+          "$ref": "#/$defs/slug",
+          "description": "A variety of the same crop to offer instead, so plantings can move to it. Only with deprecated."
         }
       }
     },

@@ -51,6 +51,26 @@ new one, which orphans what people planted. Fix a name in `names`, not in the
 id. Choose ids with care: lower-case, hyphenated, the common English name
 (`pole-bean`, `tomato-cherry`).
 
+## Retiring a crop or variety
+
+Never delete a crop file or a variety: that orphans plantings. Mark it
+instead. `deprecated` says why, in a sentence a gardener could read
+("No source shows this variety is still sold"), and `replacedBy` may name
+the crop, or a variety of the same crop, to offer instead:
+
+```yaml
+- id: carrot-merida
+  name: Merida
+  deprecated: No source shows it is still sold.
+  replacedBy: carrot-napoli
+```
+
+A replacement must exist and must not be deprecated itself. Apps keep
+showing existing plantings of a deprecated record but stop offering it for
+new ones; release notes list what each release deprecates. A record is
+deprecated when it is wrong or cannot be backed by a reference (#78), not
+merely because it is less popular.
+
 ## What counts as a breaking change
 
 Releases follow semver, and apps importing the catalog rely on it:
