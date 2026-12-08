@@ -15,8 +15,8 @@ spacingCm:
   inRow: 15
   betweenRows: 75
 sowingDepthCm: 2.5
-germinationDays: { min: 6, max: 10 }
-temperatureC: { min: 10, optimal: 24, max: 32 }
+germinationDays: { min: 6, max: 14 }
+temperatureC: { min: 10, optimal: 18, max: 27 }
 minSoilTemperatureC: 16
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
@@ -25,14 +25,30 @@ cropCoefficients:
   end: 0.9
   stageDays: { initial: 20, development: 30, mid: 30, late: 10 }
 windows:
-  directSow: { frost: last, weeksEarliest: 1, weeksLatest: 4 }
-daysToMaturity: { min: 60, max: 70 }
+  directSow: { frost: last, weeksEarliest: 0, weeksLatest: 4 }
+daysToMaturity: { min: 60, max: 110 }
 varieties:
   - id: pole-bean-kentucky-wonder
     name: Kentucky Wonder
-    daysToMaturity: { min: 60, max: 70 }
+    daysToMaturity: { min: 70, max: 70 }
+    notes: An heirloom with vines 6 to 8 feet tall and flat pods 6 to 8 inches long.
 notes: Climbing vines that need a pole, trellis, or teepee about 2 m tall. Slower to start than bush beans but keep cropping until frost if picked often.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: umd-beans
+    fields: [names, use, lifeCycle, frostTolerance, sun, spacingCm, windows, daysToMaturity, notes]
+  - id: umn-beans
+    fields: [habit, water, feeding, sowingDepthCm, soilPh, notes]
+  - id: usu-beans
+    fields: [sun, water, feeding, sowingDepthCm, minSoilTemperatureC, windows, varieties]
+  - id: csu-vegetable-planting-guide
+    fields: [frostTolerance, sowingDepthCm, germinationDays, windows]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: territorial-bean-kentucky-wonder
+    fields: [varieties]

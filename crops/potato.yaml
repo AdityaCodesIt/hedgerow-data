@@ -15,7 +15,7 @@ spacingCm:
   inRow: 30
   betweenRows: 75
 sowingDepthCm: 10
-temperatureC: { min: 7, optimal: 18, max: 27 }
+temperatureC: { min: 7, optimal: 18, max: 24 }
 minSoilTemperatureC: 7
 soilPh: { min: 5.0, max: 6.5 }
 cropCoefficients:
@@ -25,13 +25,43 @@ cropCoefficients:
   stageDays: { initial: 25, development: 30, mid: 45, late: 30 }
 windows:
   directSow: { frost: last, weeksEarliest: -3, weeksLatest: 0 }
-daysToMaturity: { min: 70, max: 120 }
+daysToMaturity: { min: 90, max: 120 }
 varieties:
   - id: potato-yukon-gold
     name: Yukon Gold
-    daysToMaturity: { min: 70, max: 90 }
-notes: Grown from seed potatoes (tubers or pieces with eyes), not seed. Mound soil over the stems as they grow so tubers stay covered and green-free. Frost kills the leaves, but the tubers underground survive a light frost.
+    notes: An early-midseason, all-purpose potato, between waxy and floury.
+notes: Grown from seed potatoes (tubers or pieces with eyes), not seed. Mound soil over the stems as they grow so tubers stay covered and green-free. Plants stand a light frost but not a hard freeze.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: umd-potatoes
+    fields:
+      [
+        names,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        minSoilTemperatureC,
+        daysToMaturity,
+        notes,
+      ]
+  - id: umn-potatoes
+    fields: [habit, water, feeding, spacingCm, sowingDepthCm, soilPh, varieties, notes]
+  - id: usu-potatoes
+    fields: [spacingCm, sowingDepthCm, windows, varieties]
+  - id: csu-vegetable-planting-guide
+    fields: [frostTolerance, minSoilTemperatureC, windows]
+  - id: illinois-cool-season
+    fields: [frostTolerance, windows]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: johnnys-potato-yukon-gold
+    fields: [varieties]

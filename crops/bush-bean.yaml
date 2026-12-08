@@ -15,8 +15,8 @@ spacingCm:
   inRow: 10
   betweenRows: 45
 sowingDepthCm: 2.5
-germinationDays: { min: 6, max: 10 }
-temperatureC: { min: 10, optimal: 24, max: 32 }
+germinationDays: { min: 6, max: 14 }
+temperatureC: { min: 10, optimal: 18, max: 27 }
 minSoilTemperatureC: 16
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
@@ -25,14 +25,41 @@ cropCoefficients:
   end: 0.9
   stageDays: { initial: 20, development: 30, mid: 30, late: 10 }
 windows:
-  directSow: { frost: last, weeksEarliest: 1, weeksLatest: 4 }
+  directSow: { frost: last, weeksEarliest: 0, weeksLatest: 4 }
 daysToMaturity: { min: 50, max: 60 }
 varieties:
   - id: bush-bean-provider
     name: Provider
-    daysToMaturity: { min: 50, max: 55 }
-notes: Compact plants that need no support and crop over a few weeks. Seed rots in cold, wet soil, so wait for it to warm.
+    daysToMaturity: { min: 55, max: 55 }
+    notes: Tolerates cooler soil, so it can be sown before most other beans.
+notes: Compact plants that need no support and crop for two to three weeks. Seed germinates poorly in soil below about 16 °C (60 °F), so wait for it to warm.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: umd-beans
+    fields: [names, use, lifeCycle, frostTolerance, sun, spacingCm, windows, daysToMaturity]
+  - id: umn-beans
+    fields: [habit, water, feeding, spacingCm, sowingDepthCm, soilPh, notes]
+  - id: usu-beans
+    fields:
+      [
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        minSoilTemperatureC,
+        windows,
+        daysToMaturity,
+        notes,
+      ]
+  - id: csu-vegetable-planting-guide
+    fields: [frostTolerance, sowingDepthCm, germinationDays, windows]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: territorial-bean-provider
+    fields: [varieties]

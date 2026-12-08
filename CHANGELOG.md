@@ -36,6 +36,11 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - pea: lowest growing temperature 7 °C, fall sowing 10 to 9 weeks before the first frost, and days to maturity 50 to 70. Sugar Snap takes 58 days;
   - leek: germination 7 to 12 days, growing temperatures 7 to 29 °C, lowest soil temperature 4 °C, and soil pH 6.0 to 7.0;
   - Swiss chard: heavy feeding, germination 7 to 14 days, highest growing temperature 24 °C, lowest soil temperature 4 °C, and a new fall sowing window (10 to 6 weeks before the first frost). Bright Lights takes 56 days.
+- Asparagus, bush bean, pole bean, potato, and sweet corn cite a reference for every value (#78). Checking them corrected:
+  - asparagus: hardiness zones 2 to 9, and crowns planted 4 to 3 weeks before the last frost;
+  - beans: germination 6 to 14 days, growing temperatures 10 to 27 °C (best 18 °C), and sowing from the last frost date. Pole beans take 60 to 110 days, and Kentucky Wonder 70; Provider takes 55;
+  - potato: highest growing temperature 24 °C and days to maturity 90 to 120. Yukon Gold's days are removed, as no source we could read gives them;
+  - sweet corn: sowing depth 2.5 cm, germination 5 to 10 days, soil pH 5.8 to 7.0, sowing from the last frost date, and days to maturity 60 to 90. Golden Bantam takes 85.
 
 ### Documentation
 
