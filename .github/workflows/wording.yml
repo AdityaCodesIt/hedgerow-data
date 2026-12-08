@@ -3,13 +3,14 @@ name: Check wording
 # Values must be in our own words (CONTRIBUTING.md). Compare each value that
 # cites a reference with the page it points to and fail on 8 or more words in
 # a row shared with it (scripts/wording.mjs). Runs on pull requests that
-# change pests or companions, and weekly, since a guide can change too. It
+# change pests, companions, or crops, and weekly, since a guide can change too. It
 # needs the network, so it is not a required check.
 on:
   pull_request:
     paths:
       - 'pests.yaml'
       - 'companions.yaml'
+      - 'crops/**'
       - 'references.yaml'
       - 'scripts/wording.mjs'
       - '.github/workflows/wording.yml'
