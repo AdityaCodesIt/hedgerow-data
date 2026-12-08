@@ -129,6 +129,14 @@ export function validate(data, schema = readSchema()) {
       if (!sourceIds.has(s.source)) errors.push(`${at}: unknown source "${s.source}"`);
     }
     errors.push(...checkProvenance(at, crop, sourceKind));
+    if (crop.references) {
+      cite(
+        `${at} references`,
+        crop.references.map((r) => r.id),
+        true,
+      );
+      errors.push(...checkCited(at, crop, sourceKind, citableFields(schema)));
+    }
     errors.push(...checkPlausible(at, crop));
     for (const [method, w] of Object.entries(crop.windows)) {
       if (w.weeksEarliest > w.weeksLatest)
@@ -664,6 +672,33 @@ function checkProvenance(at, crop, sourceKind) {
   if (kinds.has('bootstrap') && !kinds.has('curation')) {
     errors.push(`${at}: a bootstrap source must be checked by a curator; add the curation source`);
   }
+  return errors;
+}
+
+/** The crop fields that hold values and so must be cited (crop.schema.json). */
+function citableFields(schema) {
+  return schema.properties.references.items.properties.fields.items.enum;
+}
+
+/**
+ * Every value field a crop has is cited: by a reference that names it, or by
+ * a reference source in sources (Wikidata for taxonomy). A curation source
+ * does not count: it says who wrote the value, not where it comes from.
+ */
+function checkCited(at, crop, sourceKind, citable) {
+  const cited = crop.references.flatMap((r) => r.fields);
+  const covered = new Set([
+    ...cited,
+    ...crop.sources
+      .filter((s) => sourceKind.get(s.source) === 'reference')
+      .flatMap((s) => s.fields ?? []),
+  ]);
+  const errors = [];
+  const missing = citable.filter((f) => crop[f] !== undefined && !covered.has(f));
+  if (missing.length) errors.push(`${at}: no reference cites ${missing.join(', ')}`);
+  const absent = [...new Set(cited.filter((f) => crop[f] === undefined))];
+  if (absent.length)
+    errors.push(`${at}: references cite ${absent.join(', ')}, which it does not have`);
   return errors;
 }
 

@@ -2,12 +2,12 @@
 // each text value that cites a reference with an address, fetch the page and
 // flag any run of RUN or more words the value shares with it. Short shared
 // phrases ("insecticidal soap", "the label is the law") are fine; a shared
-// sentence is not. Needs the network, so it runs weekly and when pests or
-// companions change, not as a required check.
+// sentence is not. Needs the network, so it runs weekly and when pests,
+// companions, or crops change, not as a required check.
 //
 //   node scripts/wording.mjs           report, exit 1 when a run is found
 //   node scripts/wording.mjs --json    the same, as JSON
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { parse } from 'yaml';
 
 /** Words shared in a row that count as copied. */
@@ -76,7 +76,7 @@ export function copiedRuns(value, page, n = RUN) {
 }
 
 /** Text values and the reference ids they rest on, with where each is. */
-export function citedValues(pests, companions) {
+export function citedValues(pests, companions, crops = []) {
   const out = [];
   const steps = (controls) => Object.values(controls ?? {}).flatMap((list) => list ?? []);
   for (const pest of pests) {
@@ -105,6 +105,21 @@ export function citedValues(pests, companions) {
       refs: pair.references ?? [],
     });
   }
+  // A crop's notes rest on the references citing notes; variety notes on those citing varieties.
+  for (const crop of crops) {
+    const citing = (field) =>
+      (crop.references ?? []).filter((r) => r.fields.includes(field)).map((r) => r.id);
+    if (crop.notes)
+      out.push({ where: `crops/${crop.id}`, text: crop.notes, refs: citing('notes') });
+    for (const variety of crop.varieties ?? []) {
+      if (!variety.notes) continue;
+      out.push({
+        where: `crops/${crop.id} (${variety.name})`,
+        text: variety.notes,
+        refs: citing('varieties'),
+      });
+    }
+  }
   return out;
 }
 
@@ -122,7 +137,10 @@ async function fetchPage(url) {
 async function main() {
   const read = (file) => parse(readFileSync(new URL(`../${file}`, import.meta.url), 'utf8'));
   const references = new Map(read('references.yaml').map((r) => [r.id, r]));
-  const values = citedValues(read('pests.yaml'), read('companions.yaml'));
+  const crops = readdirSync(new URL('../crops/', import.meta.url))
+    .filter((f) => f.endsWith('.yaml'))
+    .map((f) => read(`crops/${f}`));
+  const values = citedValues(read('pests.yaml'), read('companions.yaml'), crops);
 
   const pages = new Map();
   const unread = [];

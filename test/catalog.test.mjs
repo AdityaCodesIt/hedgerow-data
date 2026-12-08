@@ -153,6 +153,38 @@ test('sources need an allowed license and a kind; taxonomy needs a reference sou
   assert.match(errors, /tomato.yaml: family must be credited to a reference source/);
 });
 
+test('a crop that cites references must cite every value field it has (#78)', () => {
+  const data = clone(load());
+  const tomato = tomatoOf(data).crop;
+  const valueFields = Object.keys(tomato).filter(
+    (f) => !['id', 'wikidataId', 'sources', 'scientificName', 'family'].includes(f),
+  );
+  tomato.references = [{ id: 'umn-companion-planting', fields: valueFields }];
+  assert.deepEqual(
+    validate(data).filter((e) => e.includes('tomato')),
+    [],
+    'Wikidata covers taxonomy; the reference covers the rest',
+  );
+
+  tomato.references = [
+    { id: 'umn-companion-planting', fields: valueFields.filter((f) => f !== 'soilPh') },
+    { id: 'no-such-guide', fields: ['soilPh', 'rootstocks'] },
+  ];
+  const errors = validate(data).join('\n');
+  assert.match(errors, /tomato.yaml references: unknown reference "no-such-guide"/);
+  assert.match(errors, /tomato.yaml: references cite rootstocks, which it does not have/);
+
+  tomato.references = [{ id: 'umn-companion-planting', fields: ['spacingCm'] }];
+  tomato.sources = [
+    { source: 'wikidata', fields: ['scientificName', 'family'] },
+    { source: 'hand-curation', fields: ['soilPh'] },
+  ];
+  const missing = validate(data).find((e) => e.includes('no reference cites')) ?? '';
+  assert.match(missing, /soilPh/, 'a curation source is not a citation');
+  assert.match(missing, /cropCoefficients/);
+  assert.doesNotMatch(missing, /spacingCm|scientificName/);
+});
+
 test('a bootstrap source needs a curator', () => {
   const data = clone(load());
   tomatoOf(data).crop.sources = [
@@ -275,7 +307,8 @@ test('the completeness report lists optional fields each crop leaves out', () =>
   const withTemperature = load().crops.filter((c) => c.crop.temperatureC).length;
   assert.match(report, new RegExp(`\\| \`temperatureC\` \\| ${withTemperature} \\|`));
   assert.match(report, /\| apple \| [^|]*temperatureC/);
-  assert.doesNotMatch(report, /\| tomato \|/);
+  // Tomato has every optional field but references, which no crop cites yet (#78).
+  assert.match(report, /\| tomato \| references \|/);
 });
 
 test('a built release matches the release-file schema', () => {
@@ -684,6 +717,18 @@ test('the wording check flags 8 words in a row shared with a source, and nothing
       },
     ],
     [{ crops: ['basil', 'tomato'], kind: 'helps', reason: 'Fewer thrips.', references: ['x'] }],
+    [
+      {
+        id: 'basil',
+        notes: 'Pinch the tips.',
+        varieties: [{ name: 'Genovese', notes: 'Large leaves.' }, { name: 'Thai' }],
+        references: [
+          { id: 'guide', fields: ['notes', 'spacingCm'] },
+          { id: 'catalog', fields: ['varieties'] },
+        ],
+      },
+      { id: 'dill', notes: 'Self-sows.' },
+    ],
   );
   assert.deepEqual(
     values.map((v) => [v.where, v.text, v.refs]),
@@ -693,6 +738,9 @@ test('the wording check flags 8 words in a row shared with a source, and nothing
       ['pests/aphids (Minnesota, USA)', 'All season.', ['umn-aphids']],
       ['pests/aphids (Minnesota, USA)', 'Soap.', ['umn-aphids']],
       ['companions/basil+tomato (helps)', 'Fewer thrips.', ['x']],
+      ['crops/basil', 'Pinch the tips.', ['guide']],
+      ['crops/basil (Genovese)', 'Large leaves.', ['catalog']],
+      ['crops/dill', 'Self-sows.', []],
     ],
   );
 });
