@@ -98,8 +98,9 @@ the enemies of a pest in `pests.yaml` names it in `pests`.
 Every guide, paper, database, or regulation behind a value is listed once in
 `references.yaml`, and `schema/reference.schema.json` says what an entry
 needs: an `id`, its `title`, `publisher`, `authors` and `year` where known,
-its `kind` (extension, journal, report, database, or regulation), and its
-`url`. A source in `sources.yaml` follows `schema/source.schema.json`: an
+its `kind` (extension, journal, report, database, regulation, or catalog),
+and its `url`. A `catalog` is a seed company's page: cite one only for a
+variety fact that extension guides and papers do not give. A source in `sources.yaml` follows `schema/source.schema.json`: an
 `id`, `name`, `kind`, a CC0-compatible `license`, and its `url`. The
 validator checks both files against their schemas. Prefer a DOI (`https://doi.org/...`) for a paper.
 Leave the url out only when no checkable address exists, and say why in

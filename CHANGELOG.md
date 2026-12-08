@@ -21,6 +21,7 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
+- A reference can be a seed company's catalog page (`kind: catalog`), cited only for variety facts that guides and papers do not give (#78).
 - A crop can cite the guides, papers, and databases behind each of its values: `references` lists ids from `references.yaml` and the fields each supports. A crop that cites references must cite every value it has, soil pH and crop coefficients included; the completeness report lists the crops that do not cite them yet (#78).
 - A crop or variety can be retired without deleting it: `deprecated` says why, and `replacedBy` names what to offer instead. Release notes list what each release deprecates (#57).
 - `sources.yaml` and `references.yaml` have JSON Schemas (`schema/source.schema.json`, `schema/reference.schema.json`), attached to each release with the others; the release-file schema uses them. A source must have a URL, and the validator checks both files against their schemas (#78).
@@ -28,6 +29,8 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 ### Improvements
 
 ### Bug fixes
+
+- Carrot cites a reference for every value (#78). Checking them corrected its highest growing temperature (24 °C, not 27) and days to maturity (65 to 75, not 60 to 80), and rewrote its variety notes, which said Oregon State lists all five as winter varieties; each now says what its source does.
 
 ### Documentation
 

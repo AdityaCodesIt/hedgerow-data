@@ -16,7 +16,7 @@ spacingCm:
   betweenRows: 30
 sowingDepthCm: 0.6
 germinationDays: { min: 10, max: 21 }
-temperatureC: { min: 7, optimal: 18, max: 27 }
+temperatureC: { min: 7, optimal: 18, max: 24 }
 minSoilTemperatureC: 7
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
@@ -26,28 +26,61 @@ cropCoefficients:
   stageDays: { initial: 30, development: 40, mid: 60, late: 20 }
 windows:
   directSow: { frost: last, weeksEarliest: -3, weeksLatest: 2 }
-daysToMaturity: { min: 60, max: 80 }
+daysToMaturity: { min: 65, max: 75 }
 varieties:
   - id: carrot-danvers
     name: Danvers
     daysToMaturity: { min: 65, max: 75 }
   - id: carrot-bolero
     name: Bolero
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    notes: A Nantes type with thick roots 7 to 8 inches long; keeps well, so suits a fall crop stored through winter.
   - id: carrot-napoli
     name: Napoli
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    notes: Early, and also suited to a fall crop.
   - id: carrot-merida
     name: Merida
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    notes: A Nantes type sown in late September or early October and pulled the next May or June; slow to bolt.
   - id: carrot-red-core-chantenay
     name: Red Core Chantenay
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    notes: A Chantenay type, short and broad-shouldered, so it copes with shallow or heavy soil better than long types.
   - id: carrot-yaya
     name: YaYa
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    notes: Early, with mild, crisp roots 5 to 6 inches long.
 notes: Sow where it will grow; carrots do not transplant. Keep the seedbed moist until seedlings appear, and thin to the in-row spacing. Grown as an annual; it flowers in its second year.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: umd-carrots
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        feeding,
+        spacingCm,
+        minSoilTemperatureC,
+        daysToMaturity,
+        varieties,
+        notes,
+      ]
+  - id: umn-carrots-parsnips
+    fields: [water, soilPh, windows, notes]
+  - id: usu-carrots
+    fields: [spacingCm, sowingDepthCm, germinationDays, windows]
+  - id: csu-vegetable-planting-guide
+    fields: [use, frostTolerance, sowingDepthCm, germinationDays, daysToMaturity]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: osu-carrots
+    fields: [sun, spacingCm, varieties]
+  - id: uky-nep246-carrots
+    fields: [varieties]
+  - id: territorial-carrot-merida
+    fields: [varieties]

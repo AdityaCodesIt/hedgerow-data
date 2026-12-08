@@ -12,7 +12,10 @@
     "publisher": { "type": "string", "pattern": "\\S" },
     "authors": { "type": "string", "pattern": "\\S" },
     "year": { "type": "integer", "minimum": 1800, "maximum": 2100 },
-    "kind": { "enum": ["extension", "journal", "report", "database", "regulation"] },
+    "kind": {
+      "enum": ["extension", "journal", "report", "database", "regulation", "catalog"],
+      "description": "catalog: a seed company's page, cited only for variety facts (days to maturity, when to sow a variety) that guides rarely give."
+    },
     "url": {
       "type": "string",
       "pattern": "^https://\\S+$",

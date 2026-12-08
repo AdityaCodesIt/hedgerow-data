@@ -3,7 +3,8 @@
 # and sources.yaml lists where data comes from. Entries cite these by id in
 # `references`; the free-text `reference` beside it stays for readers.
 #
-#   kind      extension | journal | report | database | regulation
+#   kind      extension | journal | report | database | regulation | catalog
+#             (catalog: a seed company's page, for variety facts only)
 #   url       the page itself; a weekly link check reports any that break.
 #             Left out only when no checkable address is known (say why in
 #             note).
@@ -126,6 +127,14 @@
   kind: extension
   url: https://extension.umn.edu/plant-diseases/fire-blight
 
+- id: umn-carrots-parsnips
+  title: Growing carrots and parsnips in home gardens
+  publisher: University of Minnesota Extension
+  authors: M. Schuh, J. MacKenzie
+  year: 2022
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-carrots-and-parsnips
+
 # Extension guides: Clemson
 - id: clemson-plant-partners
   title: 'Plant Partners: 5 Benefits of Companion Planting'
@@ -232,6 +241,47 @@
   kind: extension
   note: No address could be checked; the newsletter's site was not reachable when this was recorded.
 
+- id: csu-vegetable-planting-guide
+  title: Vegetable planting guide (CMG GardenNotes 720)
+  publisher: Colorado State University Extension
+  authors: D. Whiting, C. O'Meara, C. Wilson
+  kind: extension
+  url: https://extension.colostate.edu/resource/vegetable-planting-guide/
+- id: uc-vegetable-characteristics
+  title: Vegetable characteristics (31-043C)
+  publisher: University of California Cooperative Extension, Placer and Nevada Counties
+  authors: C. Fake
+  year: 2011
+  kind: extension
+  url: https://oc4h.ucanr.edu/sites/default/files/2017-01/142583.pdf
+  note: Its optimum, minimum, and maximum air temperatures follow Knott's Handbook for Vegetable Growers.
+- id: umd-carrots
+  title: Growing carrots in a home garden
+  publisher: University of Maryland Extension
+  year: 2023
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-carrots-home-garden
+- id: usu-carrots
+  title: How to grow carrots in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/carrots-in-the-garden.php
+- id: osu-carrots
+  title: Carrots (Guides for beginning gardeners)
+  publisher: Oregon State University Extension Service
+  year: 2021
+  kind: extension
+  url: https://extension.oregonstate.edu/imported-publication/carrots
+- id: uky-nep246-carrots
+  title: Carrots (NEP-246, Growing your own)
+  publisher: University of Kentucky Cooperative Extension
+  authors: E. Olsen, R. Durham, R. Rudolph
+  year: 2025
+  kind: extension
+  url: https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/NEP246.pdf
+
 # Research
 - id: riesselman-2006
   title: Companion planting trials (Iowa State Research Farm Progress Reports 295)
@@ -283,6 +333,14 @@
   kind: journal
   url: https://doi.org/10.4236/ajps.2020.1112134
 
+- id: fao-56
+  title: 'Crop evapotranspiration: guidelines for computing crop water requirements (FAO Irrigation and Drainage Paper 56), chapter 6: single crop coefficient (Tables 11 and 12)'
+  publisher: Food and Agriculture Organization of the United Nations
+  authors: R. G. Allen, L. S. Pereira, D. Raes, M. Smith
+  year: 1998
+  kind: report
+  url: https://www.fao.org/4/x0490e/x0490e0b.htm
+
 # Databases and regulations
 - id: eppo-gd
   title: EPPO Global Database
@@ -296,3 +354,10 @@
   kind: regulation
   url: https://www.ecfr.gov/current/title-7/subtitle-B/chapter-I/subchapter-M/part-205
   terms: Public domain (U.S. government work).
+
+# Seed catalogs: variety facts only
+- id: territorial-carrot-merida
+  title: Merida carrot
+  publisher: Territorial Seed Company
+  kind: catalog
+  url: https://territorialseed.com/products/carrot-merida
