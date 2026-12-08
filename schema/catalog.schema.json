@@ -28,21 +28,7 @@
         }
       }
     },
-    "sources": {
-      "type": "array",
-      "items": {
-        "type": "object",
-        "required": ["id", "name", "kind", "license"],
-        "properties": {
-          "id": { "type": "string" },
-          "name": { "type": "string" },
-          "kind": { "enum": ["reference", "curation", "bootstrap"] },
-          "license": { "type": "string" },
-          "url": { "type": "string" },
-          "note": { "type": "string" }
-        }
-      }
-    },
+    "sources": { "type": "array", "items": { "$ref": "source.schema.json" } },
     "crops": { "type": "array", "items": { "$ref": "crop.schema.json" } },
     "companions": {
       "type": "array",
@@ -281,22 +267,7 @@
     "references": {
       "type": "array",
       "description": "Every guide, paper, database, and regulation the catalog cites, by id. Not data sources: the facts are written in our own words.",
-      "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": ["id", "title", "publisher", "kind"],
-        "properties": {
-          "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
-          "title": { "type": "string" },
-          "publisher": { "type": "string" },
-          "authors": { "type": "string" },
-          "year": { "type": "integer" },
-          "kind": { "enum": ["extension", "journal", "report", "database", "regulation"] },
-          "url": { "type": "string", "pattern": "^https://" },
-          "terms": { "type": "string", "description": "What the publisher says about reuse." },
-          "note": { "type": "string" }
-        }
-      }
+      "items": { "$ref": "reference.schema.json" }
     }
   },
   "$defs": {

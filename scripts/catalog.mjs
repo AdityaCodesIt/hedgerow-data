@@ -47,9 +47,6 @@ const PEST_BENEFITS = new Set([
   'attracts-beneficials',
   'shares-pests',
 ]);
-/** Licenses whose terms allow CC0 output. Anything else (BY-SA, NC, unknown) is refused. */
-const ALLOWED_LICENSES = new Set(['CC0-1.0', 'Public domain']);
-const SOURCE_KINDS = new Set(['reference', 'curation', 'bootstrap']);
 const ROOTSTOCK_ORDER = ['dwarf', 'semiDwarf', 'standard'];
 /**
  * In-row spacing a plant of each habit can plausibly have, in cm. Wide enough
@@ -89,18 +86,11 @@ export function validate(data, schema = readSchema()) {
   const familyIds = idSet(data.families, 'families.yaml', errors);
   const sourceIds = idSet(data.sources, 'sources.yaml', errors);
   const cite = citations(data.references ?? [], errors);
-  const sourceKind = new Map();
-  for (const src of Array.isArray(data.sources) ? data.sources : []) {
-    if (!ALLOWED_LICENSES.has(src?.license)) {
-      errors.push(
-        `sources.yaml: "${src?.id}" has license "${src?.license}"; only ${[...ALLOWED_LICENSES].join(', ')} allow CC0 output`,
-      );
-    }
-    if (!SOURCE_KINDS.has(src?.kind)) {
-      errors.push(`sources.yaml: "${src?.id}" needs a kind: ${[...SOURCE_KINDS].join(', ')}`);
-    }
-    sourceKind.set(src?.id, src?.kind);
-  }
+  // A source's license must allow CC0 output (schema/source.schema.json).
+  checkEntries(data.sources, 'sources.yaml', 'source.schema.json', errors);
+  const sourceKind = new Map(
+    (Array.isArray(data.sources) ? data.sources : []).map((s) => [s?.id, s?.kind]),
+  );
   const cropIds = new Set();
   const varietyIds = new Set();
   const englishNames = new Map();
@@ -359,8 +349,6 @@ function checkControls(at, name, controls) {
   return errors;
 }
 
-const REFERENCE_KINDS = new Set(['extension', 'journal', 'report', 'database', 'regulation']);
-
 /**
  * Checks references.yaml, and returns cite(at, ids, required): the ids an
  * entry cites must be in it, and an entry that needs a citation must cite one.
@@ -368,20 +356,7 @@ const REFERENCE_KINDS = new Set(['extension', 'journal', 'report', 'database', '
  */
 function citations(references, errors) {
   const ids = idSet(references, 'references.yaml', errors);
-  for (const ref of Array.isArray(references) ? references : []) {
-    const at = `references.yaml ${ref?.id ?? ''}`.trim();
-    if (!/^[a-z0-9][a-z0-9-]*$/.test(ref?.id ?? ''))
-      errors.push(`${at}: id must be lower case with hyphens`);
-    for (const field of ['title', 'publisher'])
-      if (typeof ref?.[field] !== 'string' || !ref[field].trim())
-        errors.push(`${at}: ${field} is required`);
-    if (!REFERENCE_KINDS.has(ref?.kind))
-      errors.push(`${at}: kind must be one of ${[...REFERENCE_KINDS].join(', ')}`);
-    if (ref?.url !== undefined && !/^https:\/\/\S+$/.test(ref.url))
-      errors.push(`${at}: url must be an https address`);
-    if (ref?.url === undefined && !ref?.note?.trim())
-      errors.push(`${at}: without a url, a note must say why there is none`);
-  }
+  checkEntries(references, 'references.yaml', 'reference.schema.json', errors);
   const used = new Set();
   const cite = (at, cited, required) => {
     if (cited === undefined) {
@@ -880,8 +855,21 @@ export function checkIcons(cropIds, dir = join(ROOT, 'icons')) {
   return errors;
 }
 
-function readSchema() {
-  return JSON.parse(readFileSync(join(ROOT, 'schema', 'crop.schema.json'), 'utf8'));
+function readSchema(name = 'crop.schema.json') {
+  return JSON.parse(readFileSync(join(ROOT, 'schema', name), 'utf8'));
+}
+
+/** Checks each entry of a registry file against its schema, as "file id: /field message". */
+function checkEntries(list, file, schemaName, errors) {
+  const check = new Ajv2020({ allErrors: true, strict: true }).compile(readSchema(schemaName));
+  for (const entry of Array.isArray(list) ? list : []) {
+    if (check(entry)) continue;
+    const at = `${file} ${entry?.id ?? ''}`.trim();
+    for (const e of check.errors ?? []) {
+      if (e.keyword === 'if') continue; // its "then" error says what is missing
+      errors.push(`${at}: ${e.instancePath || '/'} ${e.message}`);
+    }
+  }
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

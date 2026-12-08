@@ -22,6 +22,7 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 ### New features
 
 - A crop can cite the guides, papers, and databases behind each of its values: `references` lists ids from `references.yaml` and the fields each supports. A crop that cites references must cite every value it has, soil pH and crop coefficients included; the completeness report lists the crops that do not cite them yet (#78).
+- `sources.yaml` and `references.yaml` have JSON Schemas (`schema/source.schema.json`, `schema/reference.schema.json`), attached to each release with the others; the release-file schema uses them. A source must have a URL, and the validator checks both files against their schemas (#78).
 
 ### Improvements
 
