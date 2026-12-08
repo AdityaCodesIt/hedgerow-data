@@ -147,8 +147,16 @@ test('sources need an allowed license and a kind; taxonomy needs a reference sou
   const tomato = tomatoOf(data).crop;
   tomato.sources = [{ source: 'hand-curation' }];
   const errors = validate(data).join('\n');
-  assert.match(errors, /"some-wiki" has license "CC-BY-SA-4.0"/);
-  assert.match(errors, /"some-wiki" needs a kind/);
+  assert.match(
+    errors,
+    /sources.yaml some-wiki: \/license must be equal to one of the allowed values/,
+  );
+  assert.match(errors, /sources.yaml some-wiki: \/ must have required property 'kind'/);
+  data.sources.push({ id: 'my-notes', name: 'My notes', kind: 'curation', license: 'CC0-1.0' });
+  assert.match(
+    validate(data).join('\n'),
+    /sources.yaml my-notes: \/ must have required property 'url'/,
+  );
   assert.match(errors, /tomato.yaml: scientificName must be credited to a reference source/);
   assert.match(errors, /tomato.yaml: family must be credited to a reference source/);
 });
@@ -315,7 +323,8 @@ test('a built release matches the release-file schema', () => {
   const schema = (name) =>
     JSON.parse(readFileSync(new URL(`../schema/${name}`, import.meta.url), 'utf8'));
   const ajv = new Ajv2020({ allErrors: true, strict: true });
-  ajv.addSchema(schema('crop.schema.json'));
+  for (const name of ['crop.schema.json', 'source.schema.json', 'reference.schema.json'])
+    ajv.addSchema(schema(name));
   const check = ajv.compile(schema('catalog.schema.json'));
   assert.ok(check(build(load(), '1.2.3')), JSON.stringify(check.errors));
   assert.equal(check({ ...build(load(), '1.2.3'), license: 'CC-BY-4.0' }), false);
@@ -614,13 +623,10 @@ test('citations name ids from references.yaml, and every reference is cited', ()
   const errors = validate(data).join('\n');
   assert.match(errors, /references must cite ids from references.yaml/);
   assert.match(errors, /unknown reference "no-such-guide"/);
-  assert.match(errors, /Bad_Id: id must be lower case with hyphens/);
-  assert.match(
-    errors,
-    /Bad_Id: kind must be one of extension, journal, report, database, regulation/,
-  );
-  assert.match(errors, /Bad_Id: url must be an https address/);
-  assert.match(errors, /unused-guide: without a url, a note must say why there is none/);
+  assert.match(errors, /Bad_Id: \/id must match pattern/);
+  assert.match(errors, /Bad_Id: \/kind must be equal to one of the allowed values/);
+  assert.match(errors, /Bad_Id: \/url must match pattern/);
+  assert.match(errors, /unused-guide: \/ must have required property 'note'/);
   assert.match(errors, /unused-guide: nothing cites it; remove it/);
 });
 

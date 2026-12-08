@@ -76,9 +76,12 @@ the enemies of a pest in `pests.yaml` names it in `pests`.
 ## Citing guides and papers
 
 Every guide, paper, database, or regulation behind a value is listed once in
-`references.yaml`: an `id`, its `title`, `publisher`, `authors` and `year`
-where known, its `kind` (extension, journal, report, database, or
-regulation), and its `url`. Prefer a DOI (`https://doi.org/...`) for a paper.
+`references.yaml`, and `schema/reference.schema.json` says what an entry
+needs: an `id`, its `title`, `publisher`, `authors` and `year` where known,
+its `kind` (extension, journal, report, database, or regulation), and its
+`url`. A source in `sources.yaml` follows `schema/source.schema.json`: an
+`id`, `name`, `kind`, a CC0-compatible `license`, and its `url`. The
+validator checks both files against their schemas. Prefer a DOI (`https://doi.org/...`) for a paper.
 Leave the url out only when no checkable address exists, and say why in
 `note`; record a publisher's reuse terms in `terms` when it states them, or
 that it states none.
