@@ -13,9 +13,9 @@ water: moderate
 feeding: light
 spacingCm:
   inRow: 3
-  betweenRows: 20
+  betweenRows: 25
 sowingDepthCm: 1
-germinationDays: { min: 3, max: 7 }
+germinationDays: { min: 3, max: 10 }
 temperatureC: { min: 4, optimal: 16, max: 24 }
 minSoilTemperatureC: 4
 soilPh: { min: 6.0, max: 7.0 }
@@ -25,27 +25,78 @@ cropCoefficients:
   end: 0.85
   stageDays: { initial: 5, development: 10, mid: 15, late: 5 }
 windows:
-  directSow: { frost: last, weeksEarliest: -5, weeksLatest: 2 }
-  fallSow: { frost: first, weeksEarliest: -6, weeksLatest: -2 }
-daysToMaturity: { min: 22, max: 30 }
+  directSow: { frost: last, weeksEarliest: -4, weeksLatest: 2 }
+  fallSow: { frost: first, weeksEarliest: -6, weeksLatest: -4 }
+daysToMaturity: { min: 21, max: 60 }
 varieties:
   - id: radish-cherry-belle
     name: Cherry Belle
-    daysToMaturity: { min: 22, max: 25 }
+    daysToMaturity: { min: 21, max: 25 }
   - id: radish-french-breakfast
     name: French Breakfast
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    daysToMaturity: { min: 25, max: 30 }
+    notes: Oblong red roots 2 to 3 inches long with white tips; does well from spring into summer.
   - id: radish-misato-rose
     name: Misato Rose
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    daysToMaturity: { min: 60, max: 60 }
+    notes: A winter radish with rose-pink flesh, sown in late summer for an autumn crop; it stores well.
   - id: radish-pink-beauty
     name: Pink Beauty
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    daysToMaturity: { min: 28, max: 28 }
+    notes: Magenta-pink roots with crisp white flesh.
   - id: radish-starburst
     name: Starburst
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: Fast and easy. Sow a short row every week or two; roots turn woody and hot if left in the ground or grown in summer heat.
+    daysToMaturity: { min: 60, max: 60 }
+    notes: A watermelon type, white outside with fuchsia flesh; best sown in early spring or fall.
+notes: Fast and easy. Sow a short row every week or two; roots turn woody and hot if left in the ground or grown in summer heat. Winter radishes are slower, sown in mid to late summer, and keep for months in cold storage.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: umd-radishes
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        windows,
+        notes,
+      ]
+  - id: usu-radishes
+    fields:
+      [spacingCm, sowingDepthCm, germinationDays, minSoilTemperatureC, windows, varieties, notes]
+  - id: msstate-radishes
+    fields: [daysToMaturity, varieties]
+  - id: illinois-radishes
+    fields: [windows, varieties, notes]
+  - id: umn-radishes
+    fields: [water, soilPh, daysToMaturity]
+  - id: csu-vegetable-planting-guide
+    fields:
+      [frostTolerance, sowingDepthCm, germinationDays, minSoilTemperatureC, windows, daysToMaturity]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: cce-warren-fall-planting
+    fields: [windows]
+  - id: territorial-radish-cherry-belle
+    fields: [varieties]
+  - id: fedco-radish-cherry-belle
+    fields: [varieties]
+  - id: territorial-radish-french-breakfast
+    fields: [varieties]
+  - id: fedco-radish-misato-rose
+    fields: [varieties]
+  - id: renees-radish-pink-beauty
+    fields: [varieties]
+  - id: territorial-radish-starburst
+    fields: [varieties]

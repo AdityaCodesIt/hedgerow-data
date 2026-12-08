@@ -134,6 +134,32 @@
   year: 2022
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-carrots-and-parsnips
+- id: umn-peas
+  title: Growing peas in home gardens
+  publisher: University of Minnesota Extension
+  authors: A. Tong, M. Schuh, J. MacKenzie
+  year: 2024
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-peas
+- id: umn-radishes
+  title: Growing radishes in home gardens
+  publisher: University of Minnesota Extension
+  authors: M. Schuh, J. MacKenzie
+  year: 2024
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-radishes
+- id: umn-leeks
+  title: Growing leeks in home gardens
+  publisher: University of Minnesota Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-leeks-home-gardens
+- id: umn-spinach-swiss-chard
+  title: Growing spinach and Swiss chard in home gardens
+  publisher: University of Minnesota Extension
+  year: 2022
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-spinach-and-swiss-chard
 
 # Extension guides: Clemson
 - id: clemson-plant-partners
@@ -281,6 +307,92 @@
   year: 2025
   kind: extension
   url: https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/NEP246.pdf
+- id: umd-radishes
+  title: Growing radishes in a home garden
+  publisher: University of Maryland Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-radishes-home-garden
+- id: umd-peas
+  title: Growing green peas in a home garden
+  publisher: University of Maryland Extension
+  year: 2024
+  kind: extension
+  url: https://extension.umd.edu/resource/peas
+- id: umd-leeks
+  title: Growing leeks in a home garden
+  publisher: University of Maryland Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-leeks-home-garden
+- id: umd-swiss-chard
+  title: Growing Swiss chard in a home garden
+  publisher: University of Maryland Extension
+  year: 2023
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-swiss-chard-home-garden
+- id: usu-radishes
+  title: How to grow radishes in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/radishes-in-the-garden.php
+- id: usu-peas
+  title: How to grow peas in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/peas-in-the-garden.php
+- id: usu-leeks
+  title: How to grow leeks in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/leeks-in-the-garden.php
+- id: usu-swiss-chard
+  title: How to grow Swiss chard in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/swiss-chard-in-the-garden.php
+- id: illinois-radishes
+  title: Radish (Home vegetable gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/gardening/radish
+- id: msstate-radishes
+  title: Radishes (Vegetable gardens)
+  publisher: Mississippi State University Extension Service
+  kind: extension
+  url: https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/radishes
+- id: tamu-swiss-chard
+  title: Swiss chard (Commercial and specialty crop guides)
+  publisher: Texas AgriLife Extension Service
+  authors: J. Masabni
+  year: 2011
+  kind: extension
+  url: https://aggiehorticulture.tamu.edu/vegetable/wp-content/uploads/sites/10/2011/10/swisschard.pdf
+- id: illinois-cool-season
+  title: Cool-season vegetables (McHenry County info sheet)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/sites/default/files/cool_season_vegetables_infosheet_mchenry_.pdf
+- id: cce-warren-fall-planting
+  title: Fall planting for the vegetable garden
+  publisher: Cornell Cooperative Extension of Warren County
+  year: 2021
+  kind: extension
+  url: https://warren.cce.cornell.edu/gardening-landscape/warren-county-master-gardener-articles/fall-planting-for-the-vegetable-garden
+  note: Weeks before the first fall frost to sow or set out each crop.
+- id: osu-pnw548
+  title: 'Growing your own: winter vegetable production for western Oregon and Washington (PNW 548)'
+  publisher: Oregon State University Extension Service
+  kind: extension
+  url: https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/PNW548.pdf
 
 # Research
 - id: riesselman-2006
@@ -361,3 +473,43 @@
   publisher: Territorial Seed Company
   kind: catalog
   url: https://territorialseed.com/products/carrot-merida
+- id: territorial-radish-cherry-belle
+  title: Cherry Belle radish
+  publisher: Territorial Seed Company
+  kind: catalog
+  url: https://territorialseed.com/products/radish-cherry-belle
+- id: fedco-radish-cherry-belle
+  title: Cherry Belle radish
+  publisher: Fedco Seeds
+  kind: catalog
+  url: https://fedcoseeds.com/seeds/cherry-belle-radish-2214
+- id: territorial-radish-french-breakfast
+  title: French Breakfast radish
+  publisher: Territorial Seed Company
+  kind: catalog
+  url: https://territorialseed.com/products/radish-french-breakfast
+- id: fedco-radish-misato-rose
+  title: Misato Rose winter radish
+  publisher: Fedco Seeds
+  kind: catalog
+  url: https://www.fedcoseeds.com/seeds/?item=2269
+- id: renees-radish-pink-beauty
+  title: Pink Beauty radish
+  publisher: Renee's Garden
+  kind: catalog
+  url: https://reneesgarden.com/products/radish-organic-pink-beauty
+- id: territorial-radish-starburst
+  title: Starburst radish
+  publisher: Territorial Seed Company
+  kind: catalog
+  url: https://territorialseed.com/products/radish-starburst
+- id: johnnys-pea-sugar-snap
+  title: Sugar Snap pea
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/vegetables/peas/snap-peas/sugar-snap-pea-seed-558.html
+- id: fedco-chard-bright-lights
+  title: Bright Lights chard
+  publisher: Fedco Seeds
+  kind: catalog
+  url: https://www.fedcoseeds.com/seeds?item=3036

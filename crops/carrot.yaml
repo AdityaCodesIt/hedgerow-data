@@ -26,6 +26,7 @@ cropCoefficients:
   stageDays: { initial: 30, development: 40, mid: 60, late: 20 }
 windows:
   directSow: { frost: last, weeksEarliest: -3, weeksLatest: 2 }
+  fallSow: { frost: first, weeksEarliest: -12, weeksLatest: -9 }
 daysToMaturity: { min: 65, max: 75 }
 varieties:
   - id: carrot-danvers
@@ -64,6 +65,7 @@ references:
         feeding,
         spacingCm,
         minSoilTemperatureC,
+        windows,
         daysToMaturity,
         varieties,
         notes,
@@ -84,3 +86,5 @@ references:
     fields: [varieties]
   - id: territorial-carrot-merida
     fields: [varieties]
+  - id: cce-warren-fall-planting
+    fields: [windows]
