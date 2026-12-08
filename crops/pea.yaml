@@ -16,7 +16,7 @@ spacingCm:
   betweenRows: 45
 sowingDepthCm: 2.5
 germinationDays: { min: 7, max: 14 }
-temperatureC: { min: 4, optimal: 16, max: 24 }
+temperatureC: { min: 7, optimal: 16, max: 24 }
 minSoilTemperatureC: 4
 soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
@@ -26,14 +26,45 @@ cropCoefficients:
   stageDays: { initial: 15, development: 25, mid: 35, late: 15 }
 windows:
   directSow: { frost: last, weeksEarliest: -6, weeksLatest: -2 }
-  fallSow: { frost: first, weeksEarliest: -12, weeksLatest: -10 }
-daysToMaturity: { min: 55, max: 70 }
+  fallSow: { frost: first, weeksEarliest: -10, weeksLatest: -9 }
+daysToMaturity: { min: 50, max: 70 }
 varieties:
   - id: pea-sugar-snap
     name: Sugar Snap
-    daysToMaturity: { min: 60, max: 70 }
-notes: A cool-season crop sown as soon as the soil can be worked in spring; it stops cropping in summer heat. Most types climb and need netting or twiggy supports.
+    daysToMaturity: { min: 58, max: 58 }
+    notes: Vines grow to about 6 feet and need a trellis.
+notes: A cool-season crop sown early in spring; heat above about 27 °C (80 °F) makes the flowers drop. Tall vining types need a trellis; shorter types sown close together hold each other up.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: umd-peas
+    fields: [names, use, lifeCycle, frostTolerance, sun, minSoilTemperatureC, daysToMaturity, notes]
+  - id: umn-peas
+    fields: [habit, feeding, soilPh, notes]
+  - id: usu-peas
+    fields:
+      [
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        germinationDays,
+        minSoilTemperatureC,
+        daysToMaturity,
+        notes,
+      ]
+  - id: csu-vegetable-planting-guide
+    fields: [frostTolerance, sowingDepthCm, germinationDays]
+  - id: illinois-cool-season
+    fields: [frostTolerance, windows]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: cce-warren-fall-planting
+    fields: [windows]
+  - id: johnnys-pea-sugar-snap
+    fields: [varieties]

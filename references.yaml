@@ -3,7 +3,8 @@
 # and sources.yaml lists where data comes from. Entries cite these by id in
 # `references`; the free-text `reference` beside it stays for readers.
 #
-#   kind      extension | journal | report | database | regulation
+#   kind      extension | journal | report | database | regulation | catalog
+#             (catalog: a seed company's page, for variety facts only)
 #   url       the page itself; a weekly link check reports any that break.
 #             Left out only when no checkable address is known (say why in
 #             note).
@@ -126,6 +127,40 @@
   kind: extension
   url: https://extension.umn.edu/plant-diseases/fire-blight
 
+- id: umn-carrots-parsnips
+  title: Growing carrots and parsnips in home gardens
+  publisher: University of Minnesota Extension
+  authors: M. Schuh, J. MacKenzie
+  year: 2022
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-carrots-and-parsnips
+- id: umn-peas
+  title: Growing peas in home gardens
+  publisher: University of Minnesota Extension
+  authors: A. Tong, M. Schuh, J. MacKenzie
+  year: 2024
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-peas
+- id: umn-radishes
+  title: Growing radishes in home gardens
+  publisher: University of Minnesota Extension
+  authors: M. Schuh, J. MacKenzie
+  year: 2024
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-radishes
+- id: umn-leeks
+  title: Growing leeks in home gardens
+  publisher: University of Minnesota Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-leeks-home-gardens
+- id: umn-spinach-swiss-chard
+  title: Growing spinach and Swiss chard in home gardens
+  publisher: University of Minnesota Extension
+  year: 2022
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-spinach-and-swiss-chard
+
 # Extension guides: Clemson
 - id: clemson-plant-partners
   title: 'Plant Partners: 5 Benefits of Companion Planting'
@@ -232,6 +267,133 @@
   kind: extension
   note: No address could be checked; the newsletter's site was not reachable when this was recorded.
 
+- id: csu-vegetable-planting-guide
+  title: Vegetable planting guide (CMG GardenNotes 720)
+  publisher: Colorado State University Extension
+  authors: D. Whiting, C. O'Meara, C. Wilson
+  kind: extension
+  url: https://extension.colostate.edu/resource/vegetable-planting-guide/
+- id: uc-vegetable-characteristics
+  title: Vegetable characteristics (31-043C)
+  publisher: University of California Cooperative Extension, Placer and Nevada Counties
+  authors: C. Fake
+  year: 2011
+  kind: extension
+  url: https://oc4h.ucanr.edu/sites/default/files/2017-01/142583.pdf
+  note: Its optimum, minimum, and maximum air temperatures follow Knott's Handbook for Vegetable Growers.
+- id: umd-carrots
+  title: Growing carrots in a home garden
+  publisher: University of Maryland Extension
+  year: 2023
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-carrots-home-garden
+- id: usu-carrots
+  title: How to grow carrots in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/carrots-in-the-garden.php
+- id: osu-carrots
+  title: Carrots (Guides for beginning gardeners)
+  publisher: Oregon State University Extension Service
+  year: 2021
+  kind: extension
+  url: https://extension.oregonstate.edu/imported-publication/carrots
+- id: uky-nep246-carrots
+  title: Carrots (NEP-246, Growing your own)
+  publisher: University of Kentucky Cooperative Extension
+  authors: E. Olsen, R. Durham, R. Rudolph
+  year: 2025
+  kind: extension
+  url: https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/NEP246.pdf
+- id: umd-radishes
+  title: Growing radishes in a home garden
+  publisher: University of Maryland Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-radishes-home-garden
+- id: umd-peas
+  title: Growing green peas in a home garden
+  publisher: University of Maryland Extension
+  year: 2024
+  kind: extension
+  url: https://extension.umd.edu/resource/peas
+- id: umd-leeks
+  title: Growing leeks in a home garden
+  publisher: University of Maryland Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-leeks-home-garden
+- id: umd-swiss-chard
+  title: Growing Swiss chard in a home garden
+  publisher: University of Maryland Extension
+  year: 2023
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-swiss-chard-home-garden
+- id: usu-radishes
+  title: How to grow radishes in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/radishes-in-the-garden.php
+- id: usu-peas
+  title: How to grow peas in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/peas-in-the-garden.php
+- id: usu-leeks
+  title: How to grow leeks in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/leeks-in-the-garden.php
+- id: usu-swiss-chard
+  title: How to grow Swiss chard in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/swiss-chard-in-the-garden.php
+- id: illinois-radishes
+  title: Radish (Home vegetable gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/gardening/radish
+- id: msstate-radishes
+  title: Radishes (Vegetable gardens)
+  publisher: Mississippi State University Extension Service
+  kind: extension
+  url: https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/radishes
+- id: tamu-swiss-chard
+  title: Swiss chard (Commercial and specialty crop guides)
+  publisher: Texas AgriLife Extension Service
+  authors: J. Masabni
+  year: 2011
+  kind: extension
+  url: https://aggiehorticulture.tamu.edu/vegetable/wp-content/uploads/sites/10/2011/10/swisschard.pdf
+- id: illinois-cool-season
+  title: Cool-season vegetables (McHenry County info sheet)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/sites/default/files/cool_season_vegetables_infosheet_mchenry_.pdf
+- id: cce-warren-fall-planting
+  title: Fall planting for the vegetable garden
+  publisher: Cornell Cooperative Extension of Warren County
+  year: 2021
+  kind: extension
+  url: https://warren.cce.cornell.edu/gardening-landscape/warren-county-master-gardener-articles/fall-planting-for-the-vegetable-garden
+  note: Weeks before the first fall frost to sow or set out each crop.
+- id: osu-pnw548
+  title: 'Growing your own: winter vegetable production for western Oregon and Washington (PNW 548)'
+  publisher: Oregon State University Extension Service
+  kind: extension
+  url: https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/PNW548.pdf
+
 # Research
 - id: riesselman-2006
   title: Companion planting trials (Iowa State Research Farm Progress Reports 295)
@@ -283,6 +445,14 @@
   kind: journal
   url: https://doi.org/10.4236/ajps.2020.1112134
 
+- id: fao-56
+  title: 'Crop evapotranspiration: guidelines for computing crop water requirements (FAO Irrigation and Drainage Paper 56), chapter 6: single crop coefficient (Tables 11 and 12)'
+  publisher: Food and Agriculture Organization of the United Nations
+  authors: R. G. Allen, L. S. Pereira, D. Raes, M. Smith
+  year: 1998
+  kind: report
+  url: https://www.fao.org/4/x0490e/x0490e0b.htm
+
 # Databases and regulations
 - id: eppo-gd
   title: EPPO Global Database
@@ -296,3 +466,50 @@
   kind: regulation
   url: https://www.ecfr.gov/current/title-7/subtitle-B/chapter-I/subchapter-M/part-205
   terms: Public domain (U.S. government work).
+
+# Seed catalogs: variety facts only
+- id: territorial-carrot-merida
+  title: Merida carrot
+  publisher: Territorial Seed Company
+  kind: catalog
+  url: https://territorialseed.com/products/carrot-merida
+- id: territorial-radish-cherry-belle
+  title: Cherry Belle radish
+  publisher: Territorial Seed Company
+  kind: catalog
+  url: https://territorialseed.com/products/radish-cherry-belle
+- id: fedco-radish-cherry-belle
+  title: Cherry Belle radish
+  publisher: Fedco Seeds
+  kind: catalog
+  url: https://fedcoseeds.com/seeds/cherry-belle-radish-2214
+- id: territorial-radish-french-breakfast
+  title: French Breakfast radish
+  publisher: Territorial Seed Company
+  kind: catalog
+  url: https://territorialseed.com/products/radish-french-breakfast
+- id: fedco-radish-misato-rose
+  title: Misato Rose winter radish
+  publisher: Fedco Seeds
+  kind: catalog
+  url: https://www.fedcoseeds.com/seeds/?item=2269
+- id: renees-radish-pink-beauty
+  title: Pink Beauty radish
+  publisher: Renee's Garden
+  kind: catalog
+  url: https://reneesgarden.com/products/radish-organic-pink-beauty
+- id: territorial-radish-starburst
+  title: Starburst radish
+  publisher: Territorial Seed Company
+  kind: catalog
+  url: https://territorialseed.com/products/radish-starburst
+- id: johnnys-pea-sugar-snap
+  title: Sugar Snap pea
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/vegetables/peas/snap-peas/sugar-snap-pea-seed-558.html
+- id: fedco-chard-bright-lights
+  title: Bright Lights chard
+  publisher: Fedco Seeds
+  kind: catalog
+  url: https://www.fedcoseeds.com/seeds?item=3036

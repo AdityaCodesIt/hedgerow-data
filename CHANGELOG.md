@@ -21,6 +21,7 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
+- A reference can be a seed company's catalog page (`kind: catalog`), cited only for variety facts that guides and papers do not give (#78).
 - A crop can cite the guides, papers, and databases behind each of its values: `references` lists ids from `references.yaml` and the fields each supports. A crop that cites references must cite every value it has, soil pH and crop coefficients included; the completeness report lists the crops that do not cite them yet (#78).
 - A crop or variety can be retired without deleting it: `deprecated` says why, and `replacedBy` names what to offer instead. Release notes list what each release deprecates (#57).
 - `sources.yaml` and `references.yaml` have JSON Schemas (`schema/source.schema.json`, `schema/reference.schema.json`), attached to each release with the others; the release-file schema uses them. A source must have a URL, and the validator checks both files against their schemas (#78).
@@ -28,6 +29,13 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 ### Improvements
 
 ### Bug fixes
+
+- Carrot cites a reference for every value (#78). Checking them corrected its highest growing temperature (24 °C, not 27) and days to maturity (65 to 75, not 60 to 80), and rewrote its variety notes, which said Oregon State lists all five as winter varieties; each now says what its source does. It also gains a fall sowing window (12 to 9 weeks before the first frost).
+- Radish, pea, leek, and Swiss chard cite a reference for every value (#78). Checking them corrected:
+  - radish: germination 3 to 10 days, rows 25 cm apart, spring sowing from 4 weeks before the last frost, fall sowing 6 to 4 weeks before the first frost, and days to maturity 21 to 60 so winter radishes fit. French Breakfast, Misato Rose, Pink Beauty, and Starburst are not on Oregon State's winter list; their notes now say what their catalogs do;
+  - pea: lowest growing temperature 7 °C, fall sowing 10 to 9 weeks before the first frost, and days to maturity 50 to 70. Sugar Snap takes 58 days;
+  - leek: germination 7 to 12 days, growing temperatures 7 to 29 °C, lowest soil temperature 4 °C, and soil pH 6.0 to 7.0;
+  - Swiss chard: heavy feeding, germination 7 to 14 days, highest growing temperature 24 °C, lowest soil temperature 4 °C, and a new fall sowing window (10 to 6 weeks before the first frost). Bright Lights takes 56 days.
 
 ### Documentation
 

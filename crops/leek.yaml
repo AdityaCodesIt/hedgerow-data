@@ -15,10 +15,10 @@ spacingCm:
   inRow: 15
   betweenRows: 40
 sowingDepthCm: 0.6
-germinationDays: { min: 7, max: 14 }
-temperatureC: { min: 4, optimal: 18, max: 24 }
-minSoilTemperatureC: 7
-soilPh: { min: 6.0, max: 7.5 }
+germinationDays: { min: 7, max: 12 }
+temperatureC: { min: 7, optimal: 18, max: 29 }
+minSoilTemperatureC: 4
+soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
@@ -84,3 +84,43 @@ sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: umd-leeks
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        windows,
+        daysToMaturity,
+        notes,
+      ]
+  - id: usu-leeks
+    fields:
+      [
+        lifeCycle,
+        frostTolerance,
+        sun,
+        water,
+        spacingCm,
+        sowingDepthCm,
+        windows,
+        daysToMaturity,
+        varieties,
+        notes,
+      ]
+  - id: umn-leeks
+    fields: [soilPh, windows, daysToMaturity, notes]
+  - id: csu-vegetable-planting-guide
+    fields: [spacingCm, sowingDepthCm, germinationDays, minSoilTemperatureC]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
+  - id: osu-pnw548
+    fields: [varieties, notes]
