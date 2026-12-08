@@ -72,7 +72,9 @@ the dataset cites is listed once in `references.yaml`.
   them. Citations that named only "UMN" or "Clemson" now say which guide.
 
 ### Improvements
-
+-  **Soil pH for three crops:** 
+tomatillo (6.0-7.0), marjoram (6.0-7.5), and mulberry (5.5-6.5) from extension guides (#104).
+  
 - **Vegetables' crop coefficients updated to Pereira et al. (2021),** the
   review that revises FAO-56's mid- and end-season values from field
   studies (#108). 24 crops change, mostly by 0.05:
