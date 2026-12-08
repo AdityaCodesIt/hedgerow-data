@@ -193,6 +193,31 @@ test('a crop that cites references must cite every value field it has (#78)', ()
   assert.doesNotMatch(missing, /spacingCm|scientificName/);
 });
 
+test('a deprecated crop or variety may name a replacement that is still current (#57)', () => {
+  const data = clone(load());
+  const carrot = data.crops.find((c) => c.crop.id === 'carrot').crop;
+  const [first, second] = carrot.varieties;
+  first.deprecated = 'No longer sold.';
+  first.replacedBy = second.id;
+  carrot.deprecated = 'Split into two crops.';
+  carrot.replacedBy = 'okra';
+  assert.deepEqual(validate(data), [], 'a replacement that exists and is current is fine');
+
+  delete first.deprecated;
+  second.replacedBy = 'carrot-nowhere';
+  second.deprecated = 'Gone.';
+  carrot.replacedBy = 'carrot';
+  const errors = validate(data).join('\n');
+  assert.match(errors, /variety "carrot-[a-z-]+": replacedBy is only for a deprecated record/);
+  assert.match(errors, /replacedBy "carrot-nowhere" is not another record here/);
+  assert.match(errors, /crops "carrot": replacedBy "carrot" is not another record here/);
+
+  delete first.replacedBy;
+  first.deprecated = 'Gone too.';
+  second.replacedBy = first.id;
+  assert.match(validate(data).join('\n'), /is deprecated too/);
+});
+
 test('a bootstrap source needs a curator', () => {
   const data = clone(load());
   tomatoOf(data).crop.sources = [
@@ -347,6 +372,14 @@ test('release notes list what was added, removed, and changed', () => {
   assert.match(notes, /- `spacingCm` \(1\): tomato/);
   assert.match(notes, /- `varieties` \(1\): tomato/);
   assert.match(notes, /\*\*Varieties added \(1\):\*\* tomato-roma/);
+  assert.doesNotMatch(notes, /Deprecated/);
+  const okra = structuredClone(before.crops.find((c) => c.id === 'okra'));
+  after.crops.push({ ...okra, deprecated: 'Grown as another crop.' });
+  tomato.varieties[0].deprecated = 'No longer sold.';
+  const retiredNotes = releaseNotes(before, after);
+  const line = retiredNotes.match(/\*\*Deprecated \(2\):\*\* (.*)/)?.[1] ?? '';
+  assert.deepEqual(line.split(', ').sort(), ['okra', tomato.varieties[0].id].sort());
+  assert.doesNotMatch(retiredNotes, /Crops removed/);
   assert.match(releaseNotes(after, after), /No crop or variety changed\./);
   assert.match(releaseNotes(null, after), /since nothing \(first release\)/);
 });
