@@ -8,7 +8,7 @@ habit: herbaceous
 use: herb
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 3, max: 9 }
+hardinessZones: { min: 4, max: 8 }
 sun: full
 water: moderate
 feeding: light
@@ -16,8 +16,7 @@ spacingCm:
   inRow: 20
   betweenRows: 30
 sowingDepthCm: 0.6
-germinationDays: { min: 7, max: 14 }
-temperatureC: { min: 4, optimal: 18, max: 27 }
+temperatureC: { min: 7, optimal: 18, max: 29 }
 minSoilTemperatureC: 10
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
@@ -25,12 +24,30 @@ cropCoefficients:
   mid: 1.05
   end: 0.9
 windows:
-  indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
+  indoorStart: { frost: last, weeksEarliest: -10, weeksLatest: -8 }
   directSow: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 1 }
-daysToMaturity: { min: 60, max: 90 }
-notes: Cut leaves to a few centimetres above the soil and they regrow all season. Divide clumps about every four years. The flowers are edible too. Crop coefficients are green onions' (Pereira et al. 2021), with FAO-56's small-vegetable initial value; no study lists chives.
+daysToMaturity: { min: 60, max: 60 }
+notes: Cut leaves to a few centimetres above the soil and they regrow all season. Divide clumps every three or four years. The flowers are edible too. Crop coefficients are green onions' (Pereira et al. 2021), with FAO-56's small-vegetable initial value; no study lists chives.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: umd-chives
+    fields: [names, habit, use, lifeCycle, frostTolerance, sun, notes]
+  - id: umn-chives
+    fields: [sun, water, feeding, spacingCm, soilPh, windows, notes]
+  - id: usu-chives
+    fields:
+      [frostTolerance, water, feeding, spacingCm, sowingDepthCm, windows, daysToMaturity, notes]
+  - id: umn-herbs
+    fields: [minSoilTemperatureC]
+  - id: ncsu-chives
+    fields: [hardinessZones, windows]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2021
+    fields: [cropCoefficients, notes]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

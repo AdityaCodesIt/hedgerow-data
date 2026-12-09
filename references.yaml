@@ -184,6 +184,30 @@
   year: 2026
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-sweet-corn
+- id: umn-chives
+  title: Growing chives in home gardens
+  publisher: University of Minnesota Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-chives
+- id: umn-dill
+  title: Growing dill in home gardens
+  publisher: University of Minnesota Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-dill
+- id: umn-herbs
+  title: Growing herbs in home gardens
+  publisher: University of Minnesota Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-herbs
+- id: umn-pumpkins-winter-squash
+  title: Growing pumpkins and winter squash in home gardens
+  publisher: University of Minnesota Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-pumpkins-and-winter-squash-home-gardens
 
 # Extension guides: Clemson
 - id: clemson-plant-partners
@@ -457,6 +481,97 @@
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/asparagus-officinalis/
+- id: umd-chives
+  title: Chives
+  publisher: University of Maryland Extension
+  year: 2024
+  kind: extension
+  url: https://extension.umd.edu/resource/chives
+- id: umd-dill
+  title: Dill
+  publisher: University of Maryland Extension
+  year: 2023
+  kind: extension
+  url: https://extension.umd.edu/resource/dill
+- id: umd-pumpkins
+  title: Growing pumpkins in a home garden
+  publisher: University of Maryland Extension
+  year: 2023
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-pumpkins-home-garden
+- id: umd-winter-squash
+  title: Growing winter squash in a home garden
+  publisher: University of Maryland Extension
+  year: 2023
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-winter-squash-home-garden
+- id: usu-celery
+  title: How to grow celery in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/celery-in-the-garden.php
+- id: usu-chives
+  title: How to grow chives in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/chives-in-the-garden.php
+- id: usu-dill
+  title: How to grow dill in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/dill-in-the-garden.php
+- id: usu-pumpkins
+  title: How to grow pumpkins in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/pumpkins-in-the-garden.php
+- id: usu-squash
+  title: How to grow summer and winter squash in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/summer-and-winter-squash-in-the-garden.php
+- id: psu-celery
+  title: Celery (PlantVillage)
+  publisher: Penn State University, PlantVillage
+  kind: extension
+  url: https://plantvillage.psu.edu/topics/celery/infos
+- id: uf-celery
+  title: Celery (Florida Fresh plant details)
+  publisher: University of Florida IFAS Extension
+  kind: extension
+  url: https://floridafresh.ifas.ufl.edu/PlantDetails/Details/12
+- id: uc-gn154
+  title: Soil temperature conditions for vegetable seed germination (Garden Notes 154)
+  publisher: University of California Cooperative Extension, Sacramento County
+  kind: extension
+  url: https://ucanr.edu/sites/ucmgplacer/files/345143.pdf
+- id: ncsu-chives
+  title: Allium schoenoprasum (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/allium-schoenoprasum/
+- id: illinois-winter-squash
+  title: Winter squash (Home vegetable gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/gardening/winter-squash
+- id: msstate-pumpkins
+  title: Growing pumpkins for the home garden (Publication 2905)
+  publisher: Mississippi State University Extension Service
+  authors: J. Wilson, C. Barickman
+  year: 2025
+  kind: extension
+  url: https://extension.msstate.edu/sites/default/files/document/2025-12/P2905_web.pdf
 - id: tamu-swiss-chard
   title: Swiss chard (Commercial and specialty crop guides)
   publisher: Texas AgriLife Extension Service
@@ -541,6 +656,15 @@
   kind: report
   url: https://www.fao.org/4/x0490e/x0490e0b.htm
 
+- id: pereira-2021
+  title: Standard single and basal crop coefficients for vegetable crops, an update of FAO56 crop water requirements approach
+  publisher: Agricultural Water Management 243:106196
+  authors: L. S. Pereira, P. Paredes, R. López-Urrea, D. J. Hunsaker, M. Mota, Z. Mohammadi Shad
+  year: 2021
+  kind: journal
+  url: https://doi.org/10.1016/j.agwat.2020.106196
+  terms: © Elsevier. Facts only, in our own words.
+
 # Databases and regulations
 - id: eppo-gd
   title: EPPO Global Database
@@ -621,3 +745,23 @@
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/vegetables/potatoes/yukon-gold-seed-potatoes-532.html
+- id: baker-creek-celery-utah-tall
+  title: Utah Tall celery
+  publisher: Baker Creek Heirloom Seeds
+  kind: catalog
+  url: https://www.rareseeds.com/products/celery-utah-tall
+- id: johnnys-dill-bouquet
+  title: Bouquet dill
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/herbs/dill/bouquet-dill-seed-920.html
+- id: baker-creek-pumpkin-connecticut-field
+  title: Connecticut Field pumpkin
+  publisher: Baker Creek Heirloom Seeds
+  kind: catalog
+  url: https://www.rareseeds.com/products/squash-winter-connecticut-field-pumpkin
+- id: baker-creek-squash-waltham-butternut
+  title: Waltham butternut squash
+  publisher: Baker Creek Heirloom Seeds
+  kind: catalog
+  url: https://www.rareseeds.com/products/squash-winter-butternut-waltham
