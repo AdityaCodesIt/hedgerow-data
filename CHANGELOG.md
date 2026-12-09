@@ -77,6 +77,13 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - raspberry: hardiness zones 4 to 7. Reveille, Festival, Amber, Kiwigold, Goldie, Autumn Britten, Boyne, Caroline, Latham, Nova, Polana, Anne, and Honeyqueen are added;
   - blackberry: hardiness zones 4 to 9. Triple Crown is semi-erect, not trailing. Thornfree, Illini Hardy, Apache, Arapaho, Navaho, Ouachita, Doyle's Thornless, Kiowa, Prime Jim, Prime Jan, and Fort Kent King are added;
   - strawberry: plants 46 cm apart in rows 122 cm apart, and soil pH 5.5 to 7.0. Sable, Cavendish, Kent, Raritan, Redchief, Scott, Tribute, Annapolis, and Ogallala are added.
+- Red currant, gooseberry, elderberry, aronia, serviceberry, and haskap cite a reference for every value (#78). Checking them corrected:
+  - red currant: hardiness zones 3 to 5, rows 2.4 m apart, and soil pH 6.0 to 6.5. Jonkheer van Tets, Perfection, Wilder, Pink Champagne, Primus, and Swedish White are added;
+  - gooseberry: rows 3 m apart. Colossal, Tixia, Welcome, Jahn's Prairie, Downing, Careless, Leveller, Achilles, Chautauqua, Early Sulfur, and Catherina are added;
+  - elderberry: it is nearly self-unfruitful, not partly self-fruitful. The claim that in zone 3 it survives but may not ripen is removed, as no source we could read gives it. Black Lace is added;
+  - aronia: the bush is 1 to 2.4 m tall; the 2 to 3 m spread is removed, as no source gives it. Autumn Magic is an ornamental, not bred for fruit. Nero, Galicjanka, and Iroquois Beauty are added;
+  - serviceberry: hardiness zones 2 to 9, plants 1.2 m apart, soil pH 6.0 to 7.0, bushes 1.8 to 9 m, and first fruit at 3 to 5 years. Thiessen, Northline, Honeywood, Martin, Parkhill, Regent, Shannon, and Indian are added;
+  - haskap: hardiness zones 2 to 6. Blue Lightning, Kamchatka, Berry Blue, Blue Moon, and Blue Velvet are added.
 
 ### Documentation
 

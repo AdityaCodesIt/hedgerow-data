@@ -25,29 +25,40 @@ windows:
 varieties:
   - id: elderberry-wyldewood
     name: Wyldewood
-    notes: Selected in Missouri; fairly tolerant of alkaline soil, with large clusters of medium to large berries.
+    notes: Selected in Missouri; fairly tolerant of alkaline soil, bearing big clusters of medium to large fruit on new shoots (Utah State).
   - id: elderberry-adams-2
     name: Adams 2
-    notes: Tolerates alkaline soil; medium berries in large clusters.
-  - id: elderberry-york
-    name: York
-    notes: An older variety with the largest berries of the American kinds; ripens early.
+    notes: Released in New York in 1926; vigorous and productive, hardy to zone 4, with large clusters ripening in early September (Cornell). Tolerates alkaline soil; medium berries (Utah State).
   - id: elderberry-adams-1
     name: Adams 1
-    notes: Hardy to zone 4; vigorous, with large clusters ripening in early September.
-  - id: elderberry-johns
-    name: Johns
-    notes: Large clusters and berries.
+    notes: Released in New York in 1926 with Adams 2; vigorous and productive, hardy to zone 4, with large clusters ripening in early September (Cornell).
+  - id: elderberry-york
+    name: York
+    notes: An older variety with the largest berries of the American kinds; ripens early and crops a little more than the Adams kinds (Cornell, Utah State). Vigorous, to 3 m, with big, showy clusters (Wisconsin).
   - id: elderberry-nova
     name: Nova
-    notes: Large clusters and berries.
+    notes: Large clusters and berries (Cornell); a smaller bush with smaller clusters than York in Wisconsin's trial, where it caught tomato ringspot virus.
+  - id: elderberry-johns
+    name: Johns
+    notes: Large clusters and berries (Cornell).
   - id: elderberry-scotia
     name: Scotia
-    notes: Large clusters and berries.
+    notes: Large clusters and berries (Cornell).
   - id: elderberry-kent
     name: Kent
-    notes: Large clusters and berries.
-notes: American elderberry, a large shrub 2 to 2.5 m tall and wide. Only partly self-fruitful, so plant two varieties within about 18 m. It flowers in late June, so spring frost seldom takes the crop. Shallow roots, so hoe no deeper than 5 cm. Fruits best in full sun; prune every year. In zone 3 it survives but may not ripen. Values from Utah State, Minnesota, Wisconsin, and Cornell extension guides; crop coefficients from FAO-56 Table 12 (berries, bushes).
+    notes: Large clusters and berries (Cornell).
+  - id: elderberry-black-lace
+    name: Black Lace
+    notes: Purple, finely cut leaves, grown as an ornamental, that also bears a good crop; little tested on alkaline soil (Utah State).
+notes: American elderberry, a shrub about 2 to 2.5 m tall and wide. Nearly self-unfruitful, so plant two varieties within about 18 m. Most are hardy to zone 4, some to zone 3. It flowers in late June on new growth, so spring frost seldom takes the crop. Shallow roots, so hoe no deeper than 5 cm. Fruits best in full sun; each year remove canes over 3 years old. Cook the berries, as raw ones can cause nausea. Crop coefficients from FAO-56 Table 12 (berries, bushes).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: cornell-fruit-guide
+    fields: [names, habit, use, lifeCycle, frostTolerance, varieties, notes]
+  - id: usu-elderberry
+    fields: [sun, water, spacingCm, soilPh, windows, varieties, notes]
+  - id: wisc-uncommon-elderberry
+    fields: [hardinessZones, feeding, varieties]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
