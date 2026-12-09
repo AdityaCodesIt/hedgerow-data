@@ -17,8 +17,8 @@ spacingCm:
 sowingDepthCm: 0.3
 germinationDays: { min: 14, max: 21 }
 temperatureC: { min: 7, optimal: 18, max: 24 }
-minSoilTemperatureC: 10
-soilPh: { min: 6.0, max: 7.0 }
+minSoilTemperatureC: 4
+soilPh: { min: 6.0, max: 6.8 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
@@ -27,13 +27,41 @@ cropCoefficients:
 windows:
   indoorStart: { frost: last, weeksEarliest: -12, weeksLatest: -10 }
   transplant: { frost: last, weeksEarliest: 1, weeksLatest: 3 }
-daysToMaturity: { min: 90, max: 120 }
+daysToMaturity: { min: 70, max: 84 }
 varieties:
   - id: celery-tall-utah
     name: Tall Utah
-    daysToMaturity: { min: 100, max: 120 }
+    notes: Introduced in 1953; thick, crisp stalks a foot or more tall.
 notes: Needs steady moisture and rich soil. Seed needs light to germinate, so press it onto the surface. Plant out after nights warm up; a long cold spell can make it bolt.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: psu-celery
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        spacingCm,
+        sowingDepthCm,
+        germinationDays,
+        soilPh,
+        windows,
+        notes,
+      ]
+  - id: usu-celery
+    fields: [lifeCycle, sun, water, feeding, spacingCm, temperatureC, daysToMaturity, notes]
+  - id: uf-celery
+    fields: [spacingCm, sowingDepthCm, varieties, notes]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: uc-gn154
+    fields: [minSoilTemperatureC, notes]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: baker-creek-celery-utah-tall
+    fields: [varieties]

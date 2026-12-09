@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hedgerow-garden/hedgerow-data/schema/source.schema.json",
+  "title": "Source",
+  "description": "One entry in sources.yaml: a source values may be imported from. Its license must allow the dataset's CC0 output, so share-alike and non-commercial sources cannot be one.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "kind", "license", "url"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 60 },
+    "name": { "type": "string", "pattern": "\\S" },
+    "kind": {
+      "enum": ["reference", "curation", "bootstrap"],
+      "description": "reference: authoritative taxonomy (scientific names, families). curation: values contributors wrote and checked in their own words. bootstrap: a starting point a curator must check before it counts."
+    },
+    "license": { "enum": ["CC0-1.0", "Public domain"] },
+    "url": { "type": "string", "pattern": "^https://\\S+$" },
+    "note": { "type": "string" }
+  }
+}

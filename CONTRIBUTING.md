@@ -16,6 +16,9 @@ the Hedgerow app to contribute: everything here is YAML.
   not import from share-alike (CC BY-SA) or non-commercial sources such as
   Growstuff, Permapeople, Practical Plants, or PFAF: they would force the
   whole dataset to change license.
+- **Cite every value.** Every value a crop has, from its spacing and sowing
+  windows to its soil pH and crop coefficients, cites the guide, paper, or
+  database it comes from in `references` (see "Citing guides and papers").
 - **Name the source.** Every crop lists its `sources`; add a new source to
   `sources.yaml` before using it. A source needs a license the validator
   allows (CC0-1.0 or public domain) and a kind:
@@ -48,6 +51,26 @@ new one, which orphans what people planted. Fix a name in `names`, not in the
 id. Choose ids with care: lower-case, hyphenated, the common English name
 (`pole-bean`, `tomato-cherry`).
 
+## Retiring a crop or variety
+
+Never delete a crop file or a variety: that orphans plantings. Mark it
+instead. `deprecated` says why, in a sentence a gardener could read
+("No source shows this variety is still sold"), and `replacedBy` may name
+the crop, or a variety of the same crop, to offer instead:
+
+```yaml
+- id: carrot-merida
+  name: Merida
+  deprecated: No source shows it is still sold.
+  replacedBy: carrot-napoli
+```
+
+A replacement must exist and must not be deprecated itself. Apps keep
+showing existing plantings of a deprecated record but stop offering it for
+new ones; release notes list what each release deprecates. A record is
+deprecated when it is wrong or cannot be backed by a reference (#78), not
+merely because it is less popular.
+
 ## What counts as a breaking change
 
 Releases follow semver, and apps importing the catalog rely on it:
@@ -73,9 +96,13 @@ the enemies of a pest in `pests.yaml` names it in `pests`.
 ## Citing guides and papers
 
 Every guide, paper, database, or regulation behind a value is listed once in
-`references.yaml`: an `id`, its `title`, `publisher`, `authors` and `year`
-where known, its `kind` (extension, journal, report, database, or
-regulation), and its `url`. Prefer a DOI (`https://doi.org/...`) for a paper.
+`references.yaml`, and `schema/reference.schema.json` says what an entry
+needs: an `id`, its `title`, `publisher`, `authors` and `year` where known,
+its `kind` (extension, journal, report, database, regulation, or catalog),
+and its `url`. A `catalog` is a seed company's page: cite one only for a
+variety fact that extension guides and papers do not give. A source in `sources.yaml` follows `schema/source.schema.json`: an
+`id`, `name`, `kind`, a CC0-compatible `license`, and its `url`. The
+validator checks both files against their schemas. Prefer a DOI (`https://doi.org/...`) for a paper.
 Leave the url out only when no checkable address exists, and say why in
 `note`; record a publisher's reuse terms in `terms` when it states them, or
 that it states none.
@@ -83,7 +110,26 @@ that it states none.
 Entries cite references by id in `references`, beside the free-text
 `reference` readers see: a companion pair with research or extension
 evidence, every pest region, and every `occursIn`. The validator rejects an
-unknown id, a missing citation, and a reference nothing cites. A weekly
+unknown id, a missing citation, and a reference nothing cites.
+
+A crop cites references for each of its values. Each entry names a reference
+and the fields it supports:
+
+```yaml
+references:
+  - id: usu-almonds
+    fields: [spacingCm, hardinessZones, windows, notes]
+  - id: lopez-urrea-2024
+    fields: [cropCoefficients]
+```
+
+Every value field the crop has must be cited, by a reference or by a
+`reference` source in `sources` (Wikidata for `scientificName` and
+`family`). `hand-curation` says who wrote a value, not where it comes from,
+so it does not count. `notes` are cited too: the facts in them come from
+somewhere. The validator rejects a field with no citation and a citation of
+a field the crop does not have. Crops written before this rule are listed
+under `references` in `npm run report` until they are cited (#78). A weekly
 workflow checks every url and fails on one that no longer answers.
 
 A reference is not a data source. Read it, then write the facts in your own

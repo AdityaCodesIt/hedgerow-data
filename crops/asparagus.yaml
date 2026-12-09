@@ -8,7 +8,7 @@ habit: herbaceous
 use: vegetable
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 3, max: 8 }
+hardinessZones: { min: 2, max: 9 }
 sun: full
 water: moderate
 feeding: moderate
@@ -23,12 +23,27 @@ cropCoefficients:
   end: 0.3
   stageDays: { initial: 50, development: 30, mid: 100, late: 50 }
 windows:
-  transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+  transplant: { frost: last, weeksEarliest: -4, weeksLatest: -3 }
 varieties:
   - id: asparagus-mary-washington
     name: Mary Washington
+    notes: Open-pollinated and very cold-hardy, but it yields less than the all-male Jersey varieties.
 notes: Planted as dormant crowns in a trench, which is what transplant means here. A bed crops for 15 years or more. Do not harvest in the first year, and only briefly in the second, so the roots build up.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: umd-asparagus
+    fields:
+      [names, habit, use, lifeCycle, frostTolerance, sun, feeding, spacingCm, sowingDepthCm, notes]
+  - id: umn-asparagus
+    fields: [water, spacingCm, sowingDepthCm, varieties, notes]
+  - id: usu-asparagus
+    fields: [sun, spacingCm, notes]
+  - id: osu-asparagus
+    fields: [spacingCm, sowingDepthCm, soilPh, windows, varieties, notes]
+  - id: ncsu-asparagus
+    fields: [hardinessZones]
+  - id: fao-56
+    fields: [cropCoefficients]

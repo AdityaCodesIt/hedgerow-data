@@ -61,6 +61,23 @@ test('icons: catches a missing icon, a stray file, and an unsafe or broken drawi
     join(dir, 'library', 'j.svg'),
     '<svg viewBox="0 0 1 1"><rect fill="url(#grad)"/></svg>',
   );
+  // Unquoted, protocol-relative, and stylesheet links out (#122).
+  writeFileSync(
+    join(dir, 'library', 'k.svg'),
+    '<svg viewBox="0 0 1 1"><use href=https://x.example/a.svg#b /></svg>',
+  );
+  writeFileSync(
+    join(dir, 'library', 'l.svg'),
+    '<svg viewBox="0 0 1 1"><rect style="fill:url(//x.example/p.svg#a)"/></svg>',
+  );
+  writeFileSync(
+    join(dir, 'library', 'm.svg'),
+    '<svg viewBox="0 0 1 1"><style>@font-face{src:url( //x.example/f)}</style></svg>',
+  );
+  writeFileSync(
+    join(dir, 'library', 'n.svg'),
+    `<svg viewBox="0 0 1 1"><use xlink:href='#a'/><rect fill="url( '#g')"/></svg>`,
+  );
   writeFileSync(join(dir, 'library', 'd.svg'), '<svg width="1"/>');
   writeFileSync(join(dir, 'library', 'e.svg'), '<html></html>');
   const errors = checkIcons(['tomato', 'basil'], dir).join('\n');
@@ -72,8 +89,11 @@ test('icons: catches a missing icon, a stray file, and an unsafe or broken drawi
   for (const file of ['g', 'h', 'i']) {
     assert.match(errors, new RegExp(`icons/library/${file}.svg: only drawing elements`));
   }
-  // A fill that points inside the drawing is fine.
-  assert.doesNotMatch(errors, /icons\/library\/j.svg/);
+  for (const file of ['k', 'l', 'm']) {
+    assert.match(errors, new RegExp(`icons/library/${file}.svg: only drawing elements`));
+  }
+  // A fill or link that points inside the drawing is fine.
+  assert.doesNotMatch(errors, /icons\/library\/[jn].svg/);
   assert.match(errors, /icons\/library\/d.svg: needs a viewBox/);
   assert.match(errors, /icons\/library\/e.svg: must start with <svg/);
   assert.match(errors, /icons\/library\/f.svg: must start with <svg/);
@@ -147,10 +167,75 @@ test('sources need an allowed license and a kind; taxonomy needs a reference sou
   const tomato = tomatoOf(data).crop;
   tomato.sources = [{ source: 'hand-curation' }];
   const errors = validate(data).join('\n');
-  assert.match(errors, /"some-wiki" has license "CC-BY-SA-4.0"/);
-  assert.match(errors, /"some-wiki" needs a kind/);
+  assert.match(
+    errors,
+    /sources.yaml some-wiki: \/license must be equal to one of the allowed values/,
+  );
+  assert.match(errors, /sources.yaml some-wiki: \/ must have required property 'kind'/);
+  data.sources.push({ id: 'my-notes', name: 'My notes', kind: 'curation', license: 'CC0-1.0' });
+  assert.match(
+    validate(data).join('\n'),
+    /sources.yaml my-notes: \/ must have required property 'url'/,
+  );
   assert.match(errors, /tomato.yaml: scientificName must be credited to a reference source/);
   assert.match(errors, /tomato.yaml: family must be credited to a reference source/);
+});
+
+test('a crop that cites references must cite every value field it has (#78)', () => {
+  const data = clone(load());
+  const tomato = tomatoOf(data).crop;
+  const valueFields = Object.keys(tomato).filter(
+    (f) => !['id', 'wikidataId', 'sources', 'scientificName', 'family'].includes(f),
+  );
+  tomato.references = [{ id: 'umn-companion-planting', fields: valueFields }];
+  assert.deepEqual(
+    validate(data).filter((e) => e.includes('tomato')),
+    [],
+    'Wikidata covers taxonomy; the reference covers the rest',
+  );
+
+  tomato.references = [
+    { id: 'umn-companion-planting', fields: valueFields.filter((f) => f !== 'soilPh') },
+    { id: 'no-such-guide', fields: ['soilPh', 'rootstocks'] },
+  ];
+  const errors = validate(data).join('\n');
+  assert.match(errors, /tomato.yaml references: unknown reference "no-such-guide"/);
+  assert.match(errors, /tomato.yaml: references cite rootstocks, which it does not have/);
+
+  tomato.references = [{ id: 'umn-companion-planting', fields: ['spacingCm'] }];
+  tomato.sources = [
+    { source: 'wikidata', fields: ['scientificName', 'family'] },
+    { source: 'hand-curation', fields: ['soilPh'] },
+  ];
+  const missing = validate(data).find((e) => e.includes('no reference cites')) ?? '';
+  assert.match(missing, /soilPh/, 'a curation source is not a citation');
+  assert.match(missing, /cropCoefficients/);
+  assert.doesNotMatch(missing, /spacingCm|scientificName/);
+});
+
+test('a deprecated crop or variety may name a replacement that is still current (#57)', () => {
+  const data = clone(load());
+  const carrot = data.crops.find((c) => c.crop.id === 'carrot').crop;
+  const [first, second] = carrot.varieties;
+  first.deprecated = 'No longer sold.';
+  first.replacedBy = second.id;
+  carrot.deprecated = 'Split into two crops.';
+  carrot.replacedBy = 'okra';
+  assert.deepEqual(validate(data), [], 'a replacement that exists and is current is fine');
+
+  delete first.deprecated;
+  second.replacedBy = 'carrot-nowhere';
+  second.deprecated = 'Gone.';
+  carrot.replacedBy = 'carrot';
+  const errors = validate(data).join('\n');
+  assert.match(errors, /variety "carrot-[a-z-]+": replacedBy is only for a deprecated record/);
+  assert.match(errors, /replacedBy "carrot-nowhere" is not another record here/);
+  assert.match(errors, /crops "carrot": replacedBy "carrot" is not another record here/);
+
+  delete first.replacedBy;
+  first.deprecated = 'Gone too.';
+  second.replacedBy = first.id;
+  assert.match(validate(data).join('\n'), /is deprecated too/);
 });
 
 test('a bootstrap source needs a curator', () => {
@@ -275,14 +360,16 @@ test('the completeness report lists optional fields each crop leaves out', () =>
   const withTemperature = load().crops.filter((c) => c.crop.temperatureC).length;
   assert.match(report, new RegExp(`\\| \`temperatureC\` \\| ${withTemperature} \\|`));
   assert.match(report, /\| apple \| [^|]*temperatureC/);
-  assert.doesNotMatch(report, /\| tomato \|/);
+  // Tomato has every optional field but references, which no crop cites yet (#78).
+  assert.match(report, /\| tomato \| references \|/);
 });
 
 test('a built release matches the release-file schema', () => {
   const schema = (name) =>
     JSON.parse(readFileSync(new URL(`../schema/${name}`, import.meta.url), 'utf8'));
   const ajv = new Ajv2020({ allErrors: true, strict: true });
-  ajv.addSchema(schema('crop.schema.json'));
+  for (const name of ['crop.schema.json', 'source.schema.json', 'reference.schema.json'])
+    ajv.addSchema(schema(name));
   const check = ajv.compile(schema('catalog.schema.json'));
   assert.ok(check(build(load(), '1.2.3')), JSON.stringify(check.errors));
   assert.equal(check({ ...build(load(), '1.2.3'), license: 'CC-BY-4.0' }), false);
@@ -305,6 +392,14 @@ test('release notes list what was added, removed, and changed', () => {
   assert.match(notes, /- `spacingCm` \(1\): tomato/);
   assert.match(notes, /- `varieties` \(1\): tomato/);
   assert.match(notes, /\*\*Varieties added \(1\):\*\* tomato-roma/);
+  assert.doesNotMatch(notes, /Deprecated/);
+  const okra = structuredClone(before.crops.find((c) => c.id === 'okra'));
+  after.crops.push({ ...okra, deprecated: 'Grown as another crop.' });
+  tomato.varieties[0].deprecated = 'No longer sold.';
+  const retiredNotes = releaseNotes(before, after);
+  const line = retiredNotes.match(/\*\*Deprecated \(2\):\*\* (.*)/)?.[1] ?? '';
+  assert.deepEqual(line.split(', ').sort(), ['okra', tomato.varieties[0].id].sort());
+  assert.doesNotMatch(retiredNotes, /Crops removed/);
   assert.match(releaseNotes(after, after), /No crop or variety changed\./);
   assert.match(releaseNotes(null, after), /since nothing \(first release\)/);
 });
@@ -581,13 +676,10 @@ test('citations name ids from references.yaml, and every reference is cited', ()
   const errors = validate(data).join('\n');
   assert.match(errors, /references must cite ids from references.yaml/);
   assert.match(errors, /unknown reference "no-such-guide"/);
-  assert.match(errors, /Bad_Id: id must be lower case with hyphens/);
-  assert.match(
-    errors,
-    /Bad_Id: kind must be one of extension, journal, report, database, regulation/,
-  );
-  assert.match(errors, /Bad_Id: url must be an https address/);
-  assert.match(errors, /unused-guide: without a url, a note must say why there is none/);
+  assert.match(errors, /Bad_Id: \/id must match pattern/);
+  assert.match(errors, /Bad_Id: \/kind must be equal to one of the allowed values/);
+  assert.match(errors, /Bad_Id: \/url must match pattern/);
+  assert.match(errors, /unused-guide: \/ must have required property 'note'/);
   assert.match(errors, /unused-guide: nothing cites it; remove it/);
 });
 
@@ -684,6 +776,18 @@ test('the wording check flags 8 words in a row shared with a source, and nothing
       },
     ],
     [{ crops: ['basil', 'tomato'], kind: 'helps', reason: 'Fewer thrips.', references: ['x'] }],
+    [
+      {
+        id: 'basil',
+        notes: 'Pinch the tips.',
+        varieties: [{ name: 'Genovese', notes: 'Large leaves.' }, { name: 'Thai' }],
+        references: [
+          { id: 'guide', fields: ['notes', 'spacingCm'] },
+          { id: 'catalog', fields: ['varieties'] },
+        ],
+      },
+      { id: 'dill', notes: 'Self-sows.' },
+    ],
   );
   assert.deepEqual(
     values.map((v) => [v.where, v.text, v.refs]),
@@ -693,6 +797,9 @@ test('the wording check flags 8 words in a row shared with a source, and nothing
       ['pests/aphids (Minnesota, USA)', 'All season.', ['umn-aphids']],
       ['pests/aphids (Minnesota, USA)', 'Soap.', ['umn-aphids']],
       ['companions/basil+tomato (helps)', 'Fewer thrips.', ['x']],
+      ['crops/basil', 'Pinch the tips.', ['guide']],
+      ['crops/basil (Genovese)', 'Large leaves.', ['catalog']],
+      ['crops/dill', 'Self-sows.', []],
     ],
   );
 });

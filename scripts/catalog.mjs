@@ -47,9 +47,6 @@ const PEST_BENEFITS = new Set([
   'attracts-beneficials',
   'shares-pests',
 ]);
-/** Licenses whose terms allow CC0 output. Anything else (BY-SA, NC, unknown) is refused. */
-const ALLOWED_LICENSES = new Set(['CC0-1.0', 'Public domain']);
-const SOURCE_KINDS = new Set(['reference', 'curation', 'bootstrap']);
 const ROOTSTOCK_ORDER = ['dwarf', 'semiDwarf', 'standard'];
 /**
  * In-row spacing a plant of each habit can plausibly have, in cm. Wide enough
@@ -89,18 +86,11 @@ export function validate(data, schema = readSchema()) {
   const familyIds = idSet(data.families, 'families.yaml', errors);
   const sourceIds = idSet(data.sources, 'sources.yaml', errors);
   const cite = citations(data.references ?? [], errors);
-  const sourceKind = new Map();
-  for (const src of Array.isArray(data.sources) ? data.sources : []) {
-    if (!ALLOWED_LICENSES.has(src?.license)) {
-      errors.push(
-        `sources.yaml: "${src?.id}" has license "${src?.license}"; only ${[...ALLOWED_LICENSES].join(', ')} allow CC0 output`,
-      );
-    }
-    if (!SOURCE_KINDS.has(src?.kind)) {
-      errors.push(`sources.yaml: "${src?.id}" needs a kind: ${[...SOURCE_KINDS].join(', ')}`);
-    }
-    sourceKind.set(src?.id, src?.kind);
-  }
+  // A source's license must allow CC0 output (schema/source.schema.json).
+  checkEntries(data.sources, 'sources.yaml', 'source.schema.json', errors);
+  const sourceKind = new Map(
+    (Array.isArray(data.sources) ? data.sources : []).map((s) => [s?.id, s?.kind]),
+  );
   const cropIds = new Set();
   const varietyIds = new Set();
   const englishNames = new Map();
@@ -129,6 +119,14 @@ export function validate(data, schema = readSchema()) {
       if (!sourceIds.has(s.source)) errors.push(`${at}: unknown source "${s.source}"`);
     }
     errors.push(...checkProvenance(at, crop, sourceKind));
+    if (crop.references) {
+      cite(
+        `${at} references`,
+        crop.references.map((r) => r.id),
+        true,
+      );
+      errors.push(...checkCited(at, crop, sourceKind, citableFields(schema)));
+    }
     errors.push(...checkPlausible(at, crop));
     for (const [method, w] of Object.entries(crop.windows)) {
       if (w.weeksEarliest > w.weeksLatest)
@@ -207,7 +205,16 @@ export function validate(data, schema = readSchema()) {
         errors.push(`${at}: variety "${v.id}" daysToMaturity.min is above max`);
       }
     }
+    errors.push(
+      ...checkReplacements(
+        `${at} variety`,
+        crop.varieties ?? [],
+        new Map((crop.varieties ?? []).map((v) => [v.id, v])),
+      ),
+    );
   }
+  const validCrops = data.crops.map((c) => c.crop).filter((c) => cropIds.has(c?.id));
+  errors.push(...checkReplacements('crops', validCrops, new Map(validCrops.map((c) => [c.id, c]))));
 
   const pests = data.pests ?? [];
   const pestIds = idSet(pests, 'pests.yaml', errors);
@@ -351,8 +358,6 @@ function checkControls(at, name, controls) {
   return errors;
 }
 
-const REFERENCE_KINDS = new Set(['extension', 'journal', 'report', 'database', 'regulation']);
-
 /**
  * Checks references.yaml, and returns cite(at, ids, required): the ids an
  * entry cites must be in it, and an entry that needs a citation must cite one.
@@ -360,20 +365,7 @@ const REFERENCE_KINDS = new Set(['extension', 'journal', 'report', 'database', '
  */
 function citations(references, errors) {
   const ids = idSet(references, 'references.yaml', errors);
-  for (const ref of Array.isArray(references) ? references : []) {
-    const at = `references.yaml ${ref?.id ?? ''}`.trim();
-    if (!/^[a-z0-9][a-z0-9-]*$/.test(ref?.id ?? ''))
-      errors.push(`${at}: id must be lower case with hyphens`);
-    for (const field of ['title', 'publisher'])
-      if (typeof ref?.[field] !== 'string' || !ref[field].trim())
-        errors.push(`${at}: ${field} is required`);
-    if (!REFERENCE_KINDS.has(ref?.kind))
-      errors.push(`${at}: kind must be one of ${[...REFERENCE_KINDS].join(', ')}`);
-    if (ref?.url !== undefined && !/^https:\/\/\S+$/.test(ref.url))
-      errors.push(`${at}: url must be an https address`);
-    if (ref?.url === undefined && !ref?.note?.trim())
-      errors.push(`${at}: without a url, a note must say why there is none`);
-  }
+  checkEntries(references, 'references.yaml', 'reference.schema.json', errors);
   const used = new Set();
   const cite = (at, cited, required) => {
     if (cited === undefined) {
@@ -438,6 +430,10 @@ export function releaseNotes(previous, current) {
   const byField = new Map();
   const varietiesAdded = [];
   const varietiesRemoved = [];
+  // Newly retired crops and varieties: an app stops offering them (#57).
+  const deprecated = [];
+  const retired = (old, item) => item.deprecated !== undefined && old?.deprecated === undefined;
+  for (const id of added) if (retired(null, after.get(id))) deprecated.push(id);
   for (const id of kept) {
     const old = before.get(id);
     const crop = after.get(id);
@@ -448,6 +444,9 @@ export function releaseNotes(previous, current) {
     const newVarieties = byId(crop.varieties);
     for (const v of newVarieties.keys()) if (!oldVarieties.has(v)) varietiesAdded.push(v);
     for (const v of oldVarieties.keys()) if (!newVarieties.has(v)) varietiesRemoved.push(v);
+    if (retired(old, crop)) deprecated.push(id);
+    for (const [v, item] of newVarieties)
+      if (retired(oldVarieties.get(v), item)) deprecated.push(v);
     if (
       [...newVarieties].some(([v, item]) => oldVarieties.has(v) && !same(oldVarieties.get(v), item))
     )
@@ -472,6 +471,7 @@ export function releaseNotes(previous, current) {
     ...(fieldLines.length ? ['**Fields changed:**', '', ...fieldLines, ''] : []),
     ...list(`Varieties added (${varietiesAdded.length})`, varietiesAdded),
     ...list(`Varieties removed (${varietiesRemoved.length})`, varietiesRemoved),
+    ...list(`Deprecated (${deprecated.length})`, deprecated),
   ];
   if (lines.length === 2) lines.push('No crop or variety changed.', '');
   return lines.join('\n');
@@ -620,7 +620,10 @@ export function changelogNotes(text, version) {
  * where data could be added, it does not fail.
  */
 export function completeness(data, schema = readSchema()) {
-  const optional = Object.keys(schema.properties).filter((f) => !schema.required.includes(f));
+  // deprecated and replacedBy retire a crop; they are not data it lacks.
+  const optional = Object.keys(schema.properties).filter(
+    (f) => !schema.required.includes(f) && !['deprecated', 'replacedBy'].includes(f),
+  );
   // Rootstocks apply only to trees and hardiness zones only to perennials, so
   // other crops are not missing them.
   const applies = (field, crop) =>
@@ -663,6 +666,53 @@ function checkProvenance(at, crop, sourceKind) {
   const kinds = new Set(crop.sources.map((s) => sourceKind.get(s.source)));
   if (kinds.has('bootstrap') && !kinds.has('curation')) {
     errors.push(`${at}: a bootstrap source must be checked by a curator; add the curation source`);
+  }
+  return errors;
+}
+
+/** The crop fields that hold values and so must be cited (crop.schema.json). */
+function citableFields(schema) {
+  return schema.properties.references.items.properties.fields.items.enum;
+}
+
+/**
+ * Every value field a crop has is cited: by a reference that names it, or by
+ * a reference source in sources (Wikidata for taxonomy). A curation source
+ * does not count: it says who wrote the value, not where it comes from.
+ */
+function checkCited(at, crop, sourceKind, citable) {
+  const cited = crop.references.flatMap((r) => r.fields);
+  const covered = new Set([
+    ...cited,
+    ...crop.sources
+      .filter((s) => sourceKind.get(s.source) === 'reference')
+      .flatMap((s) => s.fields ?? []),
+  ]);
+  const errors = [];
+  const missing = citable.filter((f) => crop[f] !== undefined && !covered.has(f));
+  if (missing.length) errors.push(`${at}: no reference cites ${missing.join(', ')}`);
+  const absent = [...new Set(cited.filter((f) => crop[f] === undefined))];
+  if (absent.length)
+    errors.push(`${at}: references cite ${absent.join(', ')}, which it does not have`);
+  return errors;
+}
+
+/**
+ * A deprecated record may name its replacement (#57): replacedBy needs
+ * deprecated, and must name another record of the same kind (a variety of the
+ * same crop) that is not deprecated itself, so plantings can move to it.
+ */
+function checkReplacements(at, records, byId) {
+  const errors = [];
+  for (const r of records) {
+    if (r.replacedBy === undefined) continue;
+    if (r.deprecated === undefined)
+      errors.push(`${at} "${r.id}": replacedBy is only for a deprecated record`);
+    const target = byId.get(r.replacedBy);
+    if (!target || target === r)
+      errors.push(`${at} "${r.id}": replacedBy "${r.replacedBy}" is not another record here`);
+    else if (target.deprecated !== undefined)
+      errors.push(`${at} "${r.id}": replacedBy "${r.replacedBy}" is deprecated too`);
   }
   return errors;
 }
@@ -795,12 +845,13 @@ function idSet(list, file, errors) {
 
 /**
  * Icon files are drawings only, so a page can show them without risk: no
- * scripts, event handlers, embedded documents or images, links out, styles
- * that load from elsewhere (`@import`, `url(` with a scheme), or animation
- * that rewrites a link (`<set>` or `<animate>` on `href`).
+ * scripts, event handlers, embedded documents or images, `@import`, or
+ * animation that rewrites a link (`<set>` or `<animate>` on `href`). Links
+ * and `url(…)` may only point inside the drawing (`#id`), quoted or not, so
+ * nothing loads from elsewhere.
  */
 const UNSAFE_SVG =
-  /<script|<foreignObject|<image|<iframe|\son[a-z]+\s*=|(?:xlink:)?href\s*=\s*["'](?!#)|@import|url\(\s*["']?[a-z][a-z0-9+.-]*:|<(?:set|animate)\b[^>]*attributeName\s*=\s*["'](?:xlink:)?href/i;
+  /<script|<foreignObject|<image|<iframe|\son[a-z]+\s*=|href\s*=(?![\s"']*#)|@import|url\((?![\s"']*#)|<(?:set|animate)\b[^>]*attributeName\s*=\s*["'](?:xlink:)?href/i;
 /** No icon may be larger than this; the style guide asks for far less. */
 const ICON_MAX_BYTES = 150_000;
 
@@ -845,8 +896,21 @@ export function checkIcons(cropIds, dir = join(ROOT, 'icons')) {
   return errors;
 }
 
-function readSchema() {
-  return JSON.parse(readFileSync(join(ROOT, 'schema', 'crop.schema.json'), 'utf8'));
+function readSchema(name = 'crop.schema.json') {
+  return JSON.parse(readFileSync(join(ROOT, 'schema', name), 'utf8'));
+}
+
+/** Checks each entry of a registry file against its schema, as "file id: /field message". */
+function checkEntries(list, file, schemaName, errors) {
+  const check = new Ajv2020({ allErrors: true, strict: true }).compile(readSchema(schemaName));
+  for (const entry of Array.isArray(list) ? list : []) {
+    if (check(entry)) continue;
+    const at = `${file} ${entry?.id ?? ''}`.trim();
+    for (const e of check.errors ?? []) {
+      if (e.keyword === 'if') continue; // its "then" error says what is missing
+      errors.push(`${at}: ${e.instancePath || '/'} ${e.message}`);
+    }
+  }
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

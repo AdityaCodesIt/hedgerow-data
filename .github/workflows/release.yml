@@ -121,4 +121,5 @@ jobs:
           cat body.md >> "${GITHUB_STEP_SUMMARY}"
           gh release create "${TAG}" "dist/${NAME}" "dist/${NAME}.sha256" "dist/${NAME}.sigstore.json" \
             "dist/${ICONS}" "dist/${ICONS}.sha256" "${CHANGES}" schema/catalog.schema.json schema/crop.schema.json \
+            schema/source.schema.json schema/reference.schema.json \
             --repo "${GITHUB_REPOSITORY}" --target "${GITHUB_SHA}" --title "${TAG}" --notes-file body.md

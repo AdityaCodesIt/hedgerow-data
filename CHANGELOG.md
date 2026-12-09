@@ -21,9 +21,31 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
+- A reference can be a seed company's catalog page (`kind: catalog`), cited only for variety facts that guides and papers do not give (#78).
+- A crop can cite the guides, papers, and databases behind each of its values: `references` lists ids from `references.yaml` and the fields each supports. A crop that cites references must cite every value it has, soil pH and crop coefficients included; the completeness report lists the crops that do not cite them yet (#78).
+- A crop or variety can be retired without deleting it: `deprecated` says why, and `replacedBy` names what to offer instead. Release notes list what each release deprecates (#57).
+- `sources.yaml` and `references.yaml` have JSON Schemas (`schema/source.schema.json`, `schema/reference.schema.json`), attached to each release with the others; the release-file schema uses them. A source must have a URL, and the validator checks both files against their schemas (#78).
+
 ### Improvements
 
 ### Bug fixes
+
+- Carrot cites a reference for every value (#78). Checking them corrected its highest growing temperature (24 °C, not 27) and days to maturity (65 to 75, not 60 to 80), and rewrote its variety notes, which said Oregon State lists all five as winter varieties; each now says what its source does. It also gains a fall sowing window (12 to 9 weeks before the first frost).
+- Radish, pea, leek, and Swiss chard cite a reference for every value (#78). Checking them corrected:
+  - radish: germination 3 to 10 days, rows 25 cm apart, spring sowing from 4 weeks before the last frost, fall sowing 6 to 4 weeks before the first frost, and days to maturity 21 to 60 so winter radishes fit. French Breakfast, Misato Rose, Pink Beauty, and Starburst are not on Oregon State's winter list; their notes now say what their catalogs do;
+  - pea: lowest growing temperature 7 °C, fall sowing 10 to 9 weeks before the first frost, and days to maturity 50 to 70. Sugar Snap takes 58 days;
+  - leek: germination 7 to 12 days, growing temperatures 7 to 29 °C, lowest soil temperature 4 °C, and soil pH 6.0 to 7.0;
+  - Swiss chard: heavy feeding, germination 7 to 14 days, highest growing temperature 24 °C, lowest soil temperature 4 °C, and a new fall sowing window (10 to 6 weeks before the first frost). Bright Lights takes 56 days.
+- Asparagus, bush bean, pole bean, potato, and sweet corn cite a reference for every value (#78). Checking them corrected:
+  - asparagus: hardiness zones 2 to 9, and crowns planted 4 to 3 weeks before the last frost;
+  - beans: germination 6 to 14 days, growing temperatures 10 to 27 °C (best 18 °C), and sowing from the last frost date. Pole beans take 60 to 110 days, and Kentucky Wonder 70; Provider takes 55;
+  - potato: highest growing temperature 24 °C and days to maturity 90 to 120. Yukon Gold's days are removed, as no source we could read gives them;
+  - sweet corn: sowing depth 2.5 cm, germination 5 to 10 days, soil pH 5.8 to 7.0, sowing from the last frost date, and days to maturity 60 to 90. Golden Bantam takes 85.
+- Celery, chives, dill, pumpkin, and winter squash cite a reference for every value (#78). Checking them corrected:
+  - celery: lowest soil temperature 4 °C, soil pH 6.0 to 6.8, and 70 to 84 days from transplant. Tall Utah's days are removed, as no source gives them from transplant;
+  - chives: hardiness zones 4 to 8, growing temperatures 7 to 29 °C, indoor start 10 to 8 weeks before the last frost, and first harvest at 60 days. Its germination days are removed, as no source we could read gives them;
+  - dill: frost-tender, plants 25 cm apart in the row, soil pH 5.5 to 6.5, sowing from the last frost date, and leaves ready in 42 to 56 days. Its growing temperatures are removed, as no source gives them;
+  - pumpkin and winter squash: lowest growing temperature 10 °C, indoor start 3 weeks before planting out, and soil pH up to 6.8 (pumpkin) or 6.5 (squash). Pumpkins take 80 to 120 days and Connecticut Field 100; winter squash takes 60 to 100 days and Waltham Butternut 100.
 
 ### Documentation
 

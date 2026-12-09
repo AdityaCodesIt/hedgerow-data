@@ -13,17 +13,19 @@ catalog, but nothing here depends on that app.
 
 ## Layout
 
-| Path                      | What it holds                                                                         |
-| ------------------------- | ------------------------------------------------------------------------------------- |
-| `crops/<id>.yaml`         | One crop per file (what gardeners grow as one kind), varieties nested                 |
-| `families.yaml`           | Botanical families, used for crop rotation                                            |
-| `companions.yaml`         | Companion pairs: two crops, a kind, a reason, a source                                |
-| `references.yaml`         | Every guide, paper, database, and regulation cited, by id, with its address           |
-| `pests.yaml`              | Pests and diseases for IPM: crops attacked, signs, when to scout, controls in order   |
-| `sources.yaml`            | Every source, with its license and URL                                                |
-| `icons/<id>.svg`          | One icon per crop; the [style guide](icons/README.md) and [credits](icons/CREDITS.md) |
-| `schema/crop.schema.json` | JSON Schema for a crop file                                                           |
-| `scripts/catalog.mjs`     | Validates the data and builds the release file                                        |
+| Path                           | What it holds                                                                         |
+| ------------------------------ | ------------------------------------------------------------------------------------- |
+| `crops/<id>.yaml`              | One crop per file (what gardeners grow as one kind), varieties nested                 |
+| `families.yaml`                | Botanical families, used for crop rotation                                            |
+| `companions.yaml`              | Companion pairs: two crops, a kind, a reason, a source                                |
+| `references.yaml`              | Every guide, paper, database, and regulation cited, by id, with its address           |
+| `pests.yaml`                   | Pests and diseases for IPM: crops attacked, signs, when to scout, controls in order   |
+| `sources.yaml`                 | Every source, with its license and URL                                                |
+| `icons/<id>.svg`               | One icon per crop; the [style guide](icons/README.md) and [credits](icons/CREDITS.md) |
+| `schema/crop.schema.json`      | JSON Schema for a crop file                                                           |
+| `schema/source.schema.json`    | JSON Schema for an entry in `sources.yaml`                                            |
+| `schema/reference.schema.json` | JSON Schema for an entry in `references.yaml`                                         |
+| `scripts/catalog.mjs`          | Validates the data and builds the release file                                        |
 
 Units are metric: centimetres and degrees Celsius. Sowing windows are in weeks
 relative to the last spring frost or the first fall frost (negative means

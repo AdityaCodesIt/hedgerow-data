@@ -7,30 +7,43 @@ family: apiaceae
 habit: herbaceous
 use: herb
 lifeCycle: annual
-frostTolerance: half-hardy
+frostTolerance: tender
 sun: full
 water: moderate
 feeding: light
 spacingCm:
-  inRow: 20
+  inRow: 25
   betweenRows: 45
 sowingDepthCm: 0.6
 germinationDays: { min: 7, max: 21 }
-temperatureC: { min: 10, optimal: 18, max: 27 }
 minSoilTemperatureC: 10
-soilPh: { min: 5.5, max: 7.0 }
+soilPh: { min: 5.5, max: 6.5 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
   end: 0.95
 windows:
-  directSow: { frost: last, weeksEarliest: -1, weeksLatest: 3 }
-daysToMaturity: { min: 40, max: 60 }
+  directSow: { frost: last, weeksEarliest: 0, weeksLatest: 3 }
+daysToMaturity: { min: 42, max: 56 }
 varieties:
   - id: dill-bouquet
     name: Bouquet
+    notes: Flowers early, with large seed heads; leaves are ready in 40 to 45 days and seed in 85 to 105.
 notes: Sow where it will grow; it dislikes transplanting. Leaves are ready in about six weeks and seed heads later in summer. Left to flower, it self-seeds. Crop coefficients are FAO-56 Table 12's small-vegetable group values; FAO-56 does not list dill or other herbs.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: umd-dill
+    fields: [names, habit, use, lifeCycle, frostTolerance, windows, notes]
+  - id: umn-dill
+    fields: [lifeCycle, frostTolerance, sun, feeding, spacingCm, sowingDepthCm, windows]
+  - id: usu-dill
+    fields: [sun, water, feeding, spacingCm, germinationDays, soilPh, daysToMaturity, notes]
+  - id: umn-herbs
+    fields: [minSoilTemperatureC]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
+  - id: johnnys-dill-bouquet
+    fields: [varieties]
