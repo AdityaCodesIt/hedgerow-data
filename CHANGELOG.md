@@ -60,6 +60,11 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 - Almond, apricot, and plum cite a reference for every value (#78). Checking them corrected:
   - almond: hardiness zones 6 to 9 (Utah State rates 6 to 7; zones 8 and 9 come from a UC trial orchard in Stanislaus County, zone 9b on the USDA map), trees 6.1 m apart each way, and nuts in 4 to 6 years. Its soil pH is removed, as only a fertilizer maker gave it; the notes keep that iron and zinc run short above pH 7.5;
   - apricot and plum: notes now say both are prone to iron chlorosis in alkaline soil; Myrobalan's zone 3 hardiness is removed, as only a nursery catalog gave it.
+- Apple, pear, Asian pear, and quince cite a reference for every value (#78). Checking them corrected:
+  - apple: hardiness zones 3 to 9 and light feeding. Semi-dwarf trees are 3.7 by 5.5 m apart and bear in 3 to 4 years, dwarf trees 2.1 by 4.0 m, and standard trees 6.1 by 7.6 m, bearing in 5 to 8 years. Rootstock sizes now follow Kentucky's guide (Bud 9 25 to 35 percent, M.9 30 to 40, M.7 60 to 70, MM.111 80 to 90), and G.202 is a dwarf. M.26, MM.106, and MM.111 take Cornell's spacing. Antonovka is removed, as no source we could read describes it;
+  - pear: light feeding, standard trees 6.1 m apart each way and bearing in 5 to 10 years; dwarf and semi-dwarf spacing is scaled from the standard tree's. OHxF 87 is 60 to 70 percent, and Pyrodwarf 50. Pyro 2-22 and OHxF 40 are removed, as no source we could read describes them;
+  - Asian pear: light feeding, trees 4.6 m apart, and fruit in 3 to 4 years. Olympic is removed, as no source gives it; 20th Century, Chojuro, and Shinko are added;
+  - quince: hardiness zones 5 to 9, light feeding, soil pH 6.0 to 6.5, and fruit in 5 to 6 years. Serbian Gold, Vranja, and Meech's Prolific are added.
 
 ### Documentation
 

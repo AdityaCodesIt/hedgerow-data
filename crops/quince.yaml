@@ -8,16 +8,19 @@ habit: tree
 use: fruit
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 4, max: 9 }
+hardinessZones: { min: 5, max: 9 }
 sun: full
 water: moderate
-feeding: moderate
+feeding: light
 spacingCm:
   inRow: 450
   betweenRows: 450
 rootstocks:
   standard:
     spacingCm: { inRow: 450, betweenRows: 450 }
+    heightM: { min: 3, max: 4.5 }
+    yearsToFruit: { min: 5, max: 6 }
+soilPh: { min: 6.0, max: 6.5 }
 cropCoefficients:
   initial: 0.4
   mid: 0.75
@@ -27,21 +30,55 @@ windows:
 varieties:
   - id: quince-angers
     name: Angers
-    notes: Widely sold (Cornell); also a dwarfing rootstock for pears.
+    notes: Generally available in the U.S. (Cornell). Quince itself is usually grafted onto Angers (Alabama).
   - id: quince-orange
     name: Orange
-    notes: Widely sold (Cornell).
+    notes: Generally available in the U.S. (Cornell).
   - id: quince-pineapple
     name: Pineapple
-    notes: Widely sold (Cornell).
+    notes: Generally available in the U.S. (Cornell).
   - id: quince-champion
     name: Champion
-    notes: Widely sold (Cornell).
+    notes: Generally available in the U.S. (Cornell).
   - id: quince-smyrna
     name: Smyrna
-    notes: Widely sold (Cornell).
-notes: A small tree, rarely over 6 m, grown for hard, fragrant fruit for jelly, paste, and baking. The RHS says one tree fruits alone; Cornell, that a second gives good crops. Bears in 2 or 3 years. Flower buds die below about -26 °C, and late kinds may not ripen near zone 4. Very prone to fire blight, so avoid heavy nitrogen. Values from Wisconsin, the RHS, and Cornell; spacing from the Old Farmer's Almanac, as extension guides give none. Crop coefficients are pear's (López-Urrea et al. 2024).
+    notes: Generally available in the U.S. (Cornell).
+  - id: quince-serbian-gold
+    name: Serbian Gold
+    notes: A compact tree with round, aromatic fruit; it held up well to quince leaf blight in the RHS collection, so it suits wet summers.
+  - id: quince-vranja
+    name: Vranja
+    notes: Crops early, with aromatic, well-flavored, pear-shaped fruit (RHS).
+  - id: quince-meechs-prolific
+    name: Meech's Prolific
+    notes: A heavy cropper with sweetly scented, pear-shaped yellow fruit (RHS).
+notes: A small tree, to about 4.5 m, grown for hard, fragrant fruit that is cooked, not eaten raw, for jelly, paste, and baking. The RHS says one tree crops alone; Cornell, that a second gives good crops. Bears in 5 or 6 years. Flower buds die below about -26 °C, and it blooms late enough for frost to hurt the flowers, so give it a warm, sheltered spot. Very prone to fire blight, so avoid heavy nitrogen. Crop coefficients are pear's (López-Urrea et al. 2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: cornell-fruit-guide
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        hardinessZones,
+        sun,
+        feeding,
+        soilPh,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: usu-tree-browser-quince
+    fields: [hardinessZones]
+  - id: rhs-quince
+    fields: [sun, water, feeding, spacingCm, rootstocks, varieties, notes]
+  - id: aces-anr-0053-g
+    fields: [varieties]
+  - id: lopez-urrea-2024
+    fields: [cropCoefficients, notes]
