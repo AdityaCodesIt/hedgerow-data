@@ -1238,3 +1238,44 @@
   kind: journal
   url: https://doi.org/10.1007/s00271-024-00925-7
   terms: Open access under CC BY 4.0. Facts only, in our own words.
+- id: umn-blueberry
+  title: Growing blueberries in the home garden
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/fruit/growing-blueberries-home-garden
+- id: umn-raspberry
+  title: Growing raspberries in the home garden
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/fruit/growing-raspberries-home-garden
+- id: umn-strawberry
+  title: Growing strawberries in the home garden
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/fruit/growing-strawberries-home-garden
+- id: ncsu-strawberry
+  title: Fragaria × ananassa (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/fragaria-x-ananassa/
+- id: illinois-blackberry
+  title: Growing blackberries (Small fruits for home gardens)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/small-fruits/growing-blackberries
+- id: umd-blackberry
+  title: 'Start growing thornless blackberries: how to prepare and select cultivars for the Mid-Atlantic (FS-2023-0660)'
+  publisher: University of Maryland Extension
+  year: 2023
+  kind: extension
+  url: https://extension.umd.edu/resource/start-growing-thornless-blackberries-how-prepare-and-select-cultivars-mid-atlantic-fs-2023-0660
+- id: wisc-uncommon-blackberry
+  title: Blackberry (Uncommon Fruits)
+  publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
+  kind: extension
+  url: https://uncommonfruit.cias.wisc.edu/blackberry/
+- id: usu-blackberry-cultivars
+  title: Selecting blackberry cultivars for Utah
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/selecting-blackberry-cultivars-for-utah.php

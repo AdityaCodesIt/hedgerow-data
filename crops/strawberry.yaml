@@ -13,9 +13,9 @@ sun: full
 water: moderate
 feeding: moderate
 spacingCm:
-  inRow: 30
-  betweenRows: 90
-soilPh: { min: 5.5, max: 6.5 }
+  inRow: 46
+  betweenRows: 122
+soilPh: { min: 5.5, max: 7.0 }
 cropCoefficients:
   initial: 0.4
   mid: 0.8
@@ -25,31 +25,84 @@ windows:
 varieties:
   - id: strawberry-albion
     name: Albion
+    notes: Day-neutral; firm berries with excellent flavor from June until frost (Minnesota).
   - id: strawberry-earliglow
     name: Earliglow
-    notes: June-bearing; among the earliest, and perhaps the best flavoured.
+    notes: June-bearing; among the earliest, and perhaps the best flavored (Cornell). Some disease resistance; good for beginners (Minnesota).
   - id: strawberry-northeaster
     name: Northeaster
-    notes: June-bearing, early; resists red stele and verticillium wilt and copes with clay soil.
+    notes: June-bearing, early; resists red stele and verticillium wilt and copes with clay soil; a hint of grape flavor (Cornell).
   - id: strawberry-allstar
     name: Allstar
-    notes: June-bearing; large, sweet berries; resists red stele and verticillium wilt.
+    notes: June-bearing; reliable, with very large, light red to orange, sweet berries; resists red stele and verticillium wilt (Cornell).
   - id: strawberry-honeoye
     name: Honeoye
-    notes: June-bearing, midseason; prone to red stele and verticillium wilt.
+    notes: June-bearing, midseason; prone to red stele and verticillium wilt (Cornell). Very productive and hardy, with large, aromatic berries (Minnesota).
   - id: strawberry-jewel
     name: Jewel
-    notes: June-bearing, the most grown in the Northeast; large, well-flavoured fruit, but prone to red stele and verticillium wilt.
+    notes: June-bearing, the most grown in the Northeast; large berries with excellent flavor, but prone to red stele and verticillium wilt (Cornell).
   - id: strawberry-lateglow
     name: Lateglow
-    notes: June-bearing, late; resists red stele and verticillium wilt.
+    notes: June-bearing, late and reliable; resists red stele and verticillium wilt (Cornell).
   - id: strawberry-tristar
     name: Tristar
-    notes: Day-neutral; small to medium berries with excellent flavour; suffers in summer heat.
+    notes: Day-neutral; small to medium berries with excellent flavor; crops heavily early in its first year (Cornell).
   - id: strawberry-seascape
     name: Seascape
-    notes: Day-neutral; the largest berries and the most productive of Cornell's day-neutral picks.
-notes: Plant bare-root crowns level with the soil. June-bearing types fruit from the second season; remove their first-year flowers. Day-neutral types such as Albion fruit through summer from the first year. Replant every three or four years. Hardy to zone 3 if covered with straw when nights near -7 °C. Avoid beds that grew tomatoes, potatoes, peppers, eggplants, or strawberries lately (verticillium wilt). Varieties from Cornell. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
+    notes: Day-neutral; the largest berries and the most productive of Cornell's day-neutral picks. Resists disease (Minnesota).
+  - id: strawberry-sable
+    name: Sable
+    notes: June-bearing, early, with excellent flavor (Cornell).
+  - id: strawberry-cavendish
+    name: Cavendish
+    notes: June-bearing, midseason; very large berries; resists red stele and verticillium wilt (Cornell). Very hardy, with a long season and many runners (Minnesota).
+  - id: strawberry-kent
+    name: Kent
+    notes: June-bearing, midseason; prone to red stele and verticillium wilt (Cornell).
+  - id: strawberry-raritan
+    name: Raritan
+    notes: June-bearing, midseason; prone to red stele and verticillium wilt (Cornell).
+  - id: strawberry-redchief
+    name: Redchief
+    notes: June-bearing, midseason; resists red stele and verticillium wilt (Cornell).
+  - id: strawberry-scott
+    name: Scott
+    notes: June-bearing, midseason; resists red stele and verticillium wilt (Cornell).
+  - id: strawberry-tribute
+    name: Tribute
+    notes: Day-neutral; larger berries than Tristar, outcropping it by mid-September (Cornell).
+  - id: strawberry-annapolis
+    name: Annapolis
+    notes: June-bearing; vigorous, with mild, sweet berries and many runners; hardy in zone 4 (Minnesota).
+  - id: strawberry-ogallala
+    name: Ogallala
+    notes: Ever-bearing; very hardy, with soft, rich-flavored berries; tolerates drought (Minnesota).
+notes: Plant dormant crowns in early spring. June-bearing types fruit from the second season; pick off their first-year flowers. Day-neutral types fruit from the first summer; set them 13 to 23 cm apart and remove runners. Mulch with straw when nights near -7 °C; then June-bearers are hardy to zone 3. Renovate after harvest, and replant after about three years of fruiting. Avoid beds that recently grew strawberries, brambles, tomatoes, potatoes, peppers, or eggplants. Give 2.5 cm of water a week.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: cornell-fruit-guide
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        hardinessZones,
+        sun,
+        feeding,
+        spacingCm,
+        soilPh,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: umn-strawberry
+    fields: [sun, water, spacingCm, varieties, notes]
+  - id: ncsu-strawberry
+    fields: [hardinessZones]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: pereira-2021
+    fields: [cropCoefficients]

@@ -8,7 +8,7 @@ habit: cane
 use: fruit
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 5, max: 9 }
+hardinessZones: { min: 4, max: 9 }
 sun: full
 water: moderate
 feeding: moderate
@@ -25,16 +25,62 @@ windows:
 varieties:
   - id: blackberry-triple-crown
     name: Triple Crown
+    notes: Thornless and semi-erect; canes are hurt at about -23 to -26 °C, but it yields well enough to crop after some damage (Cornell). The highest yields in Utah State's trial, with large berries mid-season; a taste-test favorite.
   - id: blackberry-chester
     name: Chester
-    notes: Thornless; canes are hurt at about -23 to -26 °C, but it yields well enough to crop after some damage.
+    notes: Thornless and semi-erect; canes are hurt at about -23 to -26 °C (Cornell). Exceptional winter survival in Utah, but its berries were among the smallest; ripens late and can be picked for 6 weeks (Illinois).
   - id: blackberry-hull
     name: Hull
-    notes: Thornless; canes are hurt at about -23 to -26 °C.
+    notes: Thornless; canes are hurt at about -23 to -26 °C (Cornell). Wintered well in Utah, with medium berries mid to late season.
   - id: blackberry-black-satin
     name: Black Satin
-    notes: Thornless; canes are hurt at about -21 to -23 °C.
-notes: Canes fruit in their second year, then die back; cut them out after harvest. Thornless trailing types such as Triple Crown need a trellis, and are only marginally hardy in the Northeast, so give them a sheltered spot. Rubus fruticosus names the wider blackberry group; garden blackberries are hybrids within it. Varieties from Cornell. Crop coefficients from López-Urrea et al. (2024).
+    notes: Thornless; canes are hurt at about -21 to -23 °C (Cornell).
+  - id: blackberry-thornfree
+    name: Thornfree
+    notes: Thornless; canes are hurt at about -21 to -23 °C (Cornell).
+  - id: blackberry-illini-hardy
+    name: Illini Hardy
+    notes: Erect and very thorny, from the University of Illinois; the best winter survival in Utah State's trial, with heavy yields of small, late berries.
+  - id: blackberry-apache
+    name: Apache
+    notes: Thornless and erect; the hardiest erect type in Utah, with large berries mid-season; a taste-test favorite.
+  - id: blackberry-arapaho
+    name: Arapaho
+    notes: Thornless and erect; among the hardier types in Utah and the highest-yielding erect one; a taste-test favorite.
+  - id: blackberry-navaho
+    name: Navaho
+    notes: Thornless and erect; wintered very well in Utah, but small berries and low yields.
+  - id: blackberry-ouachita
+    name: Ouachita
+    notes: Thornless; large, late berries that keep well, but it scored low in Utah's taste tests.
+  - id: blackberry-doyles-thornless
+    name: Doyle's Thornless
+    notes: Thornless; heavy crops of small berries mid-season (Utah). Hardier than Triple Crown in Wisconsin.
+  - id: blackberry-kiowa
+    name: Kiowa
+    notes: Thorny; very large berries, but the least hardy in Utah State's trial.
+  - id: blackberry-prime-jim
+    name: Prime Jim
+    notes: Thorny; fruits on first-year canes, so winter cane damage does not matter; larger berries and more of them than Prime Jan (Utah).
+  - id: blackberry-prime-jan
+    name: Prime Jan
+    notes: Thorny; fruits on first-year canes, late in the season (Utah).
+  - id: blackberry-fort-kent-king
+    name: Fort Kent King
+    notes: A selection from Maine with small but very tasty berries (Wisconsin).
+notes: Canes fruit in their second year, then die; cut them out after harvest. Primocane types such as Prime Jim also fruit on first-year canes. Thornless types are only marginally hardy in the Northeast, so plant them in a sheltered spot. Erect types can stand alone; semi-erect and trailing ones need a trellis. Expect a real crop in the second year. Rubus fruticosus names the wider blackberry group; garden blackberries are hybrids within it. Crop coefficients from López-Urrea et al. (2024).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: cornell-fruit-guide
+    fields: [names, habit, use, lifeCycle, frostTolerance, sun, water, feeding, varieties, notes]
+  - id: illinois-blackberry
+    fields: [spacingCm, windows, varieties, notes]
+  - id: umd-blackberry
+    fields: [soilPh, windows, notes]
+  - id: wisc-uncommon-blackberry
+    fields: [hardinessZones, varieties, notes]
+  - id: usu-blackberry-cultivars
+    fields: [varieties, notes]
+  - id: lopez-urrea-2024
+    fields: [cropCoefficients, notes]

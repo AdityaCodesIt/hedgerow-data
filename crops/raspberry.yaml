@@ -8,7 +8,7 @@ habit: cane
 use: fruit
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 4, max: 8 }
+hardinessZones: { min: 4, max: 7 }
 sun: full
 water: moderate
 feeding: moderate
@@ -25,28 +25,88 @@ windows:
 varieties:
   - id: raspberry-heritage
     name: Heritage
+    notes: Fall-bearing red, late; hardy and productive, with good berries (Cornell). Large, very sweet berries on upright canes (Minnesota).
   - id: raspberry-prelude
     name: Prelude
-    notes: Summer-bearing red, early; very hardy, but small berries and modest yields.
+    notes: Summer-bearing red, early; hardy, but small berries and low yields (Cornell).
   - id: raspberry-killarney
     name: Killarney
-    notes: Summer-bearing red, early; very hardy.
+    notes: Summer-bearing red, early; hardy (Cornell). Productive, with firm, sweet berries; resists disease (Minnesota).
   - id: raspberry-canby
     name: Canby
-    notes: Summer-bearing red, midseason; nearly thornless, productive, with large, firm, good berries.
+    notes: Summer-bearing red; nearly thornless and productive, with large, firm, good berries (Cornell).
   - id: raspberry-titan
     name: Titan
-    notes: Summer-bearing red; very productive, with large berries, but less hardy.
+    notes: Summer-bearing red, midseason; very productive, with large berries, but less hardy (Cornell).
   - id: raspberry-encore
     name: Encore
-    notes: Summer-bearing red, late; hardy, with large, firm berries.
+    notes: Summer-bearing red, late; hardy, with large, firm berries (Cornell). Nearly thornless (Minnesota).
   - id: raspberry-autumn-bliss
     name: Autumn Bliss
-    notes: Fall-bearing red; hardy.
+    notes: Fall-bearing red, early in the fall (Cornell); large clusters of mild, sweet berries that freeze well (Minnesota).
   - id: raspberry-fallgold
     name: Fallgold
-    notes: Fall-bearing yellow; hardy, with very good flavour but low yields.
-notes: Planted as dormant canes. Summer-bearing types fruit on last year's canes; fall-bearing types such as Heritage fruit on this year's and can be cut to the ground each winter. A wire or trellis keeps rows upright. Suckers spread, so keep a mown path around the row. Crops are reliable in zones 5 to 7; colder winters can kill the canes above ground. Peaks about the third year; replant after about 10. Varieties from Cornell.
+    notes: Fall-bearing yellow; hardy, with very good flavor but low yields (Cornell). Large, firm, sweet berries (Minnesota).
+  - id: raspberry-reveille
+    name: Reveille
+    notes: Summer-bearing red, early; hardy and productive, with small, soft berries of good quality (Cornell).
+  - id: raspberry-festival
+    name: Festival
+    notes: Summer-bearing red; nearly thornless, hardy, and productive, but plain-tasting (Cornell). Productive, with medium bright red berries (Minnesota).
+  - id: raspberry-amber
+    name: Amber
+    notes: Summer-bearing yellow, midseason; very good flavor, but low yields and less hardy (Cornell).
+  - id: raspberry-kiwigold
+    name: Kiwigold
+    notes: Fall-bearing yellow; hardy, with good flavor (Cornell).
+  - id: raspberry-goldie
+    name: Goldie
+    notes: Fall-bearing yellow; hardy, with good flavor (Cornell).
+  - id: raspberry-autumn-britten
+    name: Autumn Britten
+    notes: Fall-bearing red, early; very large, firm, flavorful berries that freeze well (Minnesota).
+  - id: raspberry-boyne
+    name: Boyne
+    notes: Summer-bearing red; very hardy, with medium, sweet berries that freeze well (Minnesota).
+  - id: raspberry-caroline
+    name: Caroline
+    notes: Fall-bearing red; very large, rich, sweet berries (Minnesota).
+  - id: raspberry-latham
+    name: Latham
+    notes: Summer-bearing red, bred in Minnesota in 1920; large, sweet, firm berries; resists disease (Minnesota).
+  - id: raspberry-nova
+    name: Nova
+    notes: Summer-bearing red; very hardy, with few thorns and firm, slightly tart berries (Minnesota).
+  - id: raspberry-polana
+    name: Polana
+    notes: Fall-bearing red, early; large, firm, well-flavored berries (Minnesota).
+  - id: raspberry-anne
+    name: Anne
+    notes: Fall-bearing yellow; very sweet, mild berries; tolerates heat (Minnesota).
+  - id: raspberry-honeyqueen
+    name: Honeyqueen
+    notes: Summer-bearing yellow; soft, honey-sweet berries on spiny canes (Minnesota).
+notes: Plant dormant canes in early spring. Summer-bearing types fruit on last year's canes; fall-bearing types fruit on this year's, and their canes can be mowed each winter. A trellis keeps rows upright. They sucker; keep the row 30 cm wide and mow around it. Crops are reliable in zones 5 to 7; colder winters can kill canes above ground. First fruit the year after planting, full crops in the third. Give 2.5 to 4 cm of water a week from bloom to harvest. Crop coefficients from FAO-56 (berry bushes).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: cornell-fruit-guide
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        hardinessZones,
+        spacingCm,
+        soilPh,
+        feeding,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: umn-raspberry
+    fields: [hardinessZones, sun, water, windows, varieties, notes]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
