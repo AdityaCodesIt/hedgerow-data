@@ -8,14 +8,14 @@ habit: shrub
 use: fruit
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 4, max: 7 }
+hardinessZones: { min: 3, max: 8 }
 sun: full
 water: moderate
 feeding: light
 spacingCm:
   inRow: 120
-  betweenRows: 240
-soilPh: { min: 4.5, max: 5.5 }
+  betweenRows: 300
+soilPh: { min: 4.0, max: 5.5 }
 cropCoefficients:
   initial: 0.55
   mid: 0.9
@@ -25,28 +25,89 @@ windows:
 varieties:
   - id: blueberry-bluecrop
     name: Bluecrop
+    notes: Zones 4b to 7; medium-large berries with excellent flavor, consistently productive and drought tolerant; the most widely grown variety (Cornell). Ripens mid-season (Minnesota).
   - id: blueberry-northland
     name: Northland
-    notes: One of the hardiest; survives most of zone 3.
+    notes: Survives most of zone 3 (Cornell); mild berries mid-season, with yields up to 5 kg a bush (Minnesota).
   - id: blueberry-duke
     name: Duke
-    notes: Zones 5 to 7; early, productive, with large, well-flavoured berries.
+    notes: Zones 5 to 7; productive, with large, well-flavored berries (Cornell).
   - id: blueberry-patriot
     name: Patriot
-    notes: Zones 4 to 7; partly resists phytophthora root rot; a smaller bush with excellent fruit.
+    notes: Zones 4 to 7; partly resists phytophthora root rot; a smaller bush with excellent fruit (Cornell). Very large, tart berries, early (Minnesota).
   - id: blueberry-berkeley
     name: Berkeley
-    notes: Zones 4 to 8; very large, mild berries in midseason that store well.
+    notes: Zones 4 to 8; very large, mild berries in midseason that store well (Cornell).
   - id: blueberry-herbert
     name: Herbert
-    notes: Zones 5 to 7; very large berries with very good flavour, late midseason.
+    notes: Zones 5 to 7; very large berries with very good flavor, late midseason (Cornell).
   - id: blueberry-jersey
     name: Jersey
-    notes: Zones 4 to 8; berries keep well; resists mummyberry but is prone to fusicoccum canker.
+    notes: Zones 4 to 8; medium berries that keep well, on an erect bush that is easy to prune (Cornell).
   - id: blueberry-elliott
     name: Elliott
-    notes: Zones 4 to 7; the latest to ripen, around early September.
-notes: Needs acid soil, around pH 4.5 to 5.5; most garden soil must be amended or the plants grown in raised beds of acid mix. Shallow roots like mulch and steady moisture. Two different varieties crop better than one. A small crop comes in the third year and a full one by about the eighth; net the bushes, as birds take ripe fruit. Values are for northern highbush; rabbiteye and southern highbush suit warmer zones. Varieties from Cornell. Crop coefficients from López-Urrea et al. (2024).
+    notes: Zones 4 to 7; firm, mild berries that ripen very late, around early September (Cornell).
+  - id: blueberry-earliblue
+    name: Earliblue
+    notes: Zones 5 to 7; large, mild berries that hang on the bush and resist cracking (Cornell).
+  - id: blueberry-blueray
+    name: Blueray
+    notes: Zones 4b to 7; very large, strongly flavored berries in early midseason; prune it well, or it overcrops (Cornell).
+  - id: blueberry-darrow
+    name: Darrow
+    notes: Zones 5 to 7; exceptional flavor (Cornell).
+  - id: blueberry-coville
+    name: Coville
+    notes: Zones 5 to 8; large, aromatic, tart berries, late (Cornell).
+  - id: blueberry-lateblue
+    name: Lateblue
+    notes: Zones 5 to 7; late, highly flavored berries that ripen over a short time (Cornell).
+  - id: blueberry-northblue
+    name: Northblue
+    notes: Survives most of zone 3 (Cornell); a 1 m bush with large, dark, firm berries mid-season (Minnesota).
+  - id: blueberry-northcountry
+    name: Northcountry
+    notes: Survives most of zone 3 (Cornell); a low bush with small to medium, sweet berries, early (Minnesota).
+  - id: blueberry-chippewa
+    name: Chippewa
+    notes: A Minnesota variety, very hardy in zones 3 and 4; medium-large, sweet berries mid-season.
+  - id: blueberry-northsky
+    name: Northsky
+    notes: A Minnesota variety under 1 m tall; medium, sweet berries mid-season.
+  - id: blueberry-polaris
+    name: Polaris
+    notes: A Minnesota variety; firm, crisp, intensely flavored berries, early.
+  - id: blueberry-st-cloud
+    name: St. Cloud
+    notes: A Minnesota variety; sweet, firm, dark berries, early.
+  - id: blueberry-superior
+    name: Superior
+    notes: A Minnesota variety; sweet-tart berries, late.
+  - id: blueberry-pink-popcorn
+    name: Pink Popcorn
+    notes: A Minnesota variety with cream to pink berries, early to mid-season; self-pollinating.
+notes: Needs acid soil, pH 4.0 to 5.5; most garden soil must be amended with sulfur a year ahead, and soil above pH 7 is impractical to lower. Shallow roots like mulch and steady moisture. Bushes pollinate themselves, but two varieties give more and larger berries. A small crop comes in the third year, more after the fifth, and bushes take 8 to 10 years to grow to full size. Values are for northern highbush and half-high types. Crop coefficients from López-Urrea et al. (2024).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: cornell-fruit-guide
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        hardinessZones,
+        sun,
+        water,
+        spacingCm,
+        soilPh,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: umn-blueberry
+    fields: [sun, feeding, soilPh, varieties, notes]
+  - id: lopez-urrea-2024
+    fields: [cropCoefficients, notes]

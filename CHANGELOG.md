@@ -72,6 +72,11 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - pawpaw: hardiness zones 5 to 9, moderate feeding, soil pH 5.5 to 7.0, and trees 4.5 to 9 m tall that fruit in 4 to 8 years. The advice to plant two varieties within about 9 m of each other is removed, as no source gives that distance;
   - American persimmon: hardiness zones 4 to 9, low water, and trees 6.1 m apart each way. Its soil pH is removed, as no source we could read gives it. Killen, Miller, Woolbright, Ennis, Hicks, Juhl, Claypool, Dollywood, C-100, Meader, and Morris Burton are added, and the Prok and Yates notes now say only what their sources do;
   - hazelnut: low water once established and soil pH 5.6 to 7.5. Arb4-3 and HHC2 are added, and each UMHDI selection's note now describes its nuts and bush from UMHDI's trial report.
+- Blueberry, raspberry, blackberry, and strawberry cite a reference for every value (#78). Checking them corrected:
+  - blueberry: hardiness zones 3 to 8, rows 3 m apart, and soil pH 4.0 to 5.5. Earliblue, Blueray, Darrow, Coville, Lateblue, Northblue, Northcountry, and Minnesota's Chippewa, Northsky, Polaris, St. Cloud, Superior, and Pink Popcorn are added;
+  - raspberry: hardiness zones 4 to 7. Reveille, Festival, Amber, Kiwigold, Goldie, Autumn Britten, Boyne, Caroline, Latham, Nova, Polana, Anne, and Honeyqueen are added;
+  - blackberry: hardiness zones 4 to 9. Triple Crown is semi-erect, not trailing. Thornfree, Illini Hardy, Apache, Arapaho, Navaho, Ouachita, Doyle's Thornless, Kiowa, Prime Jim, Prime Jan, and Fort Kent King are added;
+  - strawberry: plants 46 cm apart in rows 122 cm apart, and soil pH 5.5 to 7.0. Sable, Cavendish, Kent, Raritan, Redchief, Scott, Tribute, Annapolis, and Ogallala are added.
 
 ### Documentation
 
