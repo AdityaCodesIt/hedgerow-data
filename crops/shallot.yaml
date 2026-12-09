@@ -10,35 +10,96 @@ lifeCycle: biennial
 frostTolerance: hardy
 sun: full
 water: moderate
-feeding: moderate
+feeding: heavy
 spacingCm:
   inRow: 12
   betweenRows: 40
 sowingDepthCm: 2.5
-minSoilTemperatureC: 7
+germinationDays: { min: 10, max: 14 }
+temperatureC: { min: 7, optimal: 18, max: 29 }
 soilPh: { min: 5.5, max: 7.5 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
   end: 0.65
 windows:
-  directSow: { frost: last, weeksEarliest: -3, weeksLatest: 2 }
-  fallSow: { frost: first, weeksEarliest: -4, weeksLatest: -2 }
-daysToMaturity: { min: 60, max: 75 }
+  directSow: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+  fallSow: { frost: first, weeksEarliest: 0, weeksLatest: 2 }
+daysToMaturity: { min: 60, max: 110 }
 varieties:
   - id: shallot-ambition
     name: Ambition
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    daysToMaturity: { min: 100, max: 100 }
+    notes: A winter variety for west of the Cascades, from Oregon State's list. A hybrid grown from seed; red-skinned and white inside, and it keeps well.
   - id: shallot-conservor
     name: Conservor
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    daysToMaturity: { min: 110, max: 110 }
+    notes: A winter variety for west of the Cascades, from Oregon State's list. A hybrid grown from seed that mostly makes single bulbs.
   - id: shallot-eds-red
     name: Ed's Red
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: shallot-sante
     name: Sante
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: Usually planted as bulb sets, 2.5 to 5 cm deep. Close spacing gives single bulbs, wider spacing clusters of up to a dozen. Lift when the tops fall over, and stop feeding by midsummer so the bulbs store. Plant in early spring or, where winters allow, in fall. Values from Utah State, Washington State, and Maryland extension guides; crop coefficients are dry onions', from FAO-56 as updated by Pereira et al. (2021).
+  - id: shallot-french-red
+    name: French Red
+    notes: The shallot most often sold (Utah State). Mild, with pinkish flesh; one bulb multiplies into many, but they keep poorly. Planted in fall.
+  - id: shallot-gray-griselle
+    name: Gray Griselle
+    notes: Utah State rates its flavor the best, and grey shallots are the prized kind in France. Long bulbs that keep poorly. Planted in fall.
+  - id: shallot-dutch-yellow
+    name: Dutch Yellow
+    notes: Stronger, closer to an onion in flavor. Planted in fall; each bulb grows into a cluster of 8 to 12.
+  - id: shallot-prisma
+    name: Prisma
+    daysToMaturity: { min: 95, max: 95 }
+    notes: A red-skinned hybrid that is easy from seed and keeps well.
+  - id: shallot-matador
+    name: Matador
+    daysToMaturity: { min: 95, max: 95 }
+    notes: A round hybrid with reddish-brown skin, grown from seed; it forms few clusters and keeps well.
+  - id: shallot-picador
+    name: Picador
+    daysToMaturity: { min: 105, max: 105 }
+    notes: A half-long hybrid grown from seed, red-skinned and white inside; it keeps well.
+  - id: shallot-saffron
+    name: Saffron
+    daysToMaturity: { min: 100, max: 100 }
+    notes: A hybrid grown from seed, copper-skinned with yellow flesh; it keeps well.
+notes: Usually grown from bulb sets planted 2.5 to 5 cm deep, though seed works too. Dense planting gives single bulbs, wider spacing clusters. In fall, plant after the first frost and mulch where winters are hard. Stop feeding by mid-July so bulbs store. Arkansas calls it a hardy biennial; Maryland and Virginia Tech, a perennial grown as an annual. The spring window is onions' (Colorado State), as shallots are grown like onions. Crop coefficients are dry onions' (FAO-56, Pereira et al. 2021).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-onions
+    fields: [names, habit, use, frostTolerance, spacingCm, sowingDepthCm, windows, notes]
+  - id: usu-shallots
+    fields:
+      [sun, water, spacingCm, sowingDepthCm, germinationDays, soilPh, windows, varieties, notes]
+  - id: vt-426-411
+    fields: [frostTolerance, water, spacingCm, sowingDepthCm, daysToMaturity, notes]
+  - id: uaex-fsa6095
+    fields:
+      [
+        lifeCycle,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        daysToMaturity,
+        varieties,
+        notes,
+      ]
+  - id: umass-alliums
+    fields: [feeding, spacingCm, sowingDepthCm]
+  - id: csu-vegetable-planting-guide
+    fields: [windows]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
+  - id: pereira-2021
+    fields: [cropCoefficients, notes]
+  - id: osu-pnw548
+    fields: [varieties]

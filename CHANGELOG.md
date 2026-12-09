@@ -118,6 +118,12 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - beet: tolerates part shade, heavy feeding, germination in 7 to 10 days, soil from 4 °C, soil pH 6.0 to 7.0, and sowing 3 to 2 weeks before the last frost. Detroit Dark Red, Bulls Blood, Chioggia, and Red Ace gain or change their days, and Blankoma, Burpee's Golden, Cylindra, Egyptian Flat, Red Cloud, Ruby Queen, Golden Detroit, and Lutz Green Leaf are added;
   - parsnip: half-hardy, heavy feeding, germination in 15 to 25 days, soil from 2 °C, soil pH 5.8 to 7.5, sowing 3 to 2 weeks before the last frost, and 100 to 120 days to harvest. Its air temperature range is removed, as no source gives it, and Hollow Crown's days move to its note (about 125, beyond the crop's range);
   - rutabaga: soil pH 6.0 to 7.0, a spring sowing 6 to 4 weeks before the last frost, a fall sowing about 14 weeks before the first, and 90 to 120 days to harvest. American Purple Top, Laurentian, and Altasweet are added.
+- Onion, garlic, shallot, bunching onion, and garlic chives cite a reference for every value (#78). Checking them corrected:
+  - onion: heavy feeding, germination in 7 to 12 days, soil from 2 °C, air up to 29 °C, an indoor start 16 to 10 weeks before the last frost, and 85 to 120 days to harvest;
+  - garlic: zones 4 to 9, heavy feeding, soil pH 6.0 to 7.0, an air temperature range, planting 1 to 2 weeks after the first frost, and 250 to 270 days to harvest;
+  - shallot: heavy feeding, germination in 10 to 14 days, an air temperature range, a spring planting 4 to 2 weeks before the last frost, a fall planting in the 2 weeks after the first, and 60 to 110 days to harvest. Its minimum soil temperature is removed, as no source gives it. French Red, Gray Griselle, Dutch Yellow, Prisma, Matador, Picador, and Saffron are added, and Ambition and Conservor gain their days;
+  - bunching onion: a biennial, heavy feeding, germination in 7 to 12 days, soil from 2 °C, soil pH 6.0 to 6.8, sowing 4 to 2 weeks before the last frost, and 50 to 60 days to harvest. Evergreen White Bunching is added;
+  - garlic chives: moderate feeding, soil pH 5.8 to 7.0, and an indoor start 10 to 8 weeks before the last frost, as for chives.
 
 ### Documentation
 
