@@ -15,26 +15,56 @@ spacingCm:
   inRow: 90
   betweenRows: 180
 sowingDepthCm: 2.5
-germinationDays: { min: 5, max: 10 }
-temperatureC: { min: 15, optimal: 24, max: 32 }
+germinationDays: { min: 6, max: 10 }
+temperatureC: { min: 10, optimal: 24, max: 32 }
 minSoilTemperatureC: 16
-soilPh: { min: 6.0, max: 7.0 }
+soilPh: { min: 6.0, max: 6.5 }
 cropCoefficients:
   initial: 0.5
   mid: 1.0
   end: 0.8
   stageDays: { initial: 20, development: 30, mid: 30, late: 20 }
 windows:
-  indoorStart: { frost: last, weeksEarliest: -4, weeksLatest: -3 }
+  indoorStart: { frost: last, weeksEarliest: -3, weeksLatest: 0 }
   directSow: { frost: last, weeksEarliest: 1, weeksLatest: 3 }
   transplant: { frost: last, weeksEarliest: 1, weeksLatest: 3 }
-daysToMaturity: { min: 80, max: 110 }
+daysToMaturity: { min: 60, max: 100 }
 varieties:
   - id: winter-squash-waltham-butternut
     name: Waltham Butternut
-    daysToMaturity: { min: 100, max: 110 }
+    daysToMaturity: { min: 100, max: 100 }
+    notes: Introduced in 1970; yields well and stores well.
 notes: Sprawling vines grown for storage. Winter squash covers several Cucurbita species; these values suit butternut types and are close for acorn and buttercup. Harvest when the rind resists a fingernail, before frost, and cure in the sun for storage.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: umd-winter-squash
+    fields:
+      [
+        names,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        feeding,
+        spacingCm,
+        windows,
+        daysToMaturity,
+        notes,
+      ]
+  - id: umn-pumpkins-winter-squash
+    fields: [habit, water, spacingCm, soilPh, windows, notes]
+  - id: usu-squash
+    fields: [water, spacingCm, sowingDepthCm, windows, notes]
+  - id: illinois-winter-squash
+    fields: [daysToMaturity, notes]
+  - id: csu-vegetable-planting-guide
+    fields: [frostTolerance, sowingDepthCm, germinationDays, minSoilTemperatureC, daysToMaturity]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: baker-creek-squash-waltham-butternut
+    fields: [varieties]
