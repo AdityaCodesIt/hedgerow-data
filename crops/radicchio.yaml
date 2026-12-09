@@ -6,7 +6,7 @@ wikidataId: Q1474
 family: asteraceae
 habit: herbaceous
 use: vegetable
-lifeCycle: annual
+lifeCycle: biennial
 frostTolerance: hardy
 sun: full
 water: moderate
@@ -15,17 +15,18 @@ spacingCm:
   inRow: 20
   betweenRows: 30
 sowingDepthCm: 0.6
-germinationDays: { min: 7, max: 10 }
+temperatureC: { min: 7, optimal: 18, max: 29 }
 soilPh: { min: 6.0, max: 6.8 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
   end: 0.95
 windows:
-  indoorStart: { frost: last, weeksEarliest: -7, weeksLatest: -5 }
+  indoorStart: { frost: last, weeksEarliest: -7, weeksLatest: -4 }
   directSow: { frost: last, weeksEarliest: -4, weeksLatest: -3 }
   transplant: { frost: last, weeksEarliest: -1, weeksLatest: 1 }
-daysToMaturity: { min: 65, max: 90 }
+  fallSow: { frost: first, weeksEarliest: -9, weeksLatest: -7 }
+daysToMaturity: { min: 60, max: 92 }
 varieties:
   - id: radicchio-augusto
     name: Augusto
@@ -53,14 +54,54 @@ varieties:
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: radicchio-rossa-di-treviso
     name: Rossa di Treviso
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    daysToMaturity: { min: 92, max: 92 }
+    notes: A winter variety for west of the Cascades, from Oregon State's list. Arkansas lists it as Red Treviso, the standard upright red radicchio, best grown for fall; Utah State recommends it too.
   - id: radicchio-rubello
     name: Rubello
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: radicchio-rubro
     name: Rubro
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: A heading chicory with bitter red leaves. Young plants take frost down to about -7 °C, but heat above about 24 °C makes it bolt and turn bitter, so it does best maturing in cool weather. Sow a few seeds for each plant, as germination is uneven. Grown as an annual, though chicory is a perennial. Values from Utah State and Washington State extension guides. Crop coefficients are FAO-56 Table 12's small-vegetable group values; FAO-56 does not list radicchio. Soil pH from Oregon State.
+  - id: radicchio-indigo
+    name: Indigo
+    daysToMaturity: { min: 65, max: 65 }
+    notes: A round Chioggia type with firm burgundy heads, for hot or cool weather (Arkansas).
+  - id: radicchio-rossa-di-verona
+    name: Rossa di Verona
+    notes: Utah State recommends it.
+  - id: radicchio-giulio
+    name: Giulio
+    notes: Utah State recommends it.
+  - id: radicchio-firebird
+    name: Firebird
+    notes: Utah State recommends it.
+notes: A heading chicory with bitter red leaves. Young plants take frost to about -7 °C, but heat above about 24 °C makes it bolt and turn bitter, so it does best maturing in cool weather; some kinds head only after cold, so leave them past the first frost. Sow a few seeds for each plant, as germination is uneven. A biennial, grown as an annual. Crop coefficients are FAO-56 Table 12's small-vegetable group values; FAO-56 does not list radicchio.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: usu-chicory
+    fields:
+      [
+        names,
+        habit,
+        use,
+        frostTolerance,
+        water,
+        spacingCm,
+        sowingDepthCm,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: ncsu-chicory
+    fields: [lifeCycle, sun]
+  - id: umn-lettuce-endive-radicchio
+    fields: [feeding, soilPh, daysToMaturity, notes]
+  - id: uaex-fsa6068
+    fields: [daysToMaturity, varieties]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
+  - id: osu-pnw548
+    fields: [lifeCycle, varieties]
