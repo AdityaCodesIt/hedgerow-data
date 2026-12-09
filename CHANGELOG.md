@@ -84,6 +84,10 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - aronia: the bush is 1 to 2.4 m tall; the 2 to 3 m spread is removed, as no source gives it. Autumn Magic is an ornamental, not bred for fruit. Nero, Galicjanka, and Iroquois Beauty are added;
   - serviceberry: hardiness zones 2 to 9, plants 1.2 m apart, soil pH 6.0 to 7.0, bushes 1.8 to 9 m, and first fruit at 3 to 5 years. Thiessen, Northline, Honeywood, Martin, Parkhill, Regent, Shannon, and Indian are added;
   - haskap: hardiness zones 2 to 6. Blue Lightning, Kamchatka, Berry Blue, Blue Moon, and Blue Velvet are added.
+- Grape, hardy kiwi, and fig cite a reference for every value (#78). Checking them corrected:
+  - grape: hardiness zones 3 to 10, low water once established, vines 2.4 by 2.7 m apart, and soil pH 6.0 to 6.5. The claim that Concord is hardy only to zone 5 is removed. 23 varieties are added, from Minnesota's list and Cornell's wine hybrids and seedless grapes;
+  - hardy kiwi: soil pH 5.5 to 7.0, and planting from the last frost to 2 weeks after. The advice to plant a male within about 12 m is removed, as no source we could read gives that distance. MSU, Ken's Red, Jumbo, and Krupnoplodnaya are added;
+  - fig: hardiness zones 7 to 10; stems are hurt below about -7 °C, not -18 °C, and figs first ripen fruit in their second to fourth year, not their fifth or sixth. Chicago Hardy, Marseilles, Osborne Prolific, Conadria, Alma, Hunt, Kadota, Green Ischia, LSU Purple, Olympia, Violette de Bordeaux, and Black Mission are added.
 
 ### Documentation
 

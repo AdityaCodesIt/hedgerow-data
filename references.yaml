@@ -1378,3 +1378,53 @@
   publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
   kind: extension
   url: https://uncommonfruit.cias.wisc.edu/honeyberry/
+- id: umn-grapes
+  title: Growing grapes in the home garden
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/fruit/growing-grapes-home-garden
+- id: ncsu-vitis-vinifera
+  title: Vitis vinifera (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/vitis-vinifera/
+- id: psu-hardy-kiwi
+  title: Hardy kiwi in the home fruit planting
+  publisher: Penn State Extension
+  kind: extension
+  url: https://extension.psu.edu/hardy-kiwi-in-the-home-fruit-planting
+- id: osu-em9322-kiwifruit
+  title: Growing kiwifruit in your home garden (EM 9322)
+  publisher: Oregon State University Extension Service
+  kind: extension
+  url: https://extension.oregonstate.edu/catalog/em-9322-growing-kiwifruit-your-home-garden
+- id: ncsu-actinidia-arguta
+  title: Actinidia arguta (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/actinidia-arguta/
+- id: ncsu-fig-culture
+  title: Fig culture in North Carolina
+  publisher: NC State Extension
+  kind: extension
+  url: https://content.ces.ncsu.edu/fig-culture-in-north-carolina
+- id: uga-c945-figs
+  title: Home garden figs (Circular 945)
+  publisher: University of Georgia Cooperative Extension
+  kind: extension
+  url: https://extension.uga.edu/publications/detail.html?number=C945
+- id: ncsu-ficus-carica
+  title: Ficus carica (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/ficus-carica/
+- id: umd-figs
+  title: Growing figs in Maryland
+  publisher: University of Maryland Extension
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-figs-maryland
+- id: psu-figs
+  title: Figs in the home garden
+  publisher: Penn State Extension
+  kind: extension
+  url: https://extension.psu.edu/figs-in-the-home-garden
