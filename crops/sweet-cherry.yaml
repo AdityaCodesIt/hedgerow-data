@@ -8,68 +8,69 @@ habit: tree
 use: fruit
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 5, max: 7 }
+hardinessZones: { min: 5, max: 9 }
 sun: full
 water: moderate
 feeding: moderate
 spacingCm:
-  inRow: 450
-  betweenRows: 600
+  inRow: 660
+  betweenRows: 820
 rootstocks:
   dwarf:
-    spacingCm: { inRow: 300, betweenRows: 450 }
+    spacingCm: { inRow: 260, betweenRows: 320 }
     cropCoefficients: { initial: 0.6, mid: 1.0, end: 0.7 }
-    heightM: { min: 2.5, max: 3.5 }
-    yearsToFruit: { min: 2, max: 4 }
+    yearsToFruit: { min: 2, max: 3 }
     named:
       - id: gisela-3
         name: Gisela 3
-        sizePercent: { min: 35, max: 40 }
-        notes: The most dwarfing Gisela; only for the best soils, with fair anchorage. USDA zone 5.
+        sizePercent: { min: 35, max: 35 }
+        support: always
+        notes: The most dwarfing Gisela. Needs support and close care with pruning, water, and feeding, or it overcrops and the fruit stays small and less sweet.
   semiDwarf:
-    spacingCm: { inRow: 450, betweenRows: 600 }
+    spacingCm: { inRow: 660, betweenRows: 820 }
     cropCoefficients: { initial: 0.55, mid: 0.9, end: 0.65 }
-    heightM: { min: 4, max: 6 }
-    yearsToFruit: { min: 3, max: 5 }
+    yearsToFruit: { min: 3, max: 4 }
     named:
       - id: gisela-5
         name: Gisela 5
-        sizePercent: { min: 50, max: 60 }
+        sizePercent: { min: 45, max: 60 }
         support: always
-        notes: Needs well-drained soil and does poorly in heavy soil; fair to good anchorage, and trees lean away from strong wind.
+        notes: Needs support and close care, or it overcrops and the fruit stays small. Does well in heavy soil, and trees tend to lean away from strong prevailing wind.
       - id: gisela-12
         name: Gisela 12
-        sizePercent: { min: 50, max: 90 }
-        notes: Very winter hardy (to about -29 °C), precocious, and adapts to a wide range of soils.
+        sizePercent: { min: 55, max: 90 }
+        support: always
+        notes: Hardier than Mazzard, bears young, and does well in heavy soil.
       - id: gisela-6
         name: Gisela 6
-        sizePercent: { min: 60, max: 95 }
+        sizePercent: { min: 60, max: 90 }
         support: always
-        notes: Tolerates heavier soil; very productive, so West Virginia advises support. Smaller in the eastern U.S. than in the Pacific Northwest.
+        notes: Hardier than Mazzard and does well in heavy soil, but less tolerant of bacterial canker. Too productive for heavy-bearing varieties such as Chelan or Sweetheart.
       - id: krymsk-6
         name: Krymsk 6
         sizePercent: { min: 70, max: 90 }
-        notes: Winter hardy (USDA zone 5) and heat tolerant, with good anchorage; needs good drainage.
+        notes: Bears young, tolerates water stress, and adapts to many soils; may sucker. Trees collapse if budded with wood carrying prune dwarf or necrotic ringspot virus, so use virus-free wood.
       - id: krymsk-5
         name: Krymsk 5
-        sizePercent: { min: 80, max: 90 }
-        notes: Winter hardy (USDA zone 5), with good anchorage; tolerates heavy, wet soil and drought better than the Gisela rootstocks.
+        sizePercent: { min: 50, max: 90 }
+        notes: Tolerates water stress and adapts to many soils, but bears later than the Giselas; may sucker. Collapses with wood carrying prune dwarf or necrotic ringspot virus, so use virus-free wood.
   standard:
-    spacingCm: { inRow: 750, betweenRows: 900 }
+    spacingCm: { inRow: 730, betweenRows: 910 }
     cropCoefficients: { initial: 0.5, mid: 0.85, end: 0.6 }
-    heightM: { min: 8, max: 12 }
+    heightM: { min: 9, max: 9 }
     yearsToFruit: { min: 5, max: 7 }
     named:
       - id: mazzard
         name: Mazzard
         sizePercent: { min: 100, max: 100 }
-        notes: Winter hardy (zone 4), with good anchorage and wide soil tolerance given good drainage; not precocious.
+        notes: The standard sweet cherry rootstock, a seedling of the same species, so compatible with every variety. Winter hardy, but slow to bear, often not before the fifth year.
       - id: mahaleb
         name: Mahaleb
-        notes: Slightly dwarfing, drought tolerant, and winter hardy, but very sensitive to waterlogged soil. Some newer varieties, such as Chelan and Tieton, are incompatible with it.
+        notes: Suits sandy or alkaline soil, and trees harden off earlier in autumn, which helps in years with an early frost. Some varieties, such as Chelan, are incompatible with it. Preferred in Alabama.
       - id: colt
         name: Colt
-        notes: Tolerates wet, heavy soil better than Mahaleb or Gisela 5, but is not winter hardy; semi-vigorous in Europe, full size in the Pacific Northwest.
+        sizePercent: { min: 100, max: 100 }
+        notes: About as big as Mazzard and very vigorous, with good anchorage; does well in heavy clay, but is not cold hardy, and its shallow roots can raise winter losses. Sam and Van are incompatible with it.
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.55
@@ -81,6 +82,7 @@ windows:
 varieties:
   - id: sweet-cherry-stella
     name: Stella
+    notes: Self-fruitful, and a good pollen source for most other sweet cherries.
   - id: sweet-cherry-emperor-francis
     name: Emperor Francis
     notes: Recommended for the Northeast by Cornell; ripens after Stella.
@@ -93,8 +95,31 @@ varieties:
   - id: sweet-cherry-hedelfingen
     name: Hedelfingen
     notes: The latest to ripen of Cornell's picks for the Northeast.
-notes: Most sweet cherries need a pollination partner; Stella is self-fertile and pollinates most others. Net trees as fruit colours, or birds take the crop. Prune in late spring, after flowering. Sour cherries (Prunus cerasus) are hardier and self-fertile, and are a separate crop. Varieties from Cornell. Crop coefficients by rootstock from López-Urrea et al. (2024).
+notes: Most sweet cherries need a second variety nearby to pollinate them; Stella sets fruit alone. Sour cherries are hardier and self-fruitful, and are a separate crop; the two cannot pollinate each other. Trees bear in 4 to 7 years. Birds take the crop, so net small trees as the fruit ripens. Prune every year, but lightly. Crop coefficients by rootstock from López-Urrea et al. (2024); dwarf and semi-dwarf spacing is standard spacing scaled by rootstock size.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: psu-cherries
+    fields: [names, hardinessZones, sun, windows, rootstocks, notes]
+  - id: ncsu-sweet-cherry
+    fields: [habit, use, lifeCycle, frostTolerance, sun, water]
+  - id: psu-stone-fruit
+    fields: [feeding, windows]
+  - id: cornell-fruit-guide
+    fields: [spacingCm, rootstocks, varieties, notes]
+  - id: unh-stone-fruit
+    fields: [soilPh, rootstocks, windows]
+  - id: illinois-cherries
+    fields: [varieties, notes]
+  - id: uky-ho82
+    fields: [rootstocks]
+  - id: osu-pnw619
+    fields: [rootstocks, notes]
+  - id: aces-anr-0053-g
+    fields: [rootstocks]
+  - id: lopez-urrea-2024
+    fields: [cropCoefficients, rootstocks, notes]
+  - id: fao-56
+    fields: [cropCoefficients]

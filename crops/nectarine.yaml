@@ -8,24 +8,24 @@ habit: tree
 use: fruit
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 5, max: 8 }
+hardinessZones: { min: 5, max: 9 }
 sun: full
 water: moderate
 feeding: moderate
 spacingCm:
-  inRow: 450
-  betweenRows: 550
+  inRow: 460
+  betweenRows: 610
 rootstocks:
   standard:
-    spacingCm: { inRow: 450, betweenRows: 550 }
+    spacingCm: { inRow: 460, betweenRows: 610 }
     yearsToFruit: { min: 5, max: 5 }
     named:
       - id: guardian
         name: Guardian
-        notes: Preferred in the Southeast for tolerance of peach tree short life.
+        notes: Alabama's first choice for peach and nectarine; tolerates peach tree short life.
       - id: lovell
         name: Lovell
-        notes: The long-standing reference peach rootstock, also used for nectarines.
+        notes: A peach seedling rootstock, outstanding in most NC-140 trials; Alabama rates it very acceptable.
 soilPh: { min: 6.0, max: 6.5 }
 cropCoefficients:
   initial: 0.45
@@ -52,8 +52,25 @@ varieties:
   - id: nectarine-nectacrest
     name: Nectacrest
     notes: White flesh.
-notes: A smooth-skinned peach, grown the same way; self-fruitful. Like peach it blooms early, so spring frost can take the crop, and it is prone to brown rot and blight. Prune every year to an open centre, in late spring when the next few days will be dry and above 16 °C, as canker enters fresh cuts in cool weather. Values from Oregon State, Alabama, Penn State, and Cornell extension guides; crop coefficients from López-Urrea et al. (2024).
+notes: A peach with smooth, hairless skin, from a single recessive gene, grown the same way. Like peach it blooms early, so spring frost can take the crop, and like all stone fruit it is prone to brown rot. Fruits on last year's wood, so prune every year to an open centre, between bud swell and petal fall. Crop coefficients from López-Urrea et al. (2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: ncsu-peach
+    fields: [names, habit, use, lifeCycle, frostTolerance, hardinessZones, sun, notes]
+  - id: usu-peach
+    fields: [water, feeding, windows]
+  - id: psu-stone-fruit
+    fields: [feeding, soilPh]
+  - id: umd-stone-fruit
+    fields: [notes]
+  - id: cornell-fruit-guide
+    fields: [spacingCm, rootstocks, varieties]
+  - id: uky-ho82
+    fields: [rootstocks]
+  - id: aces-anr-0053-g
+    fields: [rootstocks]
+  - id: lopez-urrea-2024
+    fields: [cropCoefficients, notes]

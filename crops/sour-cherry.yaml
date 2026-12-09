@@ -13,16 +13,16 @@ sun: full
 water: moderate
 feeding: moderate
 spacingCm:
-  inRow: 430
-  betweenRows: 670
+  inRow: 550
+  betweenRows: 730
 rootstocks:
   standard:
-    spacingCm: { inRow: 430, betweenRows: 670 }
+    spacingCm: { inRow: 550, betweenRows: 730 }
     yearsToFruit: { min: 3, max: 5 }
     named:
       - id: mahaleb
         name: Mahaleb
-        notes: The usual rootstock for standard sour cherries; Gisela semi-dwarfs are becoming common.
+        notes: The standard rootstock for sour cherries, and the one Alabama prefers; Gisela semi-dwarfs are gaining ground.
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.45
@@ -33,18 +33,35 @@ windows:
 varieties:
   - id: sour-cherry-montmorency
     name: Montmorency
-    notes: The standard tart cherry.
+    notes: Grows well in New Hampshire and is suggested in Illinois.
   - id: sour-cherry-north-star
     name: North Star
-    notes: Naturally dwarf, so it suits a home orchard.
+    notes: A natural dwarf, so it suits a home orchard.
   - id: sour-cherry-meteor
     name: Meteor
-    notes: Naturally dwarf, so it suits a home orchard.
+    notes: A natural dwarf, so it suits a home orchard.
   - id: sour-cherry-balaton
     name: Balaton
     notes: Recommended by Cornell; ripens after Montmorency.
-notes: Tart or pie cherry, such as Montmorency. Self-fruitful, so one tree is enough, and hardier than sweet cherry. Sweet and sour cherries cannot pollinate each other. Compact varieties such as North Star stay near 3 m. Values from Penn State, Oregon State, Illinois, Minnesota, New Hampshire, and Cornell extension guides; crop coefficients from FAO-56 Table 12 (cherries).
+notes: Tart or pie cherry, such as Montmorency. Self-fruitful, so one tree is enough, and hardier than sweet cherry. Sweet and sour cherries cannot pollinate each other. North Star and Meteor are natural dwarfs. Prune every year, or the tree grows too dense. Trees bear in 3 to 5 years. Crop coefficients from FAO-56 Table 12 (cherries).
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: psu-cherries
+    fields: [names, frostTolerance, hardinessZones, windows, rootstocks, notes]
+  - id: ncsu-sour-cherry
+    fields: [habit, use, lifeCycle, sun, water]
+  - id: psu-stone-fruit
+    fields: [feeding]
+  - id: cornell-fruit-guide
+    fields: [spacingCm, rootstocks, varieties, notes]
+  - id: unh-stone-fruit
+    fields: [soilPh, windows, varieties, notes]
+  - id: illinois-cherries
+    fields: [sun, rootstocks, varieties, notes]
+  - id: aces-anr-0053-g
+    fields: [rootstocks]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

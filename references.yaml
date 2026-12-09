@@ -881,3 +881,97 @@
   publisher: Minnesota Department of Natural Resources
   kind: extension
   url: https://www.dnr.state.mn.us/invasives/terrestrialplants/herbaceous/commontansy.html
+- id: cornell-fruit-guide
+  title: Cornell guide to growing fruit at home
+  publisher: Cornell Cooperative Extension
+  year: 2003
+  kind: extension
+  url: https://ecommons.cornell.edu/server/api/core/bitstreams/7e177801-b193-4487-b604-a0b1b9f2e18a/content
+- id: lopez-urrea-2024
+  title: Single and basal crop coefficients for temperate climate fruit trees, vines and shrubs with consideration of fraction of ground cover, height, and training system
+  publisher: Irrigation Science 42:1099-1135
+  authors: R. López-Urrea, C. M. Oliveira, F. Montoya, P. Paredes, L. S. Pereira
+  year: 2024
+  kind: journal
+  url: https://doi.org/10.1007/s00271-024-00964-0
+  terms: Open access under CC BY 4.0. Facts only, in our own words.
+- id: unh-stone-fruit
+  title: 'Growing fruits: growing plums, cherries and apricots in NH home orchards'
+  publisher: University of New Hampshire Cooperative Extension
+  kind: extension
+  url: https://extension.unh.edu/resource/growing-fruits-growing-plums-cherries-and-apricots-nh-home-orchards-fact-sheet
+- id: psu-stone-fruit
+  title: Planting and growing stone fruit in home plantings
+  publisher: Penn State Extension
+  authors: D. Seifrit
+  year: 2026
+  kind: extension
+  url: https://extension.psu.edu/planting-and-growing-stone-fruit-in-home-plantings
+- id: psu-cherries
+  title: Cherries in the garden and the kitchen
+  publisher: Penn State Extension
+  authors: S. Marquesen
+  year: 2024
+  kind: extension
+  url: https://extension.psu.edu/cherries-in-the-garden-and-the-kitchen
+- id: illinois-cherries
+  title: Cherries (Fruit trees for home gardens)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/tree-fruits/cherries
+- id: ncsu-peach
+  title: Prunus persica (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/prunus-persica/
+- id: ncsu-sweet-cherry
+  title: Prunus avium (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/prunus-avium/
+- id: ncsu-sour-cherry
+  title: Prunus cerasus (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/prunus-cerasus/
+- id: umd-stone-fruit
+  title: Growing stone fruits in a home garden - cherries, peaches, plums
+  publisher: University of Maryland Extension
+  authors: J. Traunfeld
+  year: 2024
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-stone-fruits-home-garden/
+- id: usu-peach
+  title: How to grow peaches in your garden
+  publisher: Utah State University Extension
+  authors: T. Maughan, B. Black, A. Simondi
+  year: 2016
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/peaches-in-the-garden
+- id: uky-ho82
+  title: Rootstocks for Kentucky fruit trees (HO-82)
+  publisher: University of Kentucky Cooperative Extension Service
+  authors: D. Becker, J. Strang, D. Wolfe, S. Wright
+  year: 2019
+  kind: extension
+  url: https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/HO82.pdf
+- id: aces-anr-0053-g
+  title: 'Fruit culture in Alabama: recommended rootstocks (ANR-0053-G)'
+  publisher: Alabama Cooperative Extension System
+  year: 2024
+  kind: extension
+  url: https://www.aces.edu/wp-content/uploads/2024/01/ANR-0053-G_RecommendedRootstocks_021324L.pdf
+- id: aces-mp29
+  title: Assessment of disease resistant, size-controlling 'MP-29' rootstock for sustainable peach production in Alabama
+  publisher: Alabama Cooperative Extension System
+  authors: E. Coneva
+  year: 2022
+  kind: extension
+  url: https://www.aces.edu/blog/topics/crop-production/assessment-of-disease-resistant-size-controlling-mp-29-rootstock-for-sustainable-peach-production-in-alabama/
+- id: osu-pnw619
+  title: Sweet cherry rootstocks for the Pacific Northwest (PNW 619)
+  publisher: Oregon State University Extension Service
+  authors: L. Long, C. Kaiser, A. Thompson
+  year: 2021
+  kind: extension
+  url: https://extension.oregonstate.edu/catalog/pub/pnw-619-sweet-cherry-rootstocks-pacific-northwest
