@@ -46,8 +46,16 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - chives: hardiness zones 4 to 8, growing temperatures 7 to 29 °C, indoor start 10 to 8 weeks before the last frost, and first harvest at 60 days. Its germination days are removed, as no source we could read gives them;
   - dill: frost-tender, plants 25 cm apart in the row, soil pH 5.5 to 6.5, sowing from the last frost date, and leaves ready in 42 to 56 days. Its growing temperatures are removed, as no source gives them;
   - pumpkin and winter squash: lowest growing temperature 10 °C, indoor start 3 weeks before planting out, and soil pH up to 6.8 (pumpkin) or 6.5 (squash). Pumpkins take 80 to 120 days and Connecticut Field 100; winter squash takes 60 to 100 days and Waltham Butternut 100.
+- Comfrey, nasturtium, rhubarb, sweet alyssum, and tansy cite a reference for every value (#78). Checking them corrected:
+  - comfrey: hardiness zones 4 to 8, heavy feeding, and soil pH 6.0 to 7.0;
+  - nasturtium: sowing depth 1.3 cm, germination 7 to 14 days, and a new indoor start in peat pots 6 to 4 weeks before the last frost. Its row spacing, growing temperatures, lowest soil temperature, soil pH, and days to bloom are removed, as no source we could read gives them;
+  - rhubarb: soil pH 6.0 to 6.8. Victoria gains a note;
+  - sweet alyssum: indoor start 8 to 5 weeks, sowing 4 to 2 weeks, and planting out 2 weeks to 0 before the last frost, and first bloom in 42 to 56 days. Its row spacing, germination days, growing temperatures, lowest soil temperature, and soil pH are removed, as no source we could read gives them;
+  - tansy: its row spacing, soil pH, and crop coefficients are removed, as no source we could read gives them.
 
 ### Documentation
+
+- CONTRIBUTING's steps for a change now include citing each value, the wording check, and the changelog line, and the pull request checklist asks for them (#78).
 
 ### Security
 

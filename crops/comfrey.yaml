@@ -8,22 +8,45 @@ habit: herbaceous
 use: herb
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 4, max: 9 }
+hardinessZones: { min: 4, max: 8 }
 sun: full
 water: moderate
-feeding: moderate
+feeding: heavy
 spacingCm:
   inRow: 60
   betweenRows: 90
-soilPh: { min: 6.0, max: 7.5 }
+soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
   end: 0.95
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: 0 }
-notes: Grown for potassium-rich leaves that break down fast, for mulch, compost, or a soaked liquid feed; bumblebees work the flowers. Most gardeners plant Russian comfrey 'Bocking 14' (Symphytum × uplandicum), which sets no seed, from root cuttings. Any piece of root left in the ground regrows, so choose a permanent spot. Contains pyrrolizidine alkaloids, which harm the liver; do not eat it or drink it as tea. Crop coefficients are FAO-56's small-vegetable values, a general guideline.
+notes: Grown for leaves rich in potassium and nitrogen, for mulch, compost, or a liquid feed (leaves soaked in water for a week); bees work the flowers. Most gardeners plant Russian comfrey ('Bocking 14') from root cuttings laid flat 5 to 10 cm deep. Any piece of root left in the ground sprouts, so choose a permanent spot. Contains pyrrolizidine alkaloids, which damage the liver; do not eat it. Crop coefficients are FAO-56's small-vegetable values, a general guideline.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: usu-comfrey
+    fields:
+      [
+        names,
+        use,
+        lifeCycle,
+        frostTolerance,
+        hardinessZones,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        soilPh,
+        windows,
+        notes,
+      ]
+  - id: ncsu-comfrey
+    fields: [names, habit, lifeCycle, hardinessZones, sun, spacingCm, notes]
+  - id: umn-dividing-perennials
+    fields: [windows]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
