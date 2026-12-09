@@ -445,9 +445,9 @@ test('a crop coefficient peaks mid-season', () => {
 
 test("a rootstock's crop coefficients peak mid-season, and the semi-dwarf's are the crop's", () => {
   const data = clone(load());
-  const peach = data.crops.find((c) => c.crop.id === 'peach').crop;
-  peach.rootstocks.dwarf.cropCoefficients.end = 1.1;
-  peach.rootstocks.semiDwarf.cropCoefficients.mid = 1;
+  const cherry = data.crops.find((c) => c.crop.id === 'sweet-cherry').crop;
+  cherry.rootstocks.dwarf.cropCoefficients.end = 1.1;
+  cherry.rootstocks.semiDwarf.cropCoefficients.mid = 1;
   const errors = validate(data).join('\n');
   assert.match(errors, /rootstocks.dwarf.cropCoefficients.mid is the peak/);
   assert.match(errors, /cropCoefficients is the default for an unknown rootstock/);

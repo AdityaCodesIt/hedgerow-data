@@ -8,55 +8,48 @@ habit: tree
 use: fruit
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 5, max: 8 }
+hardinessZones: { min: 5, max: 9 }
 sun: full
 water: moderate
 feeding: moderate
 spacingCm:
-  inRow: 450
-  betweenRows: 550
+  inRow: 350
+  betweenRows: 460
 rootstocks:
-  dwarf:
-    spacingCm: { inRow: 300, betweenRows: 450 }
-    cropCoefficients: { initial: 0.45, mid: 1.05, end: 0.7 }
-    heightM: { min: 2, max: 3.5 }
-    yearsToFruit: { min: 2, max: 3 }
   semiDwarf:
-    spacingCm: { inRow: 450, betweenRows: 550 }
+    spacingCm: { inRow: 350, betweenRows: 460 }
     cropCoefficients: { initial: 0.45, mid: 0.95, end: 0.6 }
-    heightM: { min: 3.5, max: 5 }
-    yearsToFruit: { min: 3, max: 4 }
     named:
       - id: mp-29
         name: MP-29
-        sizePercent: { min: 40, max: 75 }
-        notes: Semi-dwarf, about 40 to 75 percent the size of trees on Guardian depending on site; resists peach tree short life and Armillaria root rot.
+        sizePercent: { min: 60, max: 75 }
+        notes: A semi-dwarf plum-peach hybrid, about 60 to 75 percent the size of trees on Guardian, with better yield for its size. Resists peach tree short life, Armillaria root rot, and root-knot nematodes.
   standard:
-    spacingCm: { inRow: 600, betweenRows: 750 }
+    spacingCm: { inRow: 460, betweenRows: 610 }
     cropCoefficients: { initial: 0.35, mid: 0.8, end: 0.5 }
-    heightM: { min: 5, max: 7 }
-    yearsToFruit: { min: 3, max: 5 }
+    heightM: { min: 4.5, max: 7.5 }
+    yearsToFruit: { min: 4, max: 4 }
     named:
       - id: lovell
         name: Lovell
         sizePercent: { min: 100, max: 100 }
-        notes: The long-standing reference rootstock, with good anchorage, high survival in northern trials, and more cold hardiness than Nemaguard, but suffers in waterlogged soil.
+        notes: A peach seedling rootstock, outstanding in most NC-140 trials and long-lived in Kentucky. Susceptible to root-knot and lesion nematodes and oak root fungus, and somewhat to bacterial canker; getting hard to find.
       - id: bailey
         name: Bailey
-        notes: Recommended in Ontario; gives uniform medium to large trees, lends some cold hardiness to the variety, and survives severe winters well. Slightly dwarfing.
+        notes: Survived better than Lovell and Halford in Illinois trials, with similar yields; recommended in Kentucky.
       - id: guardian
         name: Guardian
-        notes: Preferred in the Southeast for tolerance of peach tree short life.
+        notes: The southeastern standard and Alabama's first choice. More resistant than Nemaguard to ring nematode, so less prone to bacterial canker and peach tree short life.
       - id: krymsk-86
         name: Krymsk 86
-        notes: Hardy to USDA zone 4 with excellent anchorage, and tolerates wet soil; prone to bacterial canker in the Southeast.
+        notes: A peach-plum hybrid about the size of Lovell, but with lower yields in a Kentucky trial. Less prone than Lovell to Phytophthora and Verticillium; susceptible to nematodes.
       - id: halford
         name: Halford
-        notes: An older, vigorous rootstock.
+        notes: A very vigorous peach seedling rootstock that does about as well as Lovell, but is hard to find.
       - id: nemaguard
         name: Nemaguard
-        notes: Needs well-drained soil, as it is very susceptible to wet feet, and is less cold hardy than Lovell; best only where stone fruit has not been grown before.
-soilPh: { min: 6.0, max: 7.0 }
+        notes: Resists nematodes and delays bloom, but is very susceptible to wet feet and not winter hardy in Kentucky. Best only where stone fruit has not grown before.
+soilPh: { min: 6.0, max: 6.5 }
 cropCoefficients:
   initial: 0.45
   mid: 0.95
@@ -91,8 +84,29 @@ varieties:
   - id: peach-eden
     name: Eden
     notes: White flesh; the latest of Cornell's white picks.
-notes: Self-fertile, so one tree is enough. It blooms early, and a late spring frost can take the crop even where the tree itself is hardy; plant on a slope rather than in a frost pocket. Flower buds die near -26 °C, so crops are reliable only in zone 6 and warmer. Fruits on last year's wood, so prune hard every year to an open centre, in late spring when the next few days will be dry and above 16 °C. Varieties from Cornell. Crop coefficients by rootstock from López-Urrea et al. (2024).
+notes: Most varieties are self-fruitful, so one tree is enough; J.H. Hale is an exception. It blooms early, so a late spring frost can take the crop; plant on raised ground, where cold air drains away. Most varieties are hardy to about -23 °C, a few to -29 °C. Fruits on last year's wood, so prune every year to an open centre, between bud swell and petal fall. Crop coefficients by tree vigour from López-Urrea et al. (2024); semi-dwarf spacing is standard spacing scaled by rootstock size.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: ncsu-peach
+    fields: [names, habit, use, lifeCycle, frostTolerance, hardinessZones, sun, rootstocks]
+  - id: usu-peach
+    fields: [frostTolerance, sun, water, feeding, windows, notes]
+  - id: psu-stone-fruit
+    fields: [feeding, soilPh]
+  - id: umd-stone-fruit
+    fields: [notes]
+  - id: cornell-fruit-guide
+    fields: [spacingCm, rootstocks, varieties, notes]
+  - id: uky-ho82
+    fields: [rootstocks]
+  - id: aces-anr-0053-g
+    fields: [rootstocks]
+  - id: aces-mp29
+    fields: [rootstocks]
+  - id: lopez-urrea-2024
+    fields: [cropCoefficients, rootstocks, notes]
+  - id: fao-56
+    fields: [cropCoefficients]
