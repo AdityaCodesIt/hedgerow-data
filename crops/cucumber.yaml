@@ -10,30 +10,69 @@ lifeCycle: annual
 frostTolerance: tender
 sun: full
 water: high
-feeding: heavy
+feeding: moderate
 spacingCm:
   inRow: 30
-  betweenRows: 90
+  betweenRows: 120
 sowingDepthCm: 2.5
-germinationDays: { min: 3, max: 10 }
-temperatureC: { min: 15, optimal: 24, max: 32 }
-minSoilTemperatureC: 16
-soilPh: { min: 6.0, max: 7.0 }
+germinationDays: { min: 5, max: 10 }
+temperatureC: { min: 16, optimal: 24, max: 32 }
+minSoilTemperatureC: 18
+soilPh: { min: 6.0, max: 6.5 }
 cropCoefficients:
   initial: 0.6
   mid: 1.05
   end: 0.8
   stageDays: { initial: 20, development: 30, mid: 40, late: 15 }
 windows:
-  indoorStart: { frost: last, weeksEarliest: -4, weeksLatest: -3 }
+  indoorStart: { frost: last, weeksEarliest: -2, weeksLatest: 0 }
   directSow: { frost: last, weeksEarliest: 1, weeksLatest: 3 }
   transplant: { frost: last, weeksEarliest: 1, weeksLatest: 3 }
-daysToMaturity: { min: 50, max: 70 }
+daysToMaturity: { min: 50, max: 65 }
 varieties:
   - id: cucumber-marketmore-76
     name: Marketmore 76
-    daysToMaturity: { min: 60, max: 70 }
-notes: Spacing assumes plants grown up a trellis; allow about twice as much in-row space when they sprawl. Dislikes root disturbance, so start indoors in individual pots. Crop coefficients from FAO-56, updated by Pereira et al. (2021), for fresh-market cucumbers.
+    notes: A slicing cucumber recommended for Utah (Utah State).
+  - id: cucumber-spacemaster
+    name: Spacemaster
+    notes: Recommended for Utah (Utah State).
+  - id: cucumber-sweet-success
+    name: Sweet Success
+    notes: Recommended for Utah (Utah State).
+  - id: cucumber-smr-58
+    name: SMR 58
+    notes: Recommended for Utah (Utah State).
+  - id: cucumber-boston-pickling
+    name: Boston Pickling
+    notes: A pickling cucumber recommended for Utah (Utah State).
+  - id: cucumber-armenian
+    name: Armenian
+    notes: A mild, thin-skinned burpless kind, long and curved unless trellised (Utah State).
+notes: Spacing assumes plants grown up a trellis; let sprawling vines have 60 to 90 cm each side of the row. The roots dislike disturbance, so sow in place or start only about 3 weeks ahead in pots. Keep the soil evenly moist, as drought makes fruit bitter and misshapen. Pick young and often; fruit is ready 5 to 7 days after flowering. Hold off straw or compost mulch until the soil passes 24 °C. Crop coefficients from FAO-56, updated by Pereira et al. (2021), for fresh-market cucumbers.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-cucumbers
+    fields:
+      [
+        names,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        feeding,
+        spacingCm,
+        windows,
+        daysToMaturity,
+        notes,
+      ]
+  - id: umn-cucumbers
+    fields: [habit, water, soilPh, windows, notes]
+  - id: usu-cucumber
+    fields: [spacingCm, sowingDepthCm, germinationDays, minSoilTemperatureC, varieties, notes]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2021
+    fields: [cropCoefficients, notes]
+  - id: fao-56
+    fields: [cropCoefficients]

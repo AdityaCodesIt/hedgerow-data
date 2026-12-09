@@ -12,28 +12,74 @@ sun: full
 water: moderate
 feeding: moderate
 spacingCm:
-  inRow: 60
+  inRow: 90
   betweenRows: 180
-sowingDepthCm: 2
-germinationDays: { min: 4, max: 12 }
-temperatureC: { min: 18, optimal: 27, max: 35 }
-minSoilTemperatureC: 21
-soilPh: { min: 6.0, max: 7.0 }
+sowingDepthCm: 2.5
+germinationDays: { min: 3, max: 12 }
+temperatureC: { min: 18, optimal: 29, max: 35 }
+minSoilTemperatureC: 18
+soilPh: { min: 6.0, max: 6.5 }
 cropCoefficients:
   initial: 0.4
   mid: 1.05
   end: 0.7
   stageDays: { initial: 20, development: 30, mid: 30, late: 30 }
 windows:
-  indoorStart: { frost: last, weeksEarliest: -4, weeksLatest: -3 }
+  indoorStart: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
   directSow: { frost: last, weeksEarliest: 2, weeksLatest: 4 }
   transplant: { frost: last, weeksEarliest: 2, weeksLatest: 4 }
-daysToMaturity: { min: 70, max: 100 }
+daysToMaturity: { min: 80, max: 100 }
 varieties:
   - id: watermelon-sugar-baby
     name: Sugar Baby
-    daysToMaturity: { min: 75, max: 80 }
-notes: Needs heat and space; small "icebox" types such as Sugar Baby suit shorter seasons. Ripe when the spot resting on the ground turns creamy yellow and the nearest tendril dries. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
+    notes: A small icebox melon for shorter seasons.
+  - id: watermelon-crimson-sweet
+    name: Crimson Sweet
+    notes: A large red-fleshed melon, 7 to 11 kg (Utah State).
+  - id: watermelon-mirage-hybrid
+    name: Mirage Hybrid
+    notes: A large red-fleshed melon, 7 to 11 kg (Utah State).
+  - id: watermelon-mickylee
+    name: Mickylee
+    notes: A smaller icebox melon, 4.5 to 7 kg (Utah State).
+  - id: watermelon-minilee
+    name: Minilee
+    notes: A smaller icebox melon, 4.5 to 7 kg (Utah State).
+  - id: watermelon-golden-crown
+    name: Golden Crown
+    notes: Yellow flesh (Utah State).
+  - id: watermelon-yellow-baby
+    name: Yellow Baby
+    notes: Yellow flesh (Utah State).
+notes: Needs heat and space; vines run 2 to 6 m, and small icebox kinds suit shorter seasons. More cold-sensitive than cantaloupe. Seedless kinds need a seeded variety planted nearby to set fruit. Water less as fruit ripens. Ripe when the spot resting on the ground turns yellow, the nearest tendril dries, and the skin turns dull. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-melons
+    fields:
+      [
+        names,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        feeding,
+        spacingCm,
+        windows,
+        daysToMaturity,
+        notes,
+      ]
+  - id: umn-melons
+    fields: [habit, soilPh, windows, notes]
+  - id: usu-watermelon
+    fields: [water, sowingDepthCm, minSoilTemperatureC, varieties, notes]
+  - id: csu-vegetable-planting-guide
+    fields: [germinationDays]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2021
+    fields: [cropCoefficients, notes]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: baker-creek-watermelon-sugar-baby
+    fields: [varieties]

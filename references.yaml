@@ -598,6 +598,62 @@
   kind: extension
   url: https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/PNW548.pdf
 
+- id: umn-cucumbers
+  title: Growing cucumbers in home gardens
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-cucumbers
+- id: umn-melons
+  title: Growing melons in the home garden
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/fruit/growing-melons-home-garden
+- id: umn-summer-squash
+  title: Growing summer squash and zucchini in home gardens
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-summer-squash-and-zucchini
+- id: usu-cucumber
+  title: How to grow cucumber in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/cucumber-in-the-garden.php
+- id: usu-cantaloupe
+  title: How to grow cantaloupe (muskmelon) in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/cantaloupe-in-the-garden.php
+- id: usu-honeydew
+  title: How to grow honeydew and other winter melons in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/honeydew-and-other-melons-in-the-garden
+- id: usu-watermelon
+  title: How to grow watermelon in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/watermelon-in-the-garden
+- id: umd-cucumbers
+  title: Growing cucumbers in a home garden
+  publisher: University of Maryland Extension
+  kind: extension
+  url: https://extension.umd.edu/resource/cucumbers
+- id: umd-melons
+  title: Growing melons in a home garden
+  publisher: University of Maryland Extension
+  kind: extension
+  url: https://extension.umd.edu/resource/melons
+- id: umd-summer-squash
+  title: Growing summer squash (zucchini) in a home garden
+  publisher: University of Maryland Extension
+  kind: extension
+  url: https://extension.umd.edu/resource/summer-squash-and-zucchini
+- id: illinois-summer-squash
+  title: Summer squash (Watch your garden grow)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/gardening/summer-squash
+
 # Research
 - id: riesselman-2006
   title: Companion planting trials (Iowa State Research Farm Progress Reports 295)
@@ -1428,3 +1484,18 @@
   publisher: Penn State Extension
   kind: extension
   url: https://extension.psu.edu/figs-in-the-home-garden
+- id: baker-creek-watermelon-sugar-baby
+  title: Sugar Baby watermelon
+  publisher: Baker Creek Heirloom Seeds
+  kind: catalog
+  url: https://www.rareseeds.com/products/watermelon-sugar-baby
+- id: baker-creek-squash-black-beauty
+  title: Black Beauty zucchini
+  publisher: Baker Creek Heirloom Seeds
+  kind: catalog
+  url: https://www.rareseeds.com/products/squash-summer-zucchini-black-beauty
+- id: botanical-interests-melon-hales-best-jumbo
+  title: "Hale's Best Jumbo muskmelon"
+  publisher: Botanical Interests
+  kind: catalog
+  url: https://www.botanicalinterests.com/product/Hale-s-Best-Jumbo-Muskmelon-Cantaloupe-Melon-Seeds
