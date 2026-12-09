@@ -15,25 +15,64 @@ feeding: moderate
 spacingCm:
   inRow: 300
   betweenRows: 300
-soilPh: { min: 5.6, max: 6.5 }
+soilPh: { min: 5.5, max: 7.0 }
 cropCoefficients:
   initial: 0.4
   mid: 1.05
   end: 1.05
 windows:
-  transplant: { frost: last, weeksEarliest: -2, weeksLatest: 2 }
+  transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
 varieties:
   - id: hardy-kiwi-anna
     name: Anna (Ananasnaya)
+    notes: The standard kiwiberry and the best tested; a very vigorous vine with sweet, richly aromatic fruit that blushes red in the sun (Penn State, Oregon State). Does well in New York (Cornell).
   - id: hardy-kiwi-issai
     name: Issai
+    notes: From Japan and the only one partly self-fertile, so it can fruit without a male, though a male gives bigger fruit. Less vigorous, with small green fruit that ripens unevenly; prone to root rot, and did poorly in Pennsylvania.
   - id: hardy-kiwi-geneva
     name: Geneva
-    notes: Performs well in New York (Cornell).
+    notes: Does well in New York (Cornell); ripens before Anna and Issai, with good flavour (Penn State).
   - id: hardy-kiwi-meader
     name: Meader
-    notes: Performs well in New York (Cornell).
-notes: Kiwiberry, a vigorous vine up to 12 m long with smooth, grape-sized fruit. Plants are male or female, so plant a male within about 12 m, one for up to nine females; only Issai sets some fruit alone. Needs a sturdy trellis. Hardy to about -23 to -32 °C, but late frost can kill new shoots; a north-facing site delays them. Fruits by about year four, fully after year eight. Values from Utah State, Oregon State, Cornell, and Fedco Trees (2026); crop coefficients from FAO-56 Table 12 (kiwi).
+    notes: Sold as both male and female, so order the female for fruit; medium fruit (Penn State). Does well in New York (Cornell).
+  - id: hardy-kiwi-msu
+    name: MSU
+    notes: Does well in New York (Cornell).
+  - id: hardy-kiwi-kens-red
+    name: Ken's Red
+    notes: Squarish fruit as large as Anna's or larger, ripening earlier; the flesh turns reddish purple when fully ripe (Oregon State).
+  - id: hardy-kiwi-jumbo
+    name: Jumbo
+    notes: Fruit about twice Anna's size, green inside and out, but later and blander (Oregon State).
+  - id: hardy-kiwi-krupnoplodnaya
+    name: Krupnoplodnaya
+    notes: The largest fruit of the kiwiberries, green, with good flavour and a slight bitter note (Oregon State).
+notes: Kiwiberry, a vigorous vine up to 12 m long with smooth, grape-sized fruit eaten skin and all. Plants are male or female, so plant one male for up to nine females. Needs a sturdy trellis and summer as well as winter pruning. Takes about -32 °C, but new shoots in spring are easily killed by frost; a north-facing site delays them. Needs about 150 frost-free days. Fruits by about year four or five, fully after year eight, and lives 50 years or more. Crop coefficients from FAO-56 Table 12 (kiwi).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: cornell-fruit-guide
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        hardinessZones,
+        sun,
+        water,
+        spacingCm,
+        soilPh,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: psu-hardy-kiwi
+    fields: [feeding, varieties, notes]
+  - id: osu-em9322-kiwifruit
+    fields: [varieties]
+  - id: ncsu-actinidia-arguta
+    fields: [hardinessZones]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

@@ -8,14 +8,14 @@ habit: vine
 use: fruit
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 3, max: 8 }
+hardinessZones: { min: 3, max: 10 }
 sun: full
-water: moderate
+water: low
 feeding: light
 spacingCm:
   inRow: 240
-  betweenRows: 300
-soilPh: { min: 5.5, max: 7.0 }
+  betweenRows: 270
+soilPh: { min: 6.0, max: 6.5 }
 cropCoefficients:
   initial: 0.35
   mid: 0.95
@@ -25,32 +25,125 @@ windows:
 varieties:
   - id: grape-concord
     name: Concord
-  - id: grape-marquette
-    name: Marquette
-  - id: grape-bluebell
-    name: Bluebell
+    notes: The main grape of the Northeast and the standard for hardiness among American grapes (Cornell).
   - id: grape-niagara
     name: Niagara
-    notes: The leading white American grape; less hardy than Concord and somewhat prone to disease.
+    notes: The leading white American grape; less hardy than Concord and fairly prone to several diseases (Cornell).
+  - id: grape-catawba
+    name: Catawba
+    notes: A red American grape that ripens late, so it needs a good site and a long season (Cornell).
   - id: grape-delaware
     name: Delaware
-    notes: Red, for eating and white wine; ripens two weeks before Concord. The skin cracks, the leaves catch fungal disease, and it needs deep, fertile soil.
+    notes: Red, among the best American grapes for eating and white wine; ripens two weeks before Concord. The thin skin cracks, the leaves catch fungal disease, and it needs deep, fertile soil (Cornell).
   - id: grape-ontario
     name: Ontario
-    notes: White; the best early American grape, but less hardy than Concord.
+    notes: White; the best early American grape, vigorous but less hardy than Concord (Cornell).
+  - id: grape-bluebell
+    name: Bluebell
+    notes: A 1944 Minnesota release; blue, Concord-like berries for juice and jelly in mid-September. Rated excellent in zone 4 and very good in zone 3.
+  - id: grape-edelweiss
+    name: Edelweiss
+    notes: Juicy yellow-green berries with a floral scent, for eating or sweet wine, ripe late August; fine in zone 4, fair in zone 3 (Minnesota).
+  - id: grape-frontenac
+    name: Frontenac
+    notes: A Minnesota wine grape with small blue berries, ripe late September; for rosé, red, and port. Rated very good in zone 4 and good in zone 3.
+  - id: grape-frontenac-blanc
+    name: Frontenac Blanc
+    notes: A white form of Frontenac for very light white wine; rated very good in zone 4 and good in zone 3 (Minnesota).
+  - id: grape-frontenac-gris
+    name: Frontenac Gris
+    notes: Small, fruity pink berries for sweet white wine; rated very good in zone 4 and good in zone 3 (Minnesota).
+  - id: grape-la-crescent
+    name: La Crescent
+    notes: Yellow-pink wine grape smelling of apricot and honey, ripe late September; rated very good in zone 4 and good in zone 3 (Minnesota).
+  - id: grape-marquette
+    name: Marquette
+    notes: A 2006 Minnesota release and one of the best for red wine; rated very good in zone 4 and good in zone 3.
+  - id: grape-st-croix
+    name: St. Croix
+    notes: A wine grape that is also good to eat, ripe late August; rated very good in zone 4, fair in zone 3 (Minnesota).
+  - id: grape-swenson-red
+    name: Swenson Red
+    notes: Large, crisp red berries with a hint of strawberry, for eating; good in zone 4 (Minnesota).
+  - id: grape-swenson-white
+    name: Swenson White
+    notes: Juicy yellow-green berries with a floral scent, for wine or eating; good in zone 4 (Minnesota).
   - id: grape-cayuga
     name: Cayuga
-    notes: A white wine hybrid, less prone to powdery mildew and black rot than most.
+    notes: White; an excellent wine hybrid, and less prone to powdery mildew and black rot than most (Cornell).
+  - id: grape-seyval
+    name: Seyval
+    notes: White; an excellent wine hybrid (Cornell).
+  - id: grape-vidal
+    name: Vidal
+    notes: White; an excellent wine hybrid (Cornell).
+  - id: grape-marechal-foch
+    name: Marechal Foch
+    notes: Black; an excellent wine hybrid, and less prone to black rot than most (Cornell).
+  - id: grape-cascade
+    name: Cascade
+    notes: Blue; an excellent wine hybrid, less prone to downy mildew (Cornell).
+  - id: grape-chancellor
+    name: Chancellor
+    notes: Red; an excellent wine hybrid, but prone to downy and powdery mildew (Cornell).
+  - id: grape-aurore
+    name: Aurore
+    notes: One of the most reliable white wine hybrids, but the berries tend to split (Cornell).
+  - id: grape-baco-noir
+    name: Baco Noir
+    notes: A very vigorous red wine hybrid; thin the clusters, or it overcrops and weakens (Cornell).
+  - id: grape-de-chaunac
+    name: De Chaunac
+    notes: A very vigorous red wine hybrid; thin the clusters, or it overcrops and weakens (Cornell).
+  - id: grape-horizon
+    name: Horizon
+    notes: High yields of neutral white grapes for blending wine, with few faults (Cornell).
   - id: grape-canadice
     name: Canadice
-    notes: Seedless red; hardy and productive, but the berries are small and bunch rot is common.
+    notes: Seedless red; hardy, productive, and popular, but the berries are small and bunch rot is common (Cornell).
   - id: grape-himrod
     name: Himrod
-    notes: Seedless white; vigorous, with moderate disease resistance.
+    notes: Seedless white; vigorous, with moderate disease resistance (Cornell).
   - id: grape-einset
     name: Einset
-    notes: Seedless; productive and hardy, and keeps well, though the skin is thick.
-notes: American and cold-hardy hybrid grapes for eating, juice, and wine; hardy to zone 3 to 4 (Marquette, Bluebell) or zone 5 (Concord). European wine grapes need milder winters. Needs full sun, 150 or more frost-free days, a trellis, and hard winter pruning of about 90 percent of new growth. Values from Illinois, Minnesota, Oregon State, Penn State, and Cornell guides and Fedco Trees (2026). Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1019–1058, medium-cover table grapes.
+    notes: Seedless; keeps very well, crops heavily, and is hardy and flavourful, though some dislike the thick skin (Cornell).
+  - id: grape-vanessa
+    name: Vanessa
+    notes: Seedless; high quality, but the thin skin cracks and catches disease (Cornell).
+  - id: grape-reliance
+    name: Reliance
+    notes: Seedless; high quality, but the thin skin cracks and catches disease (Cornell).
+  - id: grape-mars
+    name: Mars
+    notes: Seedless; sweet, juicy blue berries tasting like Concord; reliable in zone 4 (Minnesota).
+  - id: grape-somerset-seedless
+    name: Somerset Seedless
+    notes: Juicy pink-red seedless berries; the hardiest seedless kind, reliable in zone 4 (Minnesota).
+  - id: grape-petite-jewel
+    name: Petite Jewel
+    notes: Seedless; red berries with a fruity, spicy taste, but it can be hard to grow (Minnesota).
+notes: American and cold-hardy hybrid grapes for eating, juice, and wine; Minnesota's kinds grow in zones 3 and 4. European wine grapes are too tender for the coldest areas. Needs full sun, at least 150 frost-free days, a trellis, and hard winter pruning that cuts away as much as 90 percent of the new wood. Water young vines 1 to 2.5 cm a week for two years; older vines seldom need it. Keep the ground under vines bare. Crop coefficients from Pereira et al. (2024), medium-cover table grapes.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: cornell-fruit-guide
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        spacingCm,
+        soilPh,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: umn-grapes
+    fields: [hardinessZones, water, feeding, windows, varieties, notes]
+  - id: ncsu-vitis-vinifera
+    fields: [hardinessZones]
+  - id: pereira-2024
+    fields: [cropCoefficients, notes]
