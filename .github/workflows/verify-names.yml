@@ -1,11 +1,10 @@
 name: Verify names
 
-# Check every crop's scientific name and family against Wikidata. Runs on pull
-# requests that change crops and weekly. It needs the network, so it is not a
-# required check: a Wikidata outage must not block merges.
+# Check every crop's scientific name and family against Wikidata. A required
+# check, so it runs on every pull request, and weekly. The script retries, so a
+# brief Wikidata hiccup does not fail it.
 on:
   pull_request:
-    paths: ['crops/**', 'families.yaml', 'scripts/verify-wikidata.mjs']
   schedule:
     - cron: '17 6 * * 1'
   workflow_dispatch:

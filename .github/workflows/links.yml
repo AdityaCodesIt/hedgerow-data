@@ -6,9 +6,10 @@ name: Check references
 # cannot fail it; the weekly run checks them all. Only 404 and 410 count as
 # dead (and an address that does not answer at all): 403 and 429 are
 # publishers refusing automated requests, and 5xx is an outage, not a move.
+# A required check, so it runs on every pull request; with nothing added it
+# checks nothing.
 on:
   pull_request:
-    paths: ['references.yaml', '.github/workflows/links.yml']
   schedule:
     - cron: '41 6 * * 3'
   workflow_dispatch:

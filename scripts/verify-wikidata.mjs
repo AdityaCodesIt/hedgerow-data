@@ -52,22 +52,35 @@ if (process.argv[1]?.endsWith('verify-wikidata.mjs')) {
   const crops = load().crops.map((c) => c.crop);
   const names = [...new Set(crops.map((c) => c.scientificName))];
   let bindings;
-  try {
-    const res = await fetch(ENDPOINT, {
-      method: 'POST',
-      headers: {
-        Accept: 'application/sparql-results+json',
-        'Content-Type': 'application/x-www-form-urlencoded',
-        'User-Agent': USER_AGENT,
-      },
-      body: new URLSearchParams({ query: buildQuery(names) }),
-      signal: AbortSignal.timeout(60_000),
-    });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    bindings = (await res.json()).results.bindings;
-  } catch (err) {
-    console.error(`Could not reach Wikidata: ${err.message}`);
-    process.exit(2);
+  // A required check: retry with backoff so a brief outage does not fail a
+  // pull request. A 4xx is our query's fault, so it is not retried.
+  for (const wait of [5_000, 20_000, 60_000, null]) {
+    try {
+      const res = await fetch(ENDPOINT, {
+        method: 'POST',
+        headers: {
+          Accept: 'application/sparql-results+json',
+          'Content-Type': 'application/x-www-form-urlencoded',
+          'User-Agent': USER_AGENT,
+        },
+        body: new URLSearchParams({ query: buildQuery(names) }),
+        signal: AbortSignal.timeout(60_000),
+      });
+      if (res.status >= 400 && res.status < 500 && res.status !== 429) {
+        console.error(`Wikidata refused the query: HTTP ${res.status}`);
+        process.exit(2);
+      }
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      bindings = (await res.json()).results.bindings;
+      break;
+    } catch (err) {
+      if (wait === null) {
+        console.error(`Could not reach Wikidata: ${err.message}`);
+        process.exit(2);
+      }
+      console.error(`Could not reach Wikidata (${err.message}); retrying in ${wait / 1000} s.`);
+      await new Promise((resolve) => setTimeout(resolve, wait));
+    }
   }
   const problems = compare(crops, bindings);
   if (problems.length) {

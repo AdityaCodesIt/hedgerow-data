@@ -2,8 +2,8 @@
 // each text value that cites a reference with an address, fetch the page and
 // flag any run of RUN or more words the value shares with it. Short shared
 // phrases ("insecticidal soap", "the label is the law") are fine; a shared
-// sentence is not. Needs the network, so it runs weekly and when pests,
-// companions, or crops change, not as a required check.
+// sentence is not. A required check on every pull request, and weekly. A
+// page that cannot be read is listed, not failed, so an outage cannot fail it.
 //
 //   node scripts/wording.mjs           report, exit 1 when a run is found
 //   node scripts/wording.mjs --json    the same, as JSON
