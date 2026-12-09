@@ -15,23 +15,29 @@ spacingCm:
   inRow: 60
   betweenRows: 90
 sowingDepthCm: 1
-germinationDays: { min: 5, max: 10 }
+germinationDays: { min: 5, max: 8 }
 temperatureC: { min: 4, optimal: 18, max: 24 }
-minSoilTemperatureC: 7
-soilPh: { min: 6.3, max: 7.5 }
+soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
   end: 1.05
   stageDays: { initial: 20, development: 30, mid: 20, late: 10 }
 windows:
-  indoorStart: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
-  transplant: { frost: last, weeksEarliest: -2, weeksLatest: 2 }
-daysToMaturity: { min: 90, max: 110 }
+  indoorStart: { frost: first, weeksEarliest: -20, weeksLatest: -17 }
+  directSow: { frost: first, weeksEarliest: -17, weeksLatest: -16 }
+  transplant: { frost: first, weeksEarliest: -14, weeksLatest: -13 }
+daysToMaturity: { min: 80, max: 100 }
 varieties:
   - id: brussels-sprouts-long-island-improved
     name: Long Island Improved
-    daysToMaturity: { min: 90, max: 100 }
+    daysToMaturity: { min: 90, max: 90 }
+  - id: brussels-sprouts-jade-cross
+    name: Jade Cross
+    daysToMaturity: { min: 100, max: 100 }
+  - id: brussels-sprouts-diablo
+    name: Diablo
+    notes: A late variety, taking about 110 days.
   - id: brussels-sprouts-igor
     name: Igor
     notes: A winter variety for west of the Cascades, from Oregon State's list.
@@ -41,7 +47,36 @@ varieties:
   - id: brussels-sprouts-nautic
     name: Nautic
     notes: Sprouts ready from late December, holding in the field into late February west of the Cascades.
-notes: A long-season crop for a fall harvest; frost improves the flavor. Pick sprouts from the bottom of the stem up as they firm. Keep soil at pH 6.3 or above, and lime it above pH 7 where clubroot is in the soil (Oregon State). Crop coefficients from FAO-56, updated by Pereira et al. (2021).
+notes: Grown for fall, timed so the sprouts form as the weather cools; a few frosts sweeten them. Pick from the bottom of the stalk up once sprouts are firm and about 2.5 cm across. Topping the plant when the lowest sprouts start brings the upper ones on together. Oregon State sets pH 6.3 as the minimum for heading brassicas, and liming above pH 7 where clubroot is in the soil.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-brussels-sprouts
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        feeding,
+        spacingCm,
+        windows,
+        daysToMaturity,
+        notes,
+      ]
+  - id: umn-brussels-sprouts
+    fields: [sowingDepthCm, soilPh, notes]
+  - id: usu-brussels-sprouts
+    fields: [water, varieties, notes]
+  - id: isu-germination
+    fields: [germinationDays]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: pereira-2021
+    fields: [cropCoefficients]
+  - id: osu-pnw548
+    fields: [varieties, notes]

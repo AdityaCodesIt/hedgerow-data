@@ -709,6 +709,87 @@
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/tomatillos-in-the-garden.php
+- id: umd-broccoli
+  title: Growing broccoli in a home garden
+  publisher: University of Maryland Extension
+  year: 2023
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-broccoli-home-garden
+- id: umd-cabbage
+  title: Growing cabbage in a home garden
+  publisher: University of Maryland Extension
+  year: 2023
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-cabbage-home-garden
+- id: umd-cauliflower
+  title: Growing cauliflower in a home garden
+  publisher: University of Maryland Extension
+  year: 2023
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-cauliflower-home-garden
+- id: umd-brussels-sprouts
+  title: Growing Brussels sprouts in a home garden
+  publisher: University of Maryland Extension
+  year: 2023
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-brussels-sprouts-home-garden
+- id: umd-leafy-greens
+  title: Growing leafy greens in a home garden
+  publisher: University of Maryland Extension
+  year: 2023
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-leafy-greens-home-garden
+  note: Collards, kale, mustard, turnips, and pac choi.
+- id: umn-broccoli
+  title: Growing broccoli in home gardens
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-broccoli
+- id: umn-cabbage
+  title: Growing cabbage in home gardens
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-cabbage
+- id: umn-cauliflower
+  title: Growing cauliflower in home gardens
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-cauliflower
+- id: umn-brussels-sprouts
+  title: Growing Brussels sprouts in home gardens
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-brussels-sprouts
+- id: umn-collards-kale
+  title: Growing collards and kale in home gardens
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-collards-and-kale
+- id: usu-broccoli
+  title: How to grow broccoli in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/broccoli-in-the-garden
+- id: usu-cabbage
+  title: How to grow cabbage in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/cabbage-in-the-garden
+- id: usu-cauliflower
+  title: How to grow cauliflower in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/cauliflower-in-the-garden
+- id: usu-brussels-sprouts
+  title: How to grow Brussels sprouts in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/brussel-sprouts-in-the-garden
+- id: usu-kale
+  title: How to grow kale in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/kale-in-the-garden
 
 # Research
 - id: riesselman-2006
@@ -777,6 +858,14 @@
   kind: journal
   url: https://doi.org/10.1016/j.agwat.2020.106196
   terms: © Elsevier. Facts only, in our own words.
+- id: pereira-2024-herbs
+  title: Water requirements and crop coefficients of edible, spicy and medicinal herbs and vegetables; a review aimed at supporting plant and water management
+  publisher: Irrigation Science 42:1199-1228
+  authors: L. S. Pereira, M. Mota, T. Raziei, P. Paredes
+  year: 2024
+  kind: journal
+  url: https://doi.org/10.1007/s00271-024-00960-4
+  terms: Open access under CC BY 4.0. Facts only, in our own words.
 
 # Databases and regulations
 - id: wikidata
@@ -1570,3 +1659,13 @@
   publisher: Baker Creek Heirloom Seeds
   kind: catalog
   url: https://www.rareseeds.com/products/eggplant-black-beauty
+- id: baker-creek-broccoli-waltham-29
+  title: Waltham 29 broccoli
+  publisher: Baker Creek Heirloom Seeds
+  kind: catalog
+  url: https://www.rareseeds.com/products/broccoli-waltham-29
+- id: fedco-kale-and-collards
+  title: Kale and collards
+  publisher: Fedco Seeds
+  kind: catalog
+  url: https://fedcoseeds.com/seeds/kale-and-collards

@@ -6,7 +6,7 @@ wikidataId: Q47722
 family: brassicaceae
 habit: herbaceous
 use: vegetable
-lifeCycle: annual
+lifeCycle: biennial
 frostTolerance: hardy
 sun: full
 water: moderate
@@ -15,23 +15,33 @@ spacingCm:
   inRow: 45
   betweenRows: 75
 sowingDepthCm: 1
-germinationDays: { min: 5, max: 10 }
+germinationDays: { min: 3, max: 10 }
 temperatureC: { min: 4, optimal: 18, max: 24 }
-minSoilTemperatureC: 7
-soilPh: { min: 6.3, max: 7.0 }
+minSoilTemperatureC: 4
+soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.7
   mid: 1.1
   end: 1.1
   stageDays: { initial: 35, development: 45, mid: 40, late: 15 }
 windows:
-  indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
-  transplant: { frost: last, weeksEarliest: -2, weeksLatest: 1 }
-daysToMaturity: { min: 55, max: 80 }
+  indoorStart: { frost: last, weeksEarliest: -10, weeksLatest: -8 }
+  directSow: { frost: last, weeksEarliest: -3, weeksLatest: -2 }
+  transplant: { frost: last, weeksEarliest: -3, weeksLatest: -2 }
+daysToMaturity: { min: 50, max: 85 }
 varieties:
   - id: broccoli-waltham-29
     name: Waltham 29
-    daysToMaturity: { min: 70, max: 80 }
+    daysToMaturity: { min: 60, max: 85 }
+  - id: broccoli-packman
+    name: Packman
+    daysToMaturity: { min: 50, max: 50 }
+  - id: broccoli-green-comet
+    name: Green Comet
+    daysToMaturity: { min: 55, max: 55 }
+  - id: broccoli-premium-crop
+    name: Premium Crop
+    daysToMaturity: { min: 65, max: 65 }
   - id: broccoli-rudolph
     name: Rudolph
     notes: An early sprouting broccoli for overwintering; ready before Mendocino in Oregon State trials.
@@ -59,7 +69,25 @@ varieties:
   - id: broccoli-burgundy
     name: Burgundy
     notes: A sprouting broccoli for overwintering west of the Cascades, from Oregon State's list.
-notes: Cut the main head while the buds are tight, before they show yellow; side shoots follow for weeks. Hot weather makes heads loose and quick to flower. Keep soil at pH 6.3 or above, and lime it above pH 7 where clubroot is in the soil (Oregon State). Crop coefficients from FAO-56, updated by Pereira et al. (2021).
+notes: Harvest the central head while its buds are still closed and green, then the smaller side shoots that follow. Heat over about 24 °C gives loose, bitter heads, and very hot days and nights can stop a head forming at all. Oregon State sets pH 6.3 as the minimum for heading brassicas, and liming above pH 7 where clubroot is in the soil.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-broccoli
+    fields: [names, habit, use, lifeCycle, frostTolerance, sun, feeding, spacingCm, notes]
+  - id: umn-broccoli
+    fields: [soilPh, daysToMaturity, notes]
+  - id: usu-broccoli
+    fields: [water, windows, varieties, notes]
+  - id: csu-vegetable-planting-guide
+    fields: [sowingDepthCm, germinationDays, minSoilTemperatureC]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: pereira-2021
+    fields: [cropCoefficients]
+  - id: osu-pnw548
+    fields: [varieties, notes]
+  - id: baker-creek-broccoli-waltham-29
+    fields: [varieties]

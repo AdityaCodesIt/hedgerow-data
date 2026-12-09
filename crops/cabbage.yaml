@@ -10,28 +10,36 @@ lifeCycle: biennial
 frostTolerance: hardy
 sun: full
 water: moderate
-feeding: heavy
+feeding: moderate
 spacingCm:
   inRow: 45
   betweenRows: 75
 sowingDepthCm: 1
-germinationDays: { min: 5, max: 10 }
+germinationDays: { min: 3, max: 10 }
 temperatureC: { min: 4, optimal: 18, max: 24 }
-minSoilTemperatureC: 7
-soilPh: { min: 6.3, max: 7.5 }
+minSoilTemperatureC: 4
+soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
   end: 1.0
   stageDays: { initial: 40, development: 60, mid: 50, late: 15 }
 windows:
-  indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
-  transplant: { frost: last, weeksEarliest: -3, weeksLatest: 0 }
-daysToMaturity: { min: 60, max: 90 }
+  indoorStart: { frost: last, weeksEarliest: -10, weeksLatest: -8 }
+  directSow: { frost: last, weeksEarliest: -3, weeksLatest: -2 }
+  transplant: { frost: last, weeksEarliest: -3, weeksLatest: -2 }
+  fallSow: { frost: first, weeksEarliest: -9, weeksLatest: -6 }
+daysToMaturity: { min: 60, max: 100 }
 varieties:
   - id: cabbage-golden-acre
     name: Golden Acre
-    daysToMaturity: { min: 60, max: 65 }
+    daysToMaturity: { min: 65, max: 65 }
+  - id: cabbage-savoy-ace
+    name: Savoy Ace
+    daysToMaturity: { min: 80, max: 80 }
+  - id: cabbage-danish-ball-head
+    name: Danish Ball Head
+    daysToMaturity: { min: 100, max: 100 }
   - id: cabbage-deadon
     name: Deadon
     notes: A winter variety for west of the Cascades, from Oregon State's list.
@@ -53,7 +61,23 @@ varieties:
   - id: cabbage-ruby-ball-improved
     name: Ruby Ball Improved
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: Water evenly; heads split after a dry spell followed by heavy rain. Harvest when heads feel firm. Keep soil at pH 6.3 or above, and lime it above pH 7 where clubroot is in the soil (Oregon State). Crop coefficients from FAO-56, updated by Pereira et al. (2021).
+notes: Keep the soil evenly moist; a dry spell and then heavy rain splits heads that are ready. Stop feeding nitrogen once heads start, since it makes them loose and prone to split. Cut a head when it is firm. To hold a ready head, twist it a quarter turn to break some roots. Oregon State sets pH 6.3 as the minimum for heading brassicas, and liming above pH 7 where clubroot is in the soil.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-cabbage
+    fields: [names, habit, use, lifeCycle, frostTolerance, sun, feeding, notes]
+  - id: umn-cabbage
+    fields: [spacingCm, soilPh, daysToMaturity, notes]
+  - id: usu-cabbage
+    fields: [water, windows, varieties, notes]
+  - id: csu-vegetable-planting-guide
+    fields: [sowingDepthCm, germinationDays, minSoilTemperatureC]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: pereira-2021
+    fields: [cropCoefficients]
+  - id: osu-pnw548
+    fields: [varieties, notes]
