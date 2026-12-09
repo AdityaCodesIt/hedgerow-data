@@ -14,25 +14,41 @@ feeding: heavy
 spacingCm:
   inRow: 25
   betweenRows: 75
-sowingDepthCm: 3
-germinationDays: { min: 4, max: 10 }
+sowingDepthCm: 2.5
+germinationDays: { min: 5, max: 10 }
 temperatureC: { min: 10, optimal: 24, max: 35 }
 minSoilTemperatureC: 16
-soilPh: { min: 6.0, max: 7.0 }
+soilPh: { min: 5.8, max: 7.0 }
 cropCoefficients:
   initial: 0.3
   mid: 1.15
   end: 1.05
   stageDays: { initial: 20, development: 20, mid: 30, late: 10 }
 windows:
-  directSow: { frost: last, weeksEarliest: 1, weeksLatest: 3 }
-daysToMaturity: { min: 65, max: 90 }
+  directSow: { frost: last, weeksEarliest: 0, weeksLatest: 3 }
+daysToMaturity: { min: 60, max: 90 }
 varieties:
   - id: sweet-corn-golden-bantam
     name: Golden Bantam
-    daysToMaturity: { min: 75, max: 85 }
+    daysToMaturity: { min: 85, max: 85 }
+    notes: An heirloom with yellow kernels on 5 to 7 inch ears; it freezes well on the cob.
 notes: Wind-pollinated, so plant a block of several short rows rather than one long row. Keep supersweet types apart from other corn, and give them warmer soil.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: umd-sweet-corn
+    fields: [names, use, lifeCycle, frostTolerance, sun, feeding, spacingCm, windows, notes]
+  - id: umn-sweet-corn
+    fields: [water, spacingCm, sowingDepthCm, minSoilTemperatureC, soilPh]
+  - id: usu-sweet-corn
+    fields: [habit, sun, water, sowingDepthCm, minSoilTemperatureC, windows, daysToMaturity, notes]
+  - id: csu-vegetable-planting-guide
+    fields: [frostTolerance, spacingCm, sowingDepthCm, germinationDays, windows, daysToMaturity]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: territorial-corn-golden-bantam
+    fields: [varieties]

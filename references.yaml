@@ -160,6 +160,30 @@
   year: 2022
   kind: extension
   url: https://extension.umn.edu/vegetables/growing-spinach-and-swiss-chard
+- id: umn-asparagus
+  title: Growing asparagus in home gardens
+  publisher: University of Minnesota Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-asparagus
+- id: umn-beans
+  title: Growing beans in home gardens
+  publisher: University of Minnesota Extension
+  year: 2024
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-beans
+- id: umn-potatoes
+  title: Growing potatoes in home gardens
+  publisher: University of Minnesota Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-potatoes
+- id: umn-sweet-corn
+  title: Growing sweet corn in home gardens
+  publisher: University of Minnesota Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-sweet-corn
 
 # Extension guides: Clemson
 - id: clemson-plant-partners
@@ -369,6 +393,70 @@
   publisher: Mississippi State University Extension Service
   kind: extension
   url: https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/radishes
+- id: umd-asparagus
+  title: Growing asparagus in a home garden
+  publisher: University of Maryland Extension
+  year: 2023
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-asparagus-home-garden
+- id: umd-beans
+  title: Growing beans in a home garden
+  publisher: University of Maryland Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-beans-home-garden
+- id: umd-potatoes
+  title: Growing potatoes in a home garden
+  publisher: University of Maryland Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-potatoes-home-garden
+- id: umd-sweet-corn
+  title: Growing sweet corn in a home garden
+  publisher: University of Maryland Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-sweet-corn-home-garden
+- id: usu-asparagus
+  title: How to grow asparagus in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/asparagus-in-the-garden.php
+- id: usu-beans
+  title: How to grow beans in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/beans-in-the-garden.php
+- id: usu-potatoes
+  title: How to grow potatoes in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/potatoes-in-the-garden.php
+- id: usu-sweet-corn
+  title: How to grow sweet corn in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/sweet-corn-in-the-garden.php
+- id: osu-asparagus
+  title: Growing asparagus takes patience but rewards gardeners for years
+  publisher: Oregon State University Extension Service
+  authors: K. Pokorny
+  year: 2025
+  kind: extension
+  url: https://extension.oregonstate.edu/news/growing-asparagus-takes-patience-rewards-gardeners-years
+- id: ncsu-asparagus
+  title: Asparagus officinalis (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/asparagus-officinalis/
 - id: tamu-swiss-chard
   title: Swiss chard (Commercial and specialty crop guides)
   publisher: Texas AgriLife Extension Service
@@ -513,3 +601,23 @@
   publisher: Fedco Seeds
   kind: catalog
   url: https://www.fedcoseeds.com/seeds?item=3036
+- id: territorial-bean-provider
+  title: Provider bush bean
+  publisher: Territorial Seed Company
+  kind: catalog
+  url: https://territorialseed.com/products/bean-provider
+- id: territorial-bean-kentucky-wonder
+  title: Kentucky Wonder pole bean
+  publisher: Territorial Seed Company
+  kind: catalog
+  url: https://territorialseed.com/products/bean-kentucky-wonder
+- id: territorial-corn-golden-bantam
+  title: Golden Bantam sweet corn
+  publisher: Territorial Seed Company
+  kind: catalog
+  url: https://territorialseed.com/products/corn-golden-bantam
+- id: johnnys-potato-yukon-gold
+  title: Yukon Gold seed potatoes
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/vegetables/potatoes/yukon-gold-seed-potatoes-532.html
