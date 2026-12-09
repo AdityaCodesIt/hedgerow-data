@@ -33,7 +33,6 @@ varieties:
     name: Black Beauty
     daysToMaturity: { min: 75, max: 85 }
 notes: Needs more heat than tomatoes or peppers. Plant out only once nights stay warm; a cold spell stunts plants for weeks. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

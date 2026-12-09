@@ -47,7 +47,6 @@ varieties:
     name: Elliott
     notes: Zones 4 to 7; the latest to ripen, around early September.
 notes: Needs acid soil, around pH 4.5 to 5.5; most garden soil must be amended or the plants grown in raised beds of acid mix. Shallow roots like mulch and steady moisture. Two different varieties crop better than one. A small crop comes in the third year and a full one by about the eighth; net the bushes, as birds take ripe fruit. Values are for northern highbush; rabbiteye and southern highbush suit warmer zones. Varieties from Cornell. Crop coefficients from López-Urrea et al. (2024).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

@@ -42,7 +42,6 @@ varieties:
     name: Ruby Streaks
     notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: Young plants shrug off light frost, though a hard freeze can injure them. Heat above about 24 °C slows growth and brings on bolting, so the fall crop, maturing in cool weather, is usually the better one. The spacing is for picking young leaves; give plants grown to full size 20 to 45 cm. Values from Utah State, Clemson, Maryland, and Washington State extension guides. Crop coefficients are FAO-56 Table 12's small-vegetable group values; FAO-56 does not list mustard greens.
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

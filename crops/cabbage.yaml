@@ -54,7 +54,6 @@ varieties:
     name: Ruby Ball Improved
     notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: Water evenly; heads split after a dry spell followed by heavy rain. Harvest when heads feel firm. Keep soil at pH 6.3 or above, and lime it above pH 7 where clubroot is in the soil (Oregon State). Crop coefficients from FAO-56, updated by Pereira et al. (2021).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

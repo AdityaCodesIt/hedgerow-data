@@ -31,7 +31,6 @@ varieties:
     name: Beauregard
     daysToMaturity: { min: 90, max: 100 }
 notes: Grown from slips (rooted sprouts) rather than seed; indoor start here means sprouting slips from a stored root. Needs warm soil and a long season. Too much nitrogen gives leaves instead of roots. Cure the roots somewhere warm for a week or two before storing. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

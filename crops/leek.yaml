@@ -80,11 +80,9 @@ varieties:
     name: Verdonnet
     notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: Plant seedlings deep, or mound soil around the stems as they grow, to get long white shanks. Stands in the ground through frost for a late harvest. Crop coefficients are FAO-56 Table 12's small-vegetable group values; FAO-56 does not list leek.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: umd-leeks
     fields:
       [

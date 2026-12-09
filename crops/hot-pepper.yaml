@@ -36,7 +36,6 @@ varieties:
     name: Cayenne
     daysToMaturity: { min: 70, max: 85 }
 notes: Grown like sweet pepper but likes it warmer; seeds sprout slowly in cool soil. Fruit grows hotter as it ripens, and dry spells at fruiting raise the heat further. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, chili pepper; stage lengths from FAO-56.
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

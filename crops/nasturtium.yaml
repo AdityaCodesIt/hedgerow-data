@@ -24,11 +24,9 @@ windows:
   directSow: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
 notes: Best sown where it is to grow, after the last frost; it does not transplant well, so start it indoors only in peat pots. Cover the seed, as it needs darkness to germinate. Do not fertilize except on very poor soil; feeding gives leaves instead of flowers. Leaves and flowers are edible, with a peppery taste. Crop coefficients are FAO-56's small-vegetable values, a general guideline, as no study measures nasturtium.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: uw-nasturtium
     fields:
       [

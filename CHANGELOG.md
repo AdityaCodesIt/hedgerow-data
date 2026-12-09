@@ -24,9 +24,11 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 - A reference can be a seed company's catalog page (`kind: catalog`), cited only for variety facts that guides and papers do not give (#78).
 - A crop can cite the guides, papers, and databases behind each of its values: `references` lists ids from `references.yaml` and the fields each supports. A crop that cites references must cite every value it has, soil pH and crop coefficients included; the completeness report lists the crops that do not cite them yet (#78).
 - A crop or variety can be retired without deleting it: `deprecated` says why, and `replacedBy` names what to offer instead. Release notes list what each release deprecates (#57).
-- `sources.yaml` and `references.yaml` have JSON Schemas (`schema/source.schema.json`, `schema/reference.schema.json`), attached to each release with the others; the release-file schema uses them. A source must have a URL, and the validator checks both files against their schemas (#78).
+- `references.yaml` has a JSON Schema (`schema/reference.schema.json`), attached to each release with the others; the release-file schema uses it, and the validator checks the file against it (#78).
 
 ### Improvements
+
+- Sources are merged into references (#134). The release file no longer has `sources`, and crops, companion pairs, and pests no longer have `source`; `sources.yaml` and `schema/source.schema.json` are gone. Every crop now has `references`, and cites Wikidata there for its scientific name and family. Apps that read `sources` must stop: this is a breaking change.
 
 ### Bug fixes
 

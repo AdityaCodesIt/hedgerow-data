@@ -20,10 +20,8 @@ catalog, but nothing here depends on that app.
 | `companions.yaml`              | Companion pairs: two crops, a kind, a reason, a source                                |
 | `references.yaml`              | Every guide, paper, database, and regulation cited, by id, with its address           |
 | `pests.yaml`                   | Pests and diseases for IPM: crops attacked, signs, when to scout, controls in order   |
-| `sources.yaml`                 | Every source, with its license and URL                                                |
 | `icons/<id>.svg`               | One icon per crop; the [style guide](icons/README.md) and [credits](icons/CREDITS.md) |
 | `schema/crop.schema.json`      | JSON Schema for a crop file                                                           |
-| `schema/source.schema.json`    | JSON Schema for an entry in `sources.yaml`                                            |
 | `schema/reference.schema.json` | JSON Schema for an entry in `references.yaml`                                         |
 | `scripts/catalog.mjs`          | Validates the data and builds the release file                                        |
 
@@ -71,12 +69,10 @@ are good places to start.
 
 ## Sources and license
 
-The data is CC0 so anyone can use it, which means every value must come from
-a source whose terms allow that: contributor curation in your own words, USDA
-PLANTS (public domain), Wikidata (CC0), and OpenFarm's CC0 records, each
-checked. Extension guides, papers, and seed packets are used for facts only,
-written in our own words and cited in `references`. The full list, with
-licenses, is in [sources.yaml](sources.yaml).
+The data is CC0 so anyone can use it. Values are facts written in our own
+words, each citing the extension guide, paper, or database it comes from in
+`references` ([references.yaml](references.yaml)). The only data used as is
+is Wikidata's scientific names and families, which are CC0.
 
 Not used: Growstuff, Permapeople, and Practical Plants (CC BY-SA would force
 the whole dataset to share-alike), PFAF (restrictive terms), and Perenual

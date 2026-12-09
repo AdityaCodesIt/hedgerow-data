@@ -96,11 +96,9 @@ varieties:
     name: Hedelfingen
     notes: The latest to ripen of Cornell's picks for the Northeast.
 notes: Most sweet cherries need a second variety nearby to pollinate them; Stella sets fruit alone. Sour cherries are hardier and self-fruitful, and are a separate crop; the two cannot pollinate each other. Trees bear in 4 to 7 years. Birds take the crop, so net small trees as the fruit ripens. Prune every year, but lightly. Crop coefficients by rootstock from López-Urrea et al. (2024); dwarf and semi-dwarf spacing is standard spacing scaled by rootstock size.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: psu-cherries
     fields: [names, hardinessZones, sun, windows, rootstocks, notes]
   - id: ncsu-sweet-cherry

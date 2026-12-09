@@ -1,7 +1,8 @@
 # Every guide, paper, database, and regulation the dataset cites, once each.
-# A reference is not a data source: the facts are written in our own words,
-# and sources.yaml lists where data comes from. Entries cite these by id in
-# `references`; the free-text `reference` beside it stays for readers.
+# Facts are taken from them and written in our own words; the one exception
+# is Wikidata (CC0), whose scientific names and families are used as is.
+# Entries cite these by id in `references`; the free-text `reference` beside
+# it stays for readers.
 #
 #   kind      extension | journal | report | database | regulation | catalog
 #             (catalog: a seed company's page, for variety facts only)
@@ -666,6 +667,12 @@
   terms: © Elsevier. Facts only, in our own words.
 
 # Databases and regulations
+- id: wikidata
+  title: Wikidata
+  publisher: Wikimedia Foundation
+  kind: database
+  url: https://www.wikidata.org/
+  terms: CC0 1.0. The one source whose data we copy as is (scientific names and families); every other reference backs facts in our own words.
 - id: eppo-gd
   title: EPPO Global Database
   publisher: European and Mediterranean Plant Protection Organization (EPPO)

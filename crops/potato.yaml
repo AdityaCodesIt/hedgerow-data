@@ -31,11 +31,9 @@ varieties:
     name: Yukon Gold
     notes: An early-midseason, all-purpose potato, between waxy and floury.
 notes: Grown from seed potatoes (tubers or pieces with eyes), not seed. Mound soil over the stems as they grow so tubers stay covered and green-free. Plants stand a light frost but not a hard freeze.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: umd-potatoes
     fields:
       [

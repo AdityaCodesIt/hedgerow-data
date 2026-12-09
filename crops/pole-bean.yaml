@@ -33,11 +33,9 @@ varieties:
     daysToMaturity: { min: 70, max: 70 }
     notes: An heirloom with vines 6 to 8 feet tall and flat pods 6 to 8 inches long.
 notes: Climbing vines that need a pole, trellis, or teepee about 2 m tall. Slower to start than bush beans but keep cropping until frost if picked often.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: umd-beans
     fields: [names, use, lifeCycle, frostTolerance, sun, spacingCm, windows, daysToMaturity, notes]
   - id: umn-beans

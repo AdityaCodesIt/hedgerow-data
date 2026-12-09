@@ -29,7 +29,6 @@ windows:
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 1 }
 daysToMaturity: { min: 80, max: 90 }
 notes: Flat, mildly garlic-flavored leaves and white late-summer flowers. It self-sows heavily, so cut the flower heads before they seed. Clumps can be divided in early spring. Or sow in fall as soon as the seed ripens. The indoor start is from a seed company (Johnny's Seeds); extension guides give no weeks, so the other windows are those of chives. Values from Wisconsin, New Hampshire, Clemson, and Virginia Tech guides; soil pH is Virginia Tech's range for most herbs. Crop coefficients are chives'.
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

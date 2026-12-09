@@ -35,11 +35,9 @@ varieties:
     daysToMaturity: { min: 100, max: 100 }
     notes: Introduced in 1970; yields well and stores well.
 notes: Sprawling vines grown for storage. Winter squash covers several Cucurbita species; these values suit butternut types and are close for acorn and buttercup. Harvest when the rind resists a fingernail, before frost, and cure in the sun for storage.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: umd-winter-squash
     fields:
       [

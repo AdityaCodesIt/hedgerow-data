@@ -161,11 +161,9 @@ varieties:
     name: GoldRush
     notes: Resists apple scab; the latest to ripen of Cornell's picks, and sets fruit most years.
 notes: The rootstock sets the final size, so check it when buying; the default spacing is for a semi-dwarf tree. Most apples need a second variety within about 30 m that blooms at the same time; plant three, as a few (Jonagold, Rhode Island Greening) give pollen that sets no fruit. Dwarf trees bear in 2 or 3 years, standard ones in up to 8. Thin marble-size fruit to one per cluster, 10 to 15 cm apart, or the tree crops only every other year. Crop coefficients from López-Urrea et al. (2024).
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: ncsu-apple
     fields: [names, habit, use, lifeCycle, hardinessZones, rootstocks]
   - id: usu-tree-browser-apple
