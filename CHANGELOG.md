@@ -24,9 +24,11 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 - A reference can be a seed company's catalog page (`kind: catalog`), cited only for variety facts that guides and papers do not give (#78).
 - A crop can cite the guides, papers, and databases behind each of its values: `references` lists ids from `references.yaml` and the fields each supports. A crop that cites references must cite every value it has, soil pH and crop coefficients included; the completeness report lists the crops that do not cite them yet (#78).
 - A crop or variety can be retired without deleting it: `deprecated` says why, and `replacedBy` names what to offer instead. Release notes list what each release deprecates (#57).
-- `sources.yaml` and `references.yaml` have JSON Schemas (`schema/source.schema.json`, `schema/reference.schema.json`), attached to each release with the others; the release-file schema uses them. A source must have a URL, and the validator checks both files against their schemas (#78).
+- `references.yaml` has a JSON Schema (`schema/reference.schema.json`), attached to each release with the others; the release-file schema uses it, and the validator checks the file against it (#78).
 
 ### Improvements
+
+- Sources are merged into references (#134). The release file no longer has `sources`, and crops, companion pairs, and pests no longer have `source`; `sources.yaml` and `schema/source.schema.json` are gone. Every crop now has `references`, and cites Wikidata there for its scientific name and family. Apps that read `sources` must stop: this is a breaking change.
 
 ### Bug fixes
 
@@ -60,6 +62,16 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 - Almond, apricot, and plum cite a reference for every value (#78). Checking them corrected:
   - almond: hardiness zones 6 to 9 (Utah State rates 6 to 7; zones 8 and 9 come from a UC trial orchard in Stanislaus County, zone 9b on the USDA map), trees 6.1 m apart each way, and nuts in 4 to 6 years. Its soil pH is removed, as only a fertilizer maker gave it; the notes keep that iron and zinc run short above pH 7.5;
   - apricot and plum: notes now say both are prone to iron chlorosis in alkaline soil; Myrobalan's zone 3 hardiness is removed, as only a nursery catalog gave it.
+- Apple, pear, Asian pear, and quince cite a reference for every value (#78). Checking them corrected:
+  - apple: hardiness zones 3 to 9 and light feeding. Semi-dwarf trees are 3.7 by 5.5 m apart and bear in 3 to 4 years, dwarf trees 2.1 by 4.0 m, and standard trees 6.1 by 7.6 m, bearing in 5 to 8 years. Rootstock sizes now follow Kentucky's guide (Bud 9 25 to 35 percent, M.9 30 to 40, M.7 60 to 70, MM.111 80 to 90), and G.202 is a dwarf. M.26, MM.106, and MM.111 take Cornell's spacing. Antonovka is removed, as no source we could read describes it;
+  - pear: light feeding, standard trees 6.1 m apart each way and bearing in 5 to 10 years; dwarf and semi-dwarf spacing is scaled from the standard tree's. OHxF 87 is 60 to 70 percent, and Pyrodwarf 50. Pyro 2-22 and OHxF 40 are removed, as no source we could read describes them;
+  - Asian pear: light feeding, trees 4.6 m apart, and fruit in 3 to 4 years. Olympic is removed, as no source gives it; 20th Century, Chojuro, and Shinko are added;
+  - quince: hardiness zones 5 to 9, light feeding, soil pH 6.0 to 6.5, and fruit in 5 to 6 years. Serbian Gold, Vranja, and Meech's Prolific are added.
+- Mulberry, pawpaw, American persimmon, and hazelnut cite a reference for every value (#78). Checking them corrected:
+  - mulberry: low water, trees 4.6 m apart each way, and fruit in 3 to 4 years. Illinois Everbearing, Northrop, and Cornell's five best red mulberries (Hicks Everbearing, Johnson, Stubbs, Townsend, and Travis) are added;
+  - pawpaw: hardiness zones 5 to 9, moderate feeding, soil pH 5.5 to 7.0, and trees 4.5 to 9 m tall that fruit in 4 to 8 years. The advice to plant two varieties within about 9 m of each other is removed, as no source gives that distance;
+  - American persimmon: hardiness zones 4 to 9, low water, and trees 6.1 m apart each way. Its soil pH is removed, as no source we could read gives it. Killen, Miller, Woolbright, Ennis, Hicks, Juhl, Claypool, Dollywood, C-100, Meader, and Morris Burton are added, and the Prok and Yates notes now say only what their sources do;
+  - hazelnut: low water once established and soil pH 5.6 to 7.5. Arb4-3 and HHC2 are added, and each UMHDI selection's note now describes its nuts and bush from UMHDI's trial report.
 
 ### Documentation
 

@@ -44,11 +44,9 @@ varieties:
     name: Balaton
     notes: Recommended by Cornell; ripens after Montmorency.
 notes: Tart or pie cherry, such as Montmorency. Self-fruitful, so one tree is enough, and hardier than sweet cherry. Sweet and sour cherries cannot pollinate each other. North Star and Meteor are natural dwarfs. Prune every year, or the tree grows too dense. Trees bear in 3 to 5 years. Crop coefficients from FAO-56 Table 12 (cherries).
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: psu-cherries
     fields: [names, frostTolerance, hardinessZones, windows, rootstocks, notes]
   - id: ncsu-sour-cherry

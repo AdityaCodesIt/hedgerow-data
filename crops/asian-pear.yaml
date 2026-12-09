@@ -11,20 +11,21 @@ frostTolerance: hardy
 hardinessZones: { min: 5, max: 8 }
 sun: full
 water: moderate
-feeding: moderate
+feeding: light
 spacingCm:
-  inRow: 610
-  betweenRows: 610
+  inRow: 460
+  betweenRows: 460
 rootstocks:
   standard:
-    spacingCm: { inRow: 610, betweenRows: 610 }
+    spacingCm: { inRow: 460, betweenRows: 460 }
+    yearsToFruit: { min: 3, max: 4 }
     named:
       - id: calleryana
         name: Calleryana (Pyrus calleryana)
-        notes: Good in California and the Southeast, but lacks winter hardiness in most colder areas.
+        notes: A good rootstock in California, but not hardy enough for most colder areas; it takes about -12 °C.
       - id: betulifolia
         name: Betulifolia (Pyrus betulifolia)
-        notes: Takes every Asian pear variety; vigorous and tolerates heavy, wet soil.
+        notes: The usual choice for vigor and large fruit, and it tolerates wet soil. It takes about -18 to -23 °C, depending on where the seed came from.
 soilPh: { min: 6.0, max: 6.5 }
 cropCoefficients:
   initial: 0.45
@@ -33,20 +34,36 @@ cropCoefficients:
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
 varieties:
-  - id: asian-pear-hosui
-    name: Hosui
-    notes: Large russet fruit of excellent quality; thin the fruit for size. Ripens mid to late August.
   - id: asian-pear-kosui
     name: Kosui
-    notes: Small to medium, apple-shaped brown fruit; ripens mid to late August.
+    notes: Small, flat, sweet, bronze-russet fruit with tender skin; among the earliest to ripen.
   - id: asian-pear-shinseiki
     name: Shinseiki
-    notes: Also called New Century. Partly self-fruitful; sweet, yellow fruit ripens early to mid August.
-  - id: asian-pear-olympic
-    name: Olympic
-    notes: Also called Korean Giant. Large, late, golden russet fruit.
-notes: Partly self-fruitful, but crops much better with two or more varieties planted together. About as winter hardy as Bosc pear, to roughly -29 °C, though less hardy than Bartlett. The crisp fruit has tender skin that bruises easily. European pear rootstocks such as OHxF 87 and 97 also take it and dwarf it somewhat. Values from University of California, North Carolina State, Georgia, and Penn State extension guides; crop coefficients from FAO-56 Table 12 (pears).
-sources:
-  - source: wikidata
+    notes: Round, firm, yellow fruit that keeps up to three months; it sets crops alone in California's San Joaquin Valley.
+  - id: asian-pear-hosui
+    name: Hosui
+    notes: Very large, juicy, sweet, bronze-skinned fruit on a vigorous tree, but very prone to fire blight.
+  - id: asian-pear-20th-century
+    name: 20th Century (Nijisseiki)
+    notes: UC ranks it first in Japan and California, for flavor and for sales; partly self-fruitful. Badly dwarfed on European pear roots, so grow it on Pyrus betulifolia.
+  - id: asian-pear-chojuro
+    name: Chojuro
+    notes: Firm, brown to orange fruit that keeps five months; very productive, and it tends to set too many fruit. Pick at the first yellow-brown color, or it bruises.
+  - id: asian-pear-shinko
+    name: Shinko
+    notes: Large, bronze-russet fruit, best in hot summers; bears every year and is nearly resistant to fire blight.
+notes: Partly self-fruitful, but crops better with two or more varieties planted together, and needs a second where bloom-time weather is cool. About as winter hardy as Bosc pear, to about -29 °C, but less hardy than Bartlett. Thin to one or two fruit per spur for size and a crop every year. The tender skin bruises and darkens after rough handling. On European pear roots most Japanese varieties grow about half size. Crop coefficients from FAO-56 Table 12 (pears).
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation
+  - id: ncsu-asian-pear
+    fields:
+      [names, habit, use, lifeCycle, frostTolerance, hardinessZones, sun, spacingCm, rootstocks]
+  - id: uc-asian-pears
+    fields: [rootstocks, varieties, notes]
+  - id: okstate-hla6257
+    fields: [water, feeding, varieties]
+  - id: cornell-fruit-guide
+    fields: [soilPh, windows]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

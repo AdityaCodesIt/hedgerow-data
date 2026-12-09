@@ -53,11 +53,9 @@ varieties:
     name: Nectacrest
     notes: White flesh.
 notes: A peach with smooth, hairless skin, from a single recessive gene, grown the same way. Like peach it blooms early, so spring frost can take the crop, and like all stone fruit it is prone to brown rot. Fruits on last year's wood, so prune every year to an open centre, between bud swell and petal fall. Crop coefficients from López-Urrea et al. (2024).
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: ncsu-peach
     fields: [names, habit, use, lifeCycle, frostTolerance, hardinessZones, sun, notes]
   - id: usu-peach

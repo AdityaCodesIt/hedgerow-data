@@ -35,11 +35,9 @@ varieties:
     daysToMaturity: { min: 100, max: 100 }
     notes: A traditional field pumpkin; fruits weigh about 20 pounds.
 notes: Needs a lot of room. Count back from your first frost so fruit ripens in time; harvest when the skin is hard and the stem starts to dry.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: umd-pumpkins
     fields:
       [

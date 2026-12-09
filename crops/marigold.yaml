@@ -30,7 +30,6 @@ windows:
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
 daysToMaturity: { min: 50, max: 60 }
 notes: French marigold, the kind used in the companion trials. Days to maturity are days to first bloom. Frost kills it. Crop coefficients from one field trial of French marigold in Brazil (Boueri et al. 2005, Irriga 10(2)); mid-season is flowering.
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

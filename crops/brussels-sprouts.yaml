@@ -42,7 +42,6 @@ varieties:
     name: Nautic
     notes: Sprouts ready from late December, holding in the field into late February west of the Cascades.
 notes: A long-season crop for a fall harvest; frost improves the flavor. Pick sprouts from the bottom of the stem up as they firm. Keep soil at pH 6.3 or above, and lime it above pH 7 where clubroot is in the soil (Oregon State). Crop coefficients from FAO-56, updated by Pereira et al. (2021).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

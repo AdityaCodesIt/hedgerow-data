@@ -24,7 +24,6 @@ windows:
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 1 }
   fallSow: { frost: first, weeksEarliest: -10, weeksLatest: -6 }
 notes: A tall celery-flavored perennial, 90 to 120 cm, for rich, fairly moist soil; shade helps in hot summers. Sow seed in late summer (10 to 6 weeks before the first frost); plant divisions in early spring. Divide clumps every 2 to 4 years, and cut off flowers for bushier growth. Zones from Johnny's Seeds, as extension guides give none. Values from Maryland, Illinois, Missouri, UNH, and Virginia Tech guides; soil pH is Virginia Tech's range for most herbs. Crop coefficients are celery's (FAO-56).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

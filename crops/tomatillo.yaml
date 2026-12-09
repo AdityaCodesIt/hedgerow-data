@@ -25,8 +25,7 @@ windows:
   indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
 daysToMaturity: { min: 60, max: 75 }
-notes: Plant at least two, since one plant does not set fruit on its own. Sprawls and keeps fruiting until frost; a stake or cage keeps the husked fruit off the ground. Too much fertilizer gives leaves instead of fruit. Days to maturity are from transplanting. Values from Utah State extension; soil pH from NC State extension. Crop coefficients are FAO-56 Table 12's values for the tomato family (Solanaceae); FAO-56 does not list tomatillo.
-sources:
-  - source: wikidata
+notes: Plant at least two, since one plant does not set fruit on its own. Sprawls and keeps fruiting until frost; a stake or cage keeps the husked fruit off the ground. Too much fertilizer gives leaves instead of fruit. Days to maturity are from transplanting. Values from Utah State extension. Crop coefficients are FAO-56 Table 12's values for the tomato family (Solanaceae); FAO-56 does not list tomatillo.
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

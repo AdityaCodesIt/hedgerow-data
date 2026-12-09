@@ -33,11 +33,9 @@ varieties:
     daysToMaturity: { min: 85, max: 85 }
     notes: An heirloom with yellow kernels on 5 to 7 inch ears; it freezes well on the cob.
 notes: Wind-pollinated, so plant a block of several short rows rather than one long row. Keep supersweet types apart from other corn, and give them warmer soil.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: umd-sweet-corn
     fields: [names, use, lifeCycle, frostTolerance, sun, feeding, spacingCm, windows, notes]
   - id: umn-sweet-corn

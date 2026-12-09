@@ -43,7 +43,6 @@ varieties:
     name: Walla Walla
     notes: Sown in late summer to overwinter west of the Cascades; plants should go into winter only about pencil-thick, or they bolt.
 notes: Bulbs form in response to day length, so choose a type for your latitude. Short-day onions suit mild-winter regions; long-day onions suit the north. Direct sowing here means planting sets (small bulbs), 2–3 cm deep. Crop coefficients from FAO-56, updated by Pereira et al. (2021), for dry onions.
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

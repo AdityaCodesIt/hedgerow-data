@@ -33,7 +33,6 @@ varieties:
     name: California Wonder
     daysToMaturity: { min: 70, max: 75 }
 notes: Slow to germinate and needs warm soil. Plant out once nights stay above about 13 °C; cold nights stall growth. Crop coefficients from FAO-56, updated by Pereira et al. (2021), for bell peppers.
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

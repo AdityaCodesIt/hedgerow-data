@@ -8,120 +8,113 @@ habit: tree
 use: fruit
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 3, max: 8 }
+hardinessZones: { min: 3, max: 9 }
 sun: full
 water: moderate
-feeding: moderate
+feeding: light
 spacingCm:
-  inRow: 420
-  betweenRows: 540
+  inRow: 370
+  betweenRows: 550
 rootstocks:
   dwarf:
-    spacingCm: { inRow: 240, betweenRows: 360 }
-    heightM: { min: 2.5, max: 3.5 }
+    spacingCm: { inRow: 210, betweenRows: 400 }
+    heightM: { min: 2.4, max: 4.3 }
     yearsToFruit: { min: 2, max: 3 }
     named:
       - id: bud-9
         name: Bud 9 (B.9)
-        sizePercent: { min: 25, max: 45 }
+        sizePercent: { min: 25, max: 35 }
         support: always
-        notes: Very winter hardy (zone 4), with the least spring-frost bud loss in Virginia Tech trials. Prone to collar rot and replant disease, so plant it on well-drained, fresh ground.
+        notes: More winter hardy than M.9 and very resistant to collar rot; the most common rootstock in Minnesota. Very prone to replant disease, so plant it on well-drained ground where apples have not just grown.
       - id: m9
         name: M.9
-        sizePercent: { min: 30, max: 50 }
+        sizePercent: { min: 30, max: 40 }
         support: always
-        notes: Brittle roots, so stake it for life; extremely sensitive to fire blight. Occasionally winter injured in Kentucky, and among the least cold hardy in Cornell and Virginia Tech trials.
+        notes: Brittle roots, so stake it for life; very prone to fire blight. Needs soil that holds water yet drains well. Occasionally winter injured in Kentucky.
       - id: g41
         name: G.41
-        sizePercent: { min: 30, max: 45 }
+        sizePercent: { min: 30, max: 40 }
         support: always
-        notes: Winter hardy; tolerates fire blight, collar rot, woolly apple aphid, and replant disease. Needs irrigation on light soils.
+        notes: Very cold hardy; resists collar rot, fire blight, and woolly apple aphid and tolerates replant disease. The graft union is brittle for the first few seasons, so support the tree.
       - id: g11
         name: G.11
-        sizePercent: { min: 35, max: 50 }
+        sizePercent: { min: 35, max: 45 }
         support: always
-        notes: Between M.9 and M.26 in size; winter hardy (zone 4 to 5) and resists fire blight and collar rot, but not woolly apple aphid.
+        notes: Between M.9 and M.26 in size and about as productive as M.9; moderately resists fire blight and collar rot.
       - id: g16
         name: G.16
         sizePercent: { min: 35, max: 45 }
         support: always
-        notes: Like M.9 in size, with better anchorage; resists fire blight and collar rot. Use only virus-free scion wood.
-      - id: m26
-        name: M.26
-        sizePercent: { min: 40, max: 60 }
-        spacingCm: { inRow: 240, betweenRows: 490 }
-        support: always
-        notes: Very winter hardy, but very prone to fire blight and collar rot, and grows burr knots. Kentucky and New Hampshire advise a stake for life.
-      - id: g935
-        name: G.935
-        sizePercent: { min: 40, max: 55 }
-        spacingCm: { inRow: 230, betweenRows: 400 }
-        support: always
-        notes: Slightly larger than M.26 and very productive; resists fire blight and collar rot but not woolly apple aphid. Cornell found it loses winter hardiness early.
+        notes: Like M.9 in size and yield, but better anchored and less brittle; resists fire blight and tolerates collar rot. Use only virus-free scion wood.
       - id: bud-10
         name: Bud 10 (B.10)
-        sizePercent: { min: 40, max: 40 }
-        spacingCm: { inRow: 230, betweenRows: 400 }
-        notes: Cold hardy and well anchored; tolerates fire blight.
-  semiDwarf:
-    spacingCm: { inRow: 420, betweenRows: 540 }
-    heightM: { min: 3.5, max: 5 }
-    yearsToFruit: { min: 3, max: 5 }
-    named:
+        sizePercent: { min: 35, max: 40 }
+        notes: Roots better and is hardier than B.9, with better frost resistance; resists fire blight and tolerates collar rot.
+      - id: m26
+        name: M.26
+        sizePercent: { min: 40, max: 50 }
+        spacingCm: { inRow: 300, betweenRows: 460 }
+        support: always
+        notes: The most cold hardy Malling rootstock in commercial use, but very prone to fire blight and collar rot, will not take wet soil, and grows many burr knots. Stake it, at least for the first few years.
+      - id: g935
+        name: G.935
+        sizePercent: { min: 40, max: 50 }
+        support: always
+        notes: Slightly larger than M.26 and very productive; very cold hardy and resists collar rot and fire blight, but not woolly apple aphid.
       - id: g202
         name: G.202
-        sizePercent: { min: 50, max: 55 }
-        notes: Resists fire blight, collar rot, and woolly apple aphid.
+        sizePercent: { min: 40, max: 50 }
+        notes: Between M.26 and G.11 in size and less productive than G.11; resists woolly apple aphid, collar rot, and fire blight. May suit a weak variety such as Honeycrisp.
+  semiDwarf:
+    spacingCm: { inRow: 370, betweenRows: 550 }
+    heightM: { min: 4.6, max: 7.3 }
+    yearsToFruit: { min: 3, max: 4 }
+    named:
       - id: g30
         name: G.30
         sizePercent: { min: 50, max: 70 }
-        notes: Very winter hardy and better anchored than M.7, but the graft union is weak in early years with some varieties; support depends on the site.
+        notes: Very winter hardy, better anchored than M.7, and fruits a year or two sooner. The graft union is weak in early years with some varieties, among them Gala and Honeycrisp; whether it needs support depends on the site.
       - id: m7
         name: M.7
-        sizePercent: { min: 60, max: 90 }
-        spacingCm: { inRow: 360, betweenRows: 600 }
+        sizePercent: { min: 60, max: 70 }
         support: young
-        notes: Cold hardy and tolerates many soils, but not heavy clay; shallow roots and many suckers. Stake it for the first four or five years.
+        notes: Cold hardy and somewhat drought tolerant; best on deep, well-drained soil, as a restrictive layer leaves it poorly anchored. Suckers badly. Stake it for the first four or five years.
       - id: g969
         name: G.969
         sizePercent: { min: 60, max: 70 }
         support: none
-        notes: Winter hardy, with few suckers or burr knots; tolerates fire blight, collar rot, and woolly apple aphid.
+        notes: Free-standing, with good cold hardiness; resists fire blight, collar rot, and woolly apple aphid.
       - id: g890
         name: G.890
-        sizePercent: { min: 60, max: 80 }
+        sizePercent: { min: 70, max: 80 }
         support: none
-        notes: Cold hardy and very productive; resists fire blight, collar rot, and woolly apple aphid.
+        notes: Free-standing and winter hardy, with few suckers; resists fire blight, collar rot, and woolly apple aphid and tolerates replant disease.
       - id: mm106
         name: MM.106
-        sizePercent: { min: 60, max: 80 }
+        sizePercent: { min: 70, max: 80 }
+        spacingCm: { inRow: 550, betweenRows: 730 }
         support: none
-        notes: Well anchored and productive, but prone to collar and root rot, so not for poorly drained soil, and to injury from early winter freezes.
+        notes: Well anchored and very productive, but prone to collar rot and to injury from early winter freezes, so not for poorly drained soil.
       - id: mm111
         name: MM.111
-        sizePercent: { min: 70, max: 90 }
-        spacingCm: { inRow: 550, betweenRows: 790 }
+        sizePercent: { min: 80, max: 90 }
+        spacingCm: { inRow: 550, betweenRows: 730 }
         support: none
-        notes: Very cold hardy (zone 3 to 4) and the best semi-dwarf for heavy soil; tolerates drier soil and resists woolly apple aphid. Slow to come into bearing.
+        notes: The best semi-dwarf for heavy soil; drought tolerant, well anchored, and resists woolly apple aphid. Moderately hardy and slow to bear.
       - id: bud-118
         name: Bud 118 (B.118)
-        sizePercent: { min: 75, max: 90 }
+        sizePercent: { min: 90, max: 90 }
         support: none
-        notes: Extremely winter hardy (zone 3), well anchored, and productive; suits spur-type varieties and poor soil.
+        notes: Very winter hardy, well anchored, and productive; grows well in most soils.
   standard:
-    spacingCm: { inRow: 750, betweenRows: 900 }
-    heightM: { min: 6, max: 9 }
+    spacingCm: { inRow: 610, betweenRows: 760 }
+    heightM: { min: 6.1, max: 9.1 }
     yearsToFruit: { min: 5, max: 8 }
     named:
-      - id: antonovka
-        name: Antonovka
-        sizePercent: { min: 100, max: 100 }
-        spacingCm: { inRow: 610, betweenRows: 910 }
-        notes: A hardy Russian seedling rootstock for full-size trees, rated to zone 3; the hardiest of the common apple rootstocks.
       - id: apple-seedling
         name: Seedling
         sizePercent: { min: 100, max: 100 }
-        notes: Grown from seed of a hardy variety (zone 3); excellent hardiness, anchorage, and soil tolerance.
+        notes: Grown from seed of a hardy variety such as McIntosh, so trees vary, but they are usually very hardy, well anchored, and suited to many soils.
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.35
@@ -133,6 +126,7 @@ windows:
 varieties:
   - id: apple-honeycrisp
     name: Honeycrisp
+    notes: Extremely crisp and juicy, slow to brown, and keeps seven months or more; very cold hardy, but less suited to hot summers.
   - id: apple-williams-pride
     name: Williams Pride
     notes: Resists apple scab; the earliest to ripen of Cornell's picks.
@@ -141,33 +135,62 @@ varieties:
     notes: Resists apple scab; easy to prune and sets fruit most years.
   - id: apple-gala
     name: Gala
-    notes: Prone to fire blight.
+    notes: Especially prone to fire blight.
   - id: apple-jonamac
     name: Jonamac
     notes: Easy to prune and sets fruit most years.
   - id: apple-freedom
     name: Freedom
-    notes: Very resistant to apple scab, so it needs less spraying than McIntosh.
+    notes: Resists apple scab, so it needs less spraying than McIntosh.
   - id: apple-priscilla
     name: Priscilla
     notes: Resists apple scab.
   - id: apple-liberty
     name: Liberty
-    notes: Very resistant to apple scab and cedar-apple rust; Cornell suggests it in place of McIntosh.
+    notes: Resists apple scab and is very resistant to cedar-apple rust; Cornell suggests it in place of McIntosh.
   - id: apple-empire
     name: Empire
     notes: Easy to prune and sets fruit most years.
   - id: apple-golden-delicious
     name: Golden Delicious
-    notes: Grows a clear central leader with wide crotches, so it is easy to prune; prone to cedar-apple rust.
+    notes: Easy to prune and sets fruit most years, but prone to cedar-apple rust.
   - id: apple-keepsake
     name: Keepsake
     notes: Late ripening.
   - id: apple-goldrush
     name: GoldRush
-    notes: Very resistant to apple scab; the latest to ripen of Cornell's picks, and sets fruit most years.
-notes: The rootstock sets the final size, so check it when buying; the default spacing is for a semi-dwarf tree. Most apples need a second variety nearby that blooms at the same time; plant three, as a few (Jonagold, Rhode Island Greening) give pollen that sets no fruit. Trees start fruiting in two to five years. Thin fruit to one every 10 to 15 cm within a month of bloom, or the tree crops only every other year. Varieties from Cornell. Crop coefficients from López-Urrea et al. (2024).
-sources:
-  - source: wikidata
+    notes: Resists apple scab; the latest to ripen of Cornell's picks, and sets fruit most years.
+notes: The rootstock sets the final size, so check it when buying; the default spacing is for a semi-dwarf tree. Most apples need a second variety within about 30 m that blooms at the same time; plant three, as a few (Jonagold, Rhode Island Greening) give pollen that sets no fruit. Dwarf trees bear in 2 or 3 years, standard ones in up to 8. Thin marble-size fruit to one per cluster, 10 to 15 cm apart, or the tree crops only every other year. Crop coefficients from López-Urrea et al. (2024).
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation
+  - id: ncsu-apple
+    fields: [names, habit, use, lifeCycle, hardinessZones, rootstocks]
+  - id: usu-tree-browser-apple
+    fields: [hardinessZones]
+  - id: umn-apple
+    fields:
+      [
+        frostTolerance,
+        hardinessZones,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        rootstocks,
+        soilPh,
+        varieties,
+        notes,
+      ]
+  - id: usu-apple
+    fields: [feeding, varieties, notes]
+  - id: cornell-fruit-guide
+    fields: [spacingCm, rootstocks, windows, varieties, notes]
+  - id: uky-ho82
+    fields: [rootstocks, varieties]
+  - id: wisc-a3561
+    fields: [rootstocks]
+  - id: lopez-urrea-2024
+    fields: [cropCoefficients, notes]
+  - id: fao-56
+    fields: [cropCoefficients]

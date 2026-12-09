@@ -25,7 +25,6 @@ windows:
   directSow: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
 daysToMaturity: { min: 120, max: 120 }
 notes: Scorzonera, a long black-skinned root grown like salsify. Needs deep, loose soil worked 45 to 60 cm down for straight roots, and even moisture. Values from Utah State extension. Sow 2 to 4 weeks before the last frost, once the soil is 4 °C; from a gardening site (Harvest to Table), as extension guides give no weeks. Crop coefficients are FAO-56 Table 12's root and tuber group values. Unlike salsify it is a perennial, though grown like salsify (Oregon State).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

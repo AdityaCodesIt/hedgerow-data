@@ -1,7 +1,8 @@
 # Every guide, paper, database, and regulation the dataset cites, once each.
-# A reference is not a data source: the facts are written in our own words,
-# and sources.yaml lists where data comes from. Entries cite these by id in
-# `references`; the free-text `reference` beside it stays for readers.
+# Facts are taken from them and written in our own words; the one exception
+# is Wikidata (CC0), whose scientific names and families are used as is.
+# Entries cite these by id in `references`; the free-text `reference` beside
+# it stays for readers.
 #
 #   kind      extension | journal | report | database | regulation | catalog
 #             (catalog: a seed company's page, for variety facts only)
@@ -666,6 +667,12 @@
   terms: © Elsevier. Facts only, in our own words.
 
 # Databases and regulations
+- id: wikidata
+  title: Wikidata
+  publisher: Wikimedia Foundation
+  kind: database
+  url: https://www.wikidata.org/
+  terms: CC0 1.0. The one source whose data we copy as is (scientific names and families); every other reference backs facts in our own words.
 - id: eppo-gd
   title: EPPO Global Database
   publisher: European and Mediterranean Plant Protection Organization (EPPO)
@@ -1036,3 +1043,198 @@
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/prunus-domestica/
+- id: ncsu-apple
+  title: Malus domestica (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/malus-domestica/
+- id: ncsu-pear
+  title: Pyrus communis (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/pyrus-communis/
+- id: ncsu-asian-pear
+  title: Pyrus pyrifolia (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/pyrus-pyrifolia/
+- id: usu-tree-browser-apple
+  title: Apple (Tree Browser)
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/treebrowser/catalog/apple
+- id: usu-tree-browser-quince
+  title: Quince (Tree Browser)
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/treebrowser/catalog/quince
+- id: usu-apple
+  title: Apple production and variety recommendations for the Utah home garden
+  publisher: Utah State University Extension
+  authors: T. Beddes, M. Pace, B. Black
+  year: 2012
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/apple-production-and-variety-recommendations-for-the-utah-home-garden
+- id: umn-apple
+  title: Growing apples in the home garden
+  publisher: University of Minnesota Extension
+  authors: M. Schuh, M. Wimmer, E. E. Hoover, E. S. Tepe, A. Klodd, D. Foulk
+  kind: extension
+  url: https://extension.umn.edu/fruit/growing-apples
+- id: umn-pear
+  title: Growing pears in the home garden
+  publisher: University of Minnesota Extension
+  authors: E. E. Hoover, E. S. Tepe, D. Foulk
+  kind: extension
+  url: https://extension.umn.edu/fruit/growing-pears-home-garden
+- id: wisc-a3561
+  title: Rootstocks for fruit trees in Wisconsin (A3561)
+  publisher: University of Wisconsin-Extension
+  authors: T. R. Roper
+  kind: extension
+  url: https://barron.extension.wisc.edu/files/2023/02/Rootstocks-fro-Fruit-Trees-in-Wisconsin.pdf
+- id: okstate-hla6257
+  title: Growing and producing pears in Oklahoma (HLA-6257)
+  publisher: Oklahoma Cooperative Extension Service
+  authors: E. T. Stafne, B. Carroll
+  kind: extension
+  url: https://pods.okstate.edu/fact-sheets/HLA-6257pod.pdf
+- id: uc-asian-pears
+  title: Asian pears
+  publisher: University of California Small Farm Center
+  authors: J. A. Beutel
+  year: 1989
+  kind: extension
+  url: https://ucanr.edu/program/uc-small-farms-network/asian-pears
+- id: rhs-quince
+  title: How to grow quinces
+  publisher: Royal Horticultural Society
+  kind: extension
+  url: https://www.rhs.org.uk/fruit/quince/grow-your-own
+- id: ncsu-mulberry
+  title: Morus alba (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/morus-alba/
+- id: usu-tree-browser-mulberry
+  title: Mulberry, White (Tree Browser)
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/treebrowser/catalog/mulberry-white
+- id: wisc-uncommon-mulberry
+  title: Mulberry (Uncommon Fruits)
+  publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
+  kind: extension
+  url: https://uncommonfruit.cias.wisc.edu/mulberry/
+- id: uog-mulberry
+  title: Mulberry (draft)
+  publisher: University of Guam Cooperative Extension & Outreach
+  kind: extension
+  url: https://projects.sare.org/wp-content/uploads/Mulberry-Publication.pdf
+- id: rhs-mulberry
+  title: How to grow mulberries
+  publisher: Royal Horticultural Society
+  kind: extension
+  url: https://www.rhs.org.uk/fruit/mulberries/grow-your-own
+- id: ncsu-pawpaw
+  title: Asimina triloba (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/asimina-triloba/
+- id: aces-anr-3095
+  title: Pawpaw production guide (ANR-3095)
+  publisher: Alabama Cooperative Extension System
+  kind: extension
+  url: https://www.aces.edu/blog/topics/crop-production/pawpaw-production-guide/
+- id: uga-pawpaw
+  title: 'Did you know you can grow: Pawpaw'
+  publisher: University of Georgia CAES Field Report
+  authors: M. Reavis
+  kind: extension
+  url: https://fieldreport.caes.uga.edu/features/did-you-know-you-can-grow-pawpaw/
+- id: purdue-ho220
+  title: Growing pawpaws (HO-220)
+  publisher: Purdue University Cooperative Extension Service
+  authors: P. Bordelon
+  year: 2001
+  kind: extension
+  url: https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-220-w.html
+- id: ncsu-persimmon
+  title: Diospyros virginiana (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/diospyros-virginiana/
+- id: purdue-ho108
+  title: Persimmons (HO-108)
+  publisher: Purdue University Cooperative Extension Service
+  kind: extension
+  url: https://www.arboretum.purdue.edu/explorer/wp-content/uploads/sites/2/2023/01/HO-108.pdf
+- id: ut-d234
+  title: Persimmons for Tennessee gardens and landscapes (D 234-D)
+  publisher: University of Tennessee Extension
+  kind: extension
+  url: https://uthort.tennessee.edu/wp-content/uploads/sites/228/2025/03/D234D-Persimmon.pdf
+- id: uga-c784
+  title: Home garden persimmons (Circular 784)
+  publisher: University of Georgia Cooperative Extension
+  authors: G. Krewer, D. L. Horton
+  year: 2022
+  kind: extension
+  url: https://fieldreport.caes.uga.edu/publications/C784/home-garden-persimmons/
+- id: illinois-persimmon
+  title: 'Diversify your orchard: grow persimmons for a holiday season harvest'
+  publisher: University of Illinois Extension
+  year: 2023
+  kind: extension
+  url: https://extension.illinois.edu/blogs/flowers-fruits-and-frass/2023-12-15-diversify-your-orchard-grow-persimmons-holiday-season
+- id: umhdi-choosing-plants
+  title: 'Hazelnuts 101, fact sheet 1: choosing hazelnut plants'
+  publisher: Upper Midwest Hazelnut Development Initiative (University of Wisconsin, University of Minnesota)
+  authors: J. Fischbach, L. Braun
+  year: 2020
+  kind: extension
+  url: https://cropsandsoils.extension.wisc.edu/files/2023/07/fact_sheet_series_1_choosing_plants_jan_2020.pdf
+- id: umhdi-establishment
+  title: 'Hazelnuts 101, fact sheet 2: establishing hazelnut plants'
+  publisher: Upper Midwest Hazelnut Development Initiative (University of Wisconsin, University of Minnesota)
+  kind: extension
+  url: https://cropsandsoils.extension.wisc.edu/files/2023/07/fact_sheet_series_2_establishment_final_jan_22.pdf
+- id: umhdi-selections
+  title: Upper Midwest Hazelnut Development Initiative 1st generation selections
+  publisher: Upper Midwest Hazelnut Development Initiative
+  year: 2019
+  kind: report
+  url: https://projects.sare.org/media/pdf/U/M/H/UMHDI-Top-Plants-Description_Jan-29-2019.pdf
+- id: sare-hazelnut-guide
+  title: Hybrid hazelnut production guide for the Upper Midwest
+  publisher: SARE
+  authors: L. Braun, J. Jensen
+  year: 2015
+  kind: extension
+  url: https://projects.sare.org/wp-content/uploads/996763hazel-production-guide-v-3-jan-2015-final.pdf
+- id: usfs-hybrid-hazelnuts
+  title: 'Hybrid hazelnuts: an agroforestry opportunity'
+  publisher: USDA National Agroforestry Center
+  kind: extension
+  url: https://www.fs.usda.gov/nac/assets/documents/morepublications/sfp4_HybridHazelnuts.pdf
+- id: ncsu-hazelnut
+  title: Corylus americana (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/corylus-americana/
+- id: pereira-2024
+  title: Single and basal crop coefficients for estimation of water use of tree and vine woody crops with consideration of fraction of ground cover, height, and training system for Mediterranean and warm temperate fruit and leaf crops
+  publisher: Irrigation Science 42:1019-1058
+  authors: L. S. Pereira, P. Paredes, C. M. Oliveira, F. Montoya, R. López-Urrea, M. Salman
+  year: 2024
+  kind: journal
+  url: https://doi.org/10.1007/s00271-023-00901-7
+  terms: Open access under CC BY 4.0. Facts only, in our own words.
+- id: paredes-2024
+  title: Single and basal crop coefficients for estimation of water requirements of subtropical and tropical orchards and plantations with consideration of fraction of ground cover, height, and training system
+  publisher: Irrigation Science 42:1059-1097
+  authors: P. Paredes, M. T. Petry, C. M. Oliveira, F. Montoya, R. López-Urrea, L. S. Pereira
+  year: 2024
+  kind: journal
+  url: https://doi.org/10.1007/s00271-024-00925-7
+  terms: Open access under CC BY 4.0. Facts only, in our own words.

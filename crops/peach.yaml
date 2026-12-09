@@ -85,11 +85,9 @@ varieties:
     name: Eden
     notes: White flesh; the latest of Cornell's white picks.
 notes: Most varieties are self-fruitful, so one tree is enough; J.H. Hale is an exception. It blooms early, so a late spring frost can take the crop; plant on raised ground, where cold air drains away. Most varieties are hardy to about -23 °C, a few to -29 °C. Fruits on last year's wood, so prune every year to an open centre, between bud swell and petal fall. Crop coefficients by tree vigour from López-Urrea et al. (2024); semi-dwarf spacing is standard spacing scaled by rootstock size.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: ncsu-peach
     fields: [names, habit, use, lifeCycle, frostTolerance, hardinessZones, sun, rootstocks]
   - id: usu-peach

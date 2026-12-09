@@ -30,7 +30,6 @@ varieties:
     name: Autumn Magic
     notes: Compact, with large, abundant fruit clusters and fall color.
 notes: Black chokeberry, a native shrub that spreads to 2 to 3 m across, with tart, dark berries for juice and jam. Self-compatible, though a second variety can improve fruit set. Fruits best in full sun. Values from Illinois, Minnesota, and Oregon State guides; crop coefficients from FAO-56 Table 12 (berries, bushes).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

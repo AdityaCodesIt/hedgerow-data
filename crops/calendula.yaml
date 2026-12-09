@@ -29,7 +29,6 @@ windows:
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 0 }
 daysToMaturity: { min: 45, max: 60 }
 notes: Pot marigold. Flowers best in cool weather and may stall in midsummer heat; cut back and it blooms again in fall. Days to maturity are days to first bloom. Soil temperature for sowing from UNH Extension, "How to grow calendula". Crop coefficients are FAO-56's small-vegetable group values, a general guideline, as no study measures calendula; Pereira et al. (2024) found herbs fall in the vegetables' range.
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

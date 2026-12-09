@@ -34,7 +34,6 @@ varieties:
     name: Black Beauty
     daysToMaturity: { min: 50, max: 60 }
 notes: Bush-type plants, including zucchini. Pick fruit young and often; one or two plants feed most households. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

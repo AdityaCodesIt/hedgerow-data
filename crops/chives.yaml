@@ -29,11 +29,9 @@ windows:
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 1 }
 daysToMaturity: { min: 60, max: 60 }
 notes: Cut leaves to a few centimetres above the soil and they regrow all season. Divide clumps every three or four years. The flowers are edible too. Crop coefficients are green onions' (Pereira et al. 2021), with FAO-56's small-vegetable initial value; no study lists chives.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: umd-chives
     fields: [names, habit, use, lifeCycle, frostTolerance, sun, notes]
   - id: umn-chives

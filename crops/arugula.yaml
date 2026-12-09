@@ -41,7 +41,6 @@ varieties:
     name: Tuscan
     notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: Fast and frost tolerant. Sow every two to three weeks for a steady supply, and cut leaves young; older leaves grow strong and bitter. Heat above about 27 °C and dry soil make it bolt, so light shade helps in summer. Values from Wisconsin, Utah State, Clemson, and Maryland extension guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0). Soil pH from Oregon State.
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

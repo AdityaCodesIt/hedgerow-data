@@ -30,7 +30,6 @@ varieties:
     name: Pembina
     notes: Among the best flavoured (Cornell).
 notes: Also called saskatoon or juneberry. A native shrub, 2 to 3 m, with blueberry-like fruit in early summer. Self-fruitful, very hardy, takes pH 8. Best in full sun, not clay. Bears lightly at 2 years, fully by 8, for up to 20. Fruit forms on 2- to 4-year-old stems; cut out a third of the old wood each late winter. Drip watering limits leaf spot; net against birds. Values from Utah State, Wisconsin, Montana, and Cornell. Crop coefficients are highbush blueberry's, as a guideline.
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

@@ -28,11 +28,9 @@ varieties:
     name: Victoria
     notes: Green stalks speckled pink to red; sends up flower stalks often and young, so cut them out.
 notes: Planted as dormant crowns in early spring, buds 2.5 to 5 cm deep. Eat only the stalks; the leaves are poisonous. Skip harvest the first year, then pull stalks in spring and early summer, about 8 weeks once established. Cut out flower stalks. Needs a cold winter (500 hours between -2 and 4 °C) and does poorly in hot, humid summers. Crop coefficients are FAO-56 Table 12's values for perennial vegetables with winter dormancy; FAO-56 does not list rhubarb.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: umn-rhubarb
     fields:
       [names, use, lifeCycle, frostTolerance, hardinessZones, sun, water, feeding, spacingCm, notes]

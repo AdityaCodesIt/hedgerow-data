@@ -48,11 +48,9 @@ varieties:
     name: YaYa
     notes: Early, with mild, crisp roots 5 to 6 inches long.
 notes: Sow where it will grow; carrots do not transplant. Keep the seedbed moist until seedlings appear, and thin to the in-row spacing. Grown as an annual; it flowers in its second year.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: umd-carrots
     fields:
       [

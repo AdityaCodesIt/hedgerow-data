@@ -26,7 +26,6 @@ windows:
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
 daysToMaturity: { min: 120, max: 180 }
 notes: Grown from rhizome pieces with two or more buds, sprouted indoors in warm, moist mix first. Frost kills it, so outdoors it grows only between frosts and gives tender baby ginger; for mature rhizomes grow it in a pot and bring it in when nights fall below 10 °C. Wisconsin's zone 8 is too cold for it. Part sun, steady moisture, nitrogen every 6 to 8 weeks. Values from NC State, Virginia Tech, and Wisconsin guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228.
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

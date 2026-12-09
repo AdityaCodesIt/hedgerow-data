@@ -9,24 +9,18 @@ the Hedgerow app to contribute: everything here is YAML.
   facts and can be shared freely; the wording of a book, website, or seed
   packet cannot. Never copy sentences or tables. `npm run check:wording`
   compares each value that cites a reference with the page it points to and
-  flags 8 or more words in a row shared with it; it runs in CI when pests or
-  companions change, and weekly.
-- **Compatible sources only.** Use public-domain or CC0 sources, extension
-  service guides and seed packets as cross-checks, and your own records. Do
-  not import from share-alike (CC BY-SA) or non-commercial sources such as
+  flags 8 or more words in a row shared with it. In CI a pull request checks
+  only the values it adds or changes (`npm run check:wording -- --base
+origin/main` does the same locally); the weekly run checks them all.
+- **Copy nothing but CC0 or public-domain data.** Facts from extension
+  guides, papers, and seed packets are restated in your own words and cited.
+  Data used as is must be CC0 or public domain, as Wikidata's taxonomy is.
+  Do not import from share-alike (CC BY-SA) or non-commercial sources such as
   Growstuff, Permapeople, Practical Plants, or PFAF: they would force the
   whole dataset to change license.
 - **Cite every value.** Every value a crop has, from its spacing and sowing
   windows to its soil pH and crop coefficients, cites the guide, paper, or
   database it comes from in `references` (see "Citing guides and papers").
-- **Name the source.** Every crop lists its `sources`; add a new source to
-  `sources.yaml` before using it. A source needs a license the validator
-  allows (CC0-1.0 or public domain) and a kind:
-  - `reference`: authoritative taxonomy such as Wikidata or USDA PLANTS. Each
-    crop's scientific name and family must be credited to one.
-  - `curation`: values contributors wrote and checked in their own words.
-  - `bootstrap`: a starting point such as the OpenFarm archive. It counts only
-    alongside `curation`, meaning someone checked it.
 - **Names are checked against Wikidata.** `npm run verify:wikidata` (and CI on
   every crop change) confirms each scientific name exists there and has the
   family we list.
@@ -76,7 +70,7 @@ merely because it is less popular.
 Releases follow semver, and apps importing the catalog rely on it:
 
 - **Minor (0.x → 0.x+1, or 1.2 → 1.3):** adding crops, varieties, families,
-  sources, companion pairs, optional fields, or new values in a list such as
+  references, companion pairs, optional fields, or new values in a list such as
   `use` or `habit`. Apps must ignore fields they do not know and skip a crop
   they cannot read, rather than refuse the whole file.
 - **Major:** removing or renaming a field, an id, or a list value; making an
@@ -89,7 +83,7 @@ A pair in `companions.yaml` names two crops, what the pairing does
 traditional), where it was shown (`shownIn`, with USDA hardiness zones), and
 for research or extension evidence a `reference` to the study or extension
 guide. Write the reason in your own words; extension pages and papers are
-references, not sources, because they are not CC0. Advice that only appears
+references whose facts we restate, because their wording is not CC0. Advice that only appears
 in gardening charts is `traditional`. A pair that deters, traps, or draws
 the enemies of a pest in `pests.yaml` names it in `pests`.
 
@@ -100,9 +94,8 @@ Every guide, paper, database, or regulation behind a value is listed once in
 needs: an `id`, its `title`, `publisher`, `authors` and `year` where known,
 its `kind` (extension, journal, report, database, regulation, or catalog),
 and its `url`. A `catalog` is a seed company's page: cite one only for a
-variety fact that extension guides and papers do not give. A source in `sources.yaml` follows `schema/source.schema.json`: an
-`id`, `name`, `kind`, a CC0-compatible `license`, and its `url`. The
-validator checks both files against their schemas. Prefer a DOI (`https://doi.org/...`) for a paper.
+variety fact that extension guides and papers do not give. The
+validator checks the file against that schema. Prefer a DOI (`https://doi.org/...`) for a paper.
 Leave the url out only when no checkable address exists, and say why in
 `note`; record a publisher's reuse terms in `terms` when it states them, or
 that it states none.
@@ -117,19 +110,20 @@ and the fields it supports:
 
 ```yaml
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: usu-almonds
     fields: [spacingCm, hardinessZones, windows, notes]
   - id: lopez-urrea-2024
     fields: [cropCoefficients]
 ```
 
-Every value field the crop has must be cited, by a reference or by a
-`reference` source in `sources` (Wikidata for `scientificName` and
-`family`). `hand-curation` says who wrote a value, not where it comes from,
-so it does not count. `notes` are cited too: the facts in them come from
-somewhere. The validator rejects a field with no citation and a citation of
-a field the crop does not have. Crops written before this rule are listed
-under `references` in `npm run report` until they are cited (#78). A weekly
+Every crop cites Wikidata for `scientificName` and `family`. Every other
+value field the crop has must be cited too, `notes` included: the facts in
+them come from somewhere. The validator rejects a field with no citation and
+a citation of a field the crop does not have. Crops written before this rule
+cite only their taxonomy and are listed under `references` in
+`npm run report` until they are cited (#78). A weekly
 workflow checks every url and fails on one that no longer answers.
 
 A reference is not a data source. Read it, then write the facts in your own
@@ -312,7 +306,7 @@ merging:
   package a pull request adds and fails on a known-bad one; the lockfile check
   keeps every package on the npm registry.
 - **Check the values, not only the format.** CI checks the schema and the
-  sources' licenses, not whether advice is safe. Be wary of pest controls,
+  citations, not whether advice is safe. Be wary of pest controls,
   products, and rates that are unusual, conventional where an organic option
   exists, or not in the cited source.
 - **Icons are checked for scripts and links out,** but open a new icon to see

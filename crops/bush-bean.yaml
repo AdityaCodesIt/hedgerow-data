@@ -33,11 +33,9 @@ varieties:
     daysToMaturity: { min: 55, max: 55 }
     notes: Tolerates cooler soil, so it can be sown before most other beans.
 notes: Compact plants that need no support and crop for two to three weeks. Seed germinates poorly in soil below about 16 °C (60 °F), so wait for it to warm.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: umd-beans
     fields: [names, use, lifeCycle, frostTolerance, sun, spacingCm, windows, daysToMaturity]
   - id: umn-beans

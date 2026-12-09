@@ -39,7 +39,6 @@ varieties:
     name: Sante
     notes: A winter variety for west of the Cascades, from Oregon State's list.
 notes: Usually planted as bulb sets, 2.5 to 5 cm deep. Close spacing gives single bulbs, wider spacing clusters of up to a dozen. Lift when the tops fall over, and stop feeding by midsummer so the bulbs store. Plant in early spring or, where winters allow, in fall. Values from Utah State, Washington State, and Maryland extension guides; crop coefficients are dry onions', from FAO-56 as updated by Pereira et al. (2021).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

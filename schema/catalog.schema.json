@@ -2,10 +2,10 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/hedgerow-garden/hedgerow-data/schema/catalog.schema.json",
   "title": "Hedgerow catalog release",
-  "description": "The release file open-garden-catalog-<version>.json: every crop, family, source, companion pair, pest, and reference. Attached to each GitHub Release so apps can validate what they download. Units are metric: centimetres and degrees Celsius.",
+  "description": "The release file open-garden-catalog-<version>.json: every crop, family, companion pair, pest, and reference. Attached to each GitHub Release so apps can validate what they download. Units are metric: centimetres and degrees Celsius.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["version", "license", "units", "families", "sources", "crops", "companions"],
+  "required": ["version", "license", "units", "families", "crops", "companions"],
   "properties": {
     "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
     "license": { "const": "CC0-1.0" },
@@ -28,7 +28,6 @@
         }
       }
     },
-    "sources": { "type": "array", "items": { "$ref": "source.schema.json" } },
     "crops": { "type": "array", "items": { "$ref": "crop.schema.json" } },
     "companions": {
       "type": "array",
@@ -36,7 +35,7 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["crops", "kind", "benefits", "evidence", "reason", "shownIn", "source"],
+        "required": ["crops", "kind", "benefits", "evidence", "reason", "shownIn"],
         "properties": {
           "crops": { "type": "array", "items": { "type": "string" }, "minItems": 2, "maxItems": 2 },
           "kind": {
@@ -108,8 +107,7 @@
             "uniqueItems": true,
             "items": { "type": "string" },
             "description": "Ids from pests: the pests this pair acts on, for a pair that deters pests, traps them, draws their natural enemies, or shares them."
-          },
-          "source": { "type": "string" }
+          }
         }
       }
     },
@@ -119,17 +117,7 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": [
-          "id",
-          "names",
-          "kind",
-          "crops",
-          "signs",
-          "scout",
-          "controls",
-          "regions",
-          "source"
-        ],
+        "required": ["id", "names", "kind", "crops", "signs", "scout", "controls", "regions"],
         "properties": {
           "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
           "names": {
@@ -259,14 +247,13 @@
                 }
               }
             }
-          },
-          "source": { "type": "string" }
+          }
         }
       }
     },
     "references": {
       "type": "array",
-      "description": "Every guide, paper, database, and regulation the catalog cites, by id. Not data sources: the facts are written in our own words.",
+      "description": "Every guide, paper, database, and regulation the catalog cites, by id. Facts are written in our own words; only Wikidata's taxonomy (CC0) is used as is.",
       "items": { "$ref": "reference.schema.json" }
     }
   },

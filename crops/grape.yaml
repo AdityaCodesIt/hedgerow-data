@@ -51,7 +51,6 @@ varieties:
     name: Einset
     notes: Seedless; productive and hardy, and keeps well, though the skin is thick.
 notes: American and cold-hardy hybrid grapes for eating, juice, and wine; hardy to zone 3 to 4 (Marquette, Bluebell) or zone 5 (Concord). European wine grapes need milder winters. Needs full sun, 150 or more frost-free days, a trellis, and hard winter pruning of about 90 percent of new growth. Values from Illinois, Minnesota, Oregon State, Penn State, and Cornell guides and Fedco Trees (2026). Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1019–1058, medium-cover table grapes.
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

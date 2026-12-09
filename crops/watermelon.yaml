@@ -34,7 +34,6 @@ varieties:
     name: Sugar Baby
     daysToMaturity: { min: 75, max: 80 }
 notes: Needs heat and space; small "icebox" types such as Sugar Baby suit shorter seasons. Ripe when the spot resting on the ground turns creamy yellow and the nearest tendril dries. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

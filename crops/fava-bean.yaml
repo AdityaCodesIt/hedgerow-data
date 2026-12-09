@@ -41,7 +41,6 @@ varieties:
     name: Bell bean
     notes: A small-seeded type grown as a cover crop for nitrogen, not for pods.
 notes: Broad bean, a cool-season crop grown like peas, 60 to 120 cm tall; it takes frost to about -7 to -10 °C, the hardiest varieties to -15 °C. Spring sowing is pea's window. Where winters are mild, sow in fall; October sowings grew most in UC trials, 7 to 3 weeks before the median first frost there (NOAA). Inoculate the seed. Some people with G6PD deficiency fall seriously ill from eating the beans (favism). Values from Oregon State, UC, and USDA NRCS guides; crop coefficients from FAO-56.
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

@@ -23,11 +23,9 @@ windows:
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 0 }
 daysToMaturity: { min: 42, max: 56 }
 notes: Barely cover the seed; it needs light to germinate. Its flowers feed hoverflies and parasitoid wasps, which attack aphids and other pests. Heavy feeding gives leaves instead of flowers. Blooms fade in hot summers. Bagrada bug favors it; where that pest is dense, grow something outside the mustard family. Days to maturity are days to first bloom. Crop coefficients are FAO-56's small-vegetable values, a general guideline, as no study measures sweet alyssum.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: uw-sweet-alyssum
     fields:
       [names, habit, lifeCycle, frostTolerance, sun, water, feeding, windows, daysToMaturity, notes]

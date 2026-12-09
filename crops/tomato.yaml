@@ -34,7 +34,6 @@ varieties:
     daysToMaturity: { min: 55, max: 65 }
     spacingCm: { inRow: 45 }
 notes: Frost kills it. Wait until nights stay above 10 °C before planting out. Crop coefficients from FAO-56, updated by Pereira et al. (2021), for fresh-market tomatoes.
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation
