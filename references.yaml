@@ -861,6 +861,65 @@
   authors: D. Trinklein
   kind: extension
   url: https://extension.missouri.edu/news/cool-loving-chinese-cabbage-grows-well-in-missouri-autumns
+- id: umd-beets
+  title: Growing beets in a home garden
+  publisher: University of Maryland Extension
+  year: 2023
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-beets-home-garden
+- id: usu-beets
+  title: How to grow beets in your garden
+  publisher: Utah State University Extension
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/beets-in-the-garden
+- id: usu-parsnips
+  title: How to grow parsnips in your garden
+  publisher: Utah State University Extension
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/parsnips-in-the-garden
+- id: isu-beets
+  title: Growing beets in the home garden
+  publisher: Iowa State University Extension and Outreach
+  kind: extension
+  url: https://yardandgarden.extension.iastate.edu/how-to/growing-beets-home-garden
+- id: sdsu-parsnips
+  title: 'Parsnips: how to grow it'
+  publisher: South Dakota State University Extension
+  kind: extension
+  url: https://extension.sdstate.edu/parsnips-how-grow-it
+- id: ncsu-parsnip
+  title: Pastinaca sativa (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/pastinaca-sativa/
+- id: ncsu-rutabaga
+  title: Brassica napus (Napobrassica Group) (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/brassica-napus-napobrassica-group/
+- id: illinois-turnip
+  title: Turnip (Home vegetable gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/gardening/turnip
+  note: Covers rutabagas too.
+- id: uaex-fsa6063
+  title: 'Home gardening series: beets (FSA6063)'
+  publisher: University of Arkansas Cooperative Extension Service
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/pdf/FSA-6063.pdf
+- id: uaex-fsa6079
+  title: 'Home gardening series: turnips-rutabagas (FSA6079)'
+  publisher: University of Arkansas Cooperative Extension Service
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6079.pdf
+- id: uaex-fsa6092
+  title: 'Home gardening series: parsnip (FSA6092)'
+  publisher: University of Arkansas Cooperative Extension Service
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6092.pdf
 
 # Research
 - id: riesselman-2006

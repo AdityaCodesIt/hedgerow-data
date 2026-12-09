@@ -16,15 +16,15 @@ spacingCm:
   betweenRows: 45
 sowingDepthCm: 1
 germinationDays: { min: 7, max: 10 }
-soilPh: { min: 6.0, max: 6.5 }
+soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.5
   mid: 1.1
   end: 1.0
 windows:
-  directSow: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
-  fallSow: { frost: first, weeksEarliest: -11, weeksLatest: -8 }
-daysToMaturity: { min: 60, max: 90 }
+  directSow: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
+  fallSow: { frost: first, weeksEarliest: -14, weeksLatest: -14 }
+daysToMaturity: { min: 90, max: 120 }
 varieties:
   - id: rutabaga-joan
     name: Joan
@@ -32,7 +32,34 @@ varieties:
   - id: rutabaga-purple-top
     name: Purple Top
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: Slower than turnip and sweetest when the roots fill out in cool fall weather, so it is mostly sown in summer to mature a few weeks after the first frost; a spring crop works only where summers stay cool. Pull roots at about 10 cm across. Values from Utah State and Clemson extension guides; crop coefficients from FAO-56, updated by Pereira et al. (2021).
+  - id: rutabaga-american-purple-top
+    name: American Purple Top
+    daysToMaturity: { min: 90, max: 100 }
+    notes: Purple above ground and pale yellow below, with yellow flesh.
+  - id: rutabaga-laurentian
+    name: Laurentian
+    daysToMaturity: { min: 90, max: 90 }
+  - id: rutabaga-altasweet
+    name: Altasweet
+    daysToMaturity: { min: 90, max: 100 }
+    notes: Milder than most.
+notes: Slower than turnip and sweetest when the roots fill out in cool fall weather, so it is mostly sown in summer for a fall harvest, and a frost or two improves it. A spring crop works only where summers stay cool. Dry spells make roots woody and bitter. Pull roots at 8 to 13 cm across; bigger ones get tough.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: usu-rutabagas-turnips
+    fields: [names, habit, use, sun, spacingCm, sowingDepthCm, germinationDays, notes]
+  - id: umn-turnips-rutabagas
+    fields: [frostTolerance, soilPh, notes]
+  - id: ncsu-rutabaga
+    fields: [lifeCycle, sun, water, windows, daysToMaturity, varieties, notes]
+  - id: uaex-fsa6079
+    fields: [lifeCycle, feeding, soilPh, varieties]
+  - id: illinois-turnip
+    fields: [windows]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: pereira-2021
+    fields: [cropCoefficients]
+  - id: osu-pnw548
+    fields: [varieties]
