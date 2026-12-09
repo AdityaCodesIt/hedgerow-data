@@ -1,11 +1,11 @@
 name: Check references
 
 # Check that every address in references.yaml still answers, so a guide that
-# moves or disappears is found before a reader follows a dead link. Runs on
-# pull requests that change references.yaml and weekly. It needs the network,
-# so it is not a required check: a publisher's outage must not block merges.
-# 403 and 429 count as alive: some publishers refuse automated requests to
-# pages that exist. A 404 or 410 fails.
+# moves or disappears is found before a reader follows a dead link. A pull
+# request checks only the addresses it adds, so another publisher's outage
+# cannot fail it; the weekly run checks them all. Only 404 and 410 count as
+# dead (and an address that does not answer at all): 403 and 429 are
+# publishers refusing automated requests, and 5xx is an outage, not a move.
 on:
   pull_request:
     paths: ['references.yaml', '.github/workflows/links.yml']
@@ -25,11 +25,26 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+          fetch-depth: 2
+      # On a pull request HEAD is the merge commit and HEAD^1 the base branch,
+      # so the added lines are the pull request's own.
+      - name: Addresses to check
+        id: urls
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = pull_request ]; then
+            git diff -U0 HEAD^1 HEAD -- references.yaml | grep '^+[^+]' | grep -oE 'https?://[^ ]+' > links-to-check.txt || true
+          else
+            cp references.yaml links-to-check.txt
+          fi
+          if [ -s links-to-check.txt ]; then echo "any=true" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.urls.outputs.any == 'true'
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           args: >-
             --no-progress
             --max-retries 3
-            --accept 200..=299,403,429
-            references.yaml
+            --accept 100..=403,405..=409,411..=599
+            links-to-check.txt
           fail: true
