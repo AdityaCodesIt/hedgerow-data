@@ -114,6 +114,10 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - mustard greens: half-hardy, tolerates part shade, air temperature 7 to 24 °C, soil pH 6.0 to 6.4, start indoors 6 to 5 weeks before the last frost, sow 4 to 3 weeks before it, set out at it, a fall sowing 8 to 5 weeks before the first frost, and 40 to 80 days to harvest. Florida Broadleaf, Giant Curled, and Giant Red are added;
   - turnip: air temperature 4 to 24 °C, soil pH 6.0 to 7.5, sow 3 to 2 weeks before the last frost or 8 weeks before the first, and 60 to 80 days to harvest. Shogoin, grown for greens, is added;
   - bok choy: tolerates part shade, air temperature 4 to 24 °C, sow 4 to 3 weeks before the last frost or 13 to 8 weeks before the first, and 40 to 80 days to harvest. Its row spacing is removed, as no source gives it. Joi-Choi, Mei Qing Choi, Asian Delight, and Bopak are added.
+- Beet, parsnip, and rutabaga cite a reference for every value (#78). Checking them corrected:
+  - beet: tolerates part shade, heavy feeding, germination in 7 to 10 days, soil from 4 °C, soil pH 6.0 to 7.0, and sowing 3 to 2 weeks before the last frost. Detroit Dark Red, Bulls Blood, Chioggia, and Red Ace gain or change their days, and Blankoma, Burpee's Golden, Cylindra, Egyptian Flat, Red Cloud, Ruby Queen, Golden Detroit, and Lutz Green Leaf are added;
+  - parsnip: half-hardy, heavy feeding, germination in 15 to 25 days, soil from 2 °C, soil pH 5.8 to 7.5, sowing 3 to 2 weeks before the last frost, and 100 to 120 days to harvest. Its air temperature range is removed, as no source gives it, and Hollow Crown's days move to its note (about 125, beyond the crop's range);
+  - rutabaga: soil pH 6.0 to 7.0, a spring sowing 6 to 4 weeks before the last frost, a fall sowing about 14 weeks before the first, and 90 to 120 days to harvest. American Purple Top, Laurentian, and Altasweet are added.
 
 ### Documentation
 
