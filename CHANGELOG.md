@@ -102,6 +102,13 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - eggplant: air temperature 18 to 35 °C, soil at least 16 °C, soil pH 5.5 to 7.5, start indoors 6 to 8 weeks before the last frost, and 55 to 80 days from transplanting;
   - tomatillo: moderate feeding. Rendidora, Gigante, Tamayo, Toma Verde, Gulliver Hybrid, Purple Coban, Purple De Milpa, and Purple Hybrid are added.
   - Jalapeño and Black Beauty eggplant no longer give their own days to harvest: no source gave the old figures, and the catalogs' fall outside the crop's cited range.
+- Broccoli, cabbage, cauliflower, Brussels sprouts, kale, and collards cite a reference for every value (#78). Checking them corrected:
+  - broccoli: a biennial grown as an annual, germination in 3 to 10 days, soil from 4 °C, soil pH 6.0 to 7.0, start indoors 8 to 10 weeks and set out or sow 2 to 3 weeks before the last frost, and 50 to 85 days from transplanting. Packman, Green Comet, and Premium Crop are added;
+  - cabbage: moderate feeding, germination in 3 to 10 days, soil from 4 °C, soil pH 6.0 to 7.0, start indoors 8 to 10 weeks and set out or sow 2 to 3 weeks before the last frost, a fall sowing 9 to 6 weeks before the first frost, and 60 to 100 days to harvest. Savoy Ace and Danish Ball Head are added;
+  - cauliflower: a biennial grown as an annual, germination in 3 to 10 days, air temperature from 7 °C, soil from 4 °C, soil pH 6.0 to 7.0, start indoors 7 to 9 weeks and set out or sow 1 to 2 weeks before the last frost, a fall sowing 9 to 6 weeks before the first frost, and 50 to 80 days from transplanting. Snow Crown, Amazing, White Contessa, Self Blanche, and Denali are added, and Snowball no longer gives its own days, as no source gives them;
+  - Brussels sprouts: grown for fall, so its windows count back from the first frost (start indoors 20 to 17 weeks before, sow 17 to 16, set out 14 to 13), germination in 5 to 8 days, soil pH 6.0 to 7.0, and 80 to 100 days from transplanting. Jade Cross and Diablo are added. Its minimum soil temperature is removed, as no source gives it;
+  - kale: germination in 4 to 7 days, air temperature up to 24 °C, start indoors 9 to 11 weeks and set out or sow 4 to 5 weeks before the last frost, a fall sowing 8 to 5 weeks before the first frost, and 40 to 80 days to harvest. Starbor, Red Russian, and Scarlet are added, and six varieties gain their days. Its minimum soil temperature is removed, as no source gives it;
+  - collards: tolerates part shade, air temperature 4 to 24 °C, soil pH 6.0 to 7.5, sow 4 to 3 weeks before the last frost or 13 to 8 weeks before the first, and 40 to 80 days to harvest. Its indoor-start and transplant windows are removed, as no source gives them.
 
 ### Documentation
 
