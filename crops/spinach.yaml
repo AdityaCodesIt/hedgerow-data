@@ -10,28 +10,30 @@ lifeCycle: annual
 frostTolerance: hardy
 sun: full
 water: moderate
-feeding: moderate
+feeding: heavy
 spacingCm:
-  inRow: 10
+  inRow: 8
   betweenRows: 30
-sowingDepthCm: 1
-germinationDays: { min: 7, max: 14 }
-temperatureC: { min: 2, optimal: 16, max: 24 }
+sowingDepthCm: 1.3
+germinationDays: { min: 6, max: 14 }
+temperatureC: { min: 4, optimal: 18, max: 24 }
 minSoilTemperatureC: 4
-soilPh: { min: 6.5, max: 7.5 }
+soilPh: { min: 6.0, max: 7.2 }
 cropCoefficients:
   initial: 0.7
   mid: 1.0
   end: 1.0
   stageDays: { initial: 20, development: 20, mid: 15, late: 5 }
 windows:
-  directSow: { frost: last, weeksEarliest: -6, weeksLatest: -2 }
-  fallSow: { frost: first, weeksEarliest: -8, weeksLatest: -4 }
-daysToMaturity: { min: 40, max: 50 }
+  indoorStart: { frost: last, weeksEarliest: -7, weeksLatest: -4 }
+  directSow: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+  transplant: { frost: last, weeksEarliest: -1, weeksLatest: 1 }
+  fallSow: { frost: first, weeksEarliest: -9, weeksLatest: -6 }
+daysToMaturity: { min: 28, max: 55 }
 varieties:
   - id: spinach-bloomsdale
     name: Bloomsdale
-    daysToMaturity: { min: 45, max: 50 }
+    notes: Utah State recommends it.
   - id: spinach-abundant-bloomsdale
     name: Abundant Bloomsdale
     notes: A winter variety for west of the Cascades, from Oregon State's list.
@@ -46,11 +48,57 @@ varieties:
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: spinach-long-standing-bloomsdale
     name: Long Standing Bloomsdale
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    daysToMaturity: { min: 42, max: 42 }
+    notes: A winter variety for west of the Cascades, from Oregon State's list. A savoyed type that is slow to bolt (Arkansas).
   - id: spinach-winter-bloomsdale
     name: Winter Bloomsdale
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: A cool-season crop that bolts as days lengthen and warm. Sow again in late summer for a fall crop. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
+  - id: spinach-melody
+    name: Melody
+    daysToMaturity: { min: 43, max: 43 }
+    notes: A hybrid with thick, semi-savoyed leaves; recommended by Utah State and Arkansas.
+  - id: spinach-teton
+    name: Teton
+    notes: Utah State recommends it.
+  - id: spinach-olympia
+    name: Olympia
+    notes: Utah State recommends it.
+  - id: spinach-tyee
+    name: Tyee
+    daysToMaturity: { min: 45, max: 45 }
+    notes: A semi-savoyed hybrid, slow to bolt in spring (Arkansas).
+  - id: spinach-avon
+    name: Avon
+    daysToMaturity: { min: 44, max: 44 }
+    notes: Quick-growing, with large, slightly crinkled leaves (Arkansas).
+notes: A cool-season crop that bolts as days lengthen and warm, so sow early and again in late summer for fall. It takes hard frost, and plants a third grown by winter can overwinter for an early spring crop. Sow small batches a few days apart for a longer harvest, and keep the soil evenly moist. Oregon State gives pH 6.0 to 6.5 as a minimum. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-spinach
+    fields:
+      [names, habit, use, lifeCycle, frostTolerance, sun, feeding, spacingCm, daysToMaturity, notes]
+  - id: usu-spinach
+    fields:
+      [
+        water,
+        spacingCm,
+        sowingDepthCm,
+        germinationDays,
+        minSoilTemperatureC,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: uaex-fsa6077
+    fields: [frostTolerance, sun, feeding, spacingCm, sowingDepthCm, soilPh, varieties, notes]
+  - id: csu-vegetable-planting-guide
+    fields: [sowingDepthCm, germinationDays, minSoilTemperatureC, windows]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
+  - id: pereira-2021
+    fields: [cropCoefficients, notes]
+  - id: osu-pnw548
+    fields: [varieties, notes]
