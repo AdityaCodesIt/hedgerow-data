@@ -100,7 +100,7 @@
     },
     "rootstocks": {
       "type": "object",
-      "description": "Trees only: size and spacing by rootstock, which sets a tree's final size more than its variety does. spacingCm and cropCoefficients stay the default for an unknown rootstock (use the semi-dwarf values).",
+      "description": "Trees only: size and spacing by rootstock, which sets a tree's final size more than its variety does. spacingCm and cropCoefficients stay the default for an unknown rootstock (use the semi-dwarf values). A smaller class with no cited spacing scales the standard spacing by its largest named sizePercent (CONTRIBUTING).",
       "additionalProperties": false,
       "minProperties": 1,
       "properties": {

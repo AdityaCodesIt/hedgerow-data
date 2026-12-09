@@ -135,6 +135,15 @@ workflow checks every url and fails on one that no longer answers.
 A reference is not a data source. Read it, then write the facts in your own
 words; never copy its sentences.
 
+Guides give tree spacing for standard trees, and each rootstock's size as a
+percentage of a standard tree, but rarely spacing for dwarf or semi-dwarf
+trees. When no reference gives a smaller class its spacing, derive it: the
+standard class's cited spacing times the largest cited `sizePercent` among
+the class's named rootstocks, rounded to 10 cm. Cite the references for both
+numbers under `rootstocks`, and say in the crop's `notes` that the spacing is
+scaled. (ponytail: this treats spacing as linear in tree size; a guide that
+gives class spacing directly replaces it.)
+
 ## Pests and diseases
 
 An entry in `pests.yaml` follows integrated pest management (IPM), as
