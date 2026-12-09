@@ -1799,3 +1799,103 @@
   publisher: Fedco Seeds
   kind: catalog
   url: https://fedcoseeds.com/seeds/kale-and-collards
+- id: umd-onions
+  title: Growing onions in a home garden
+  publisher: University of Maryland Extension
+  year: 2026
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-onions-home-garden
+- id: umd-garlic
+  title: Growing garlic in a home garden
+  publisher: University of Maryland Extension
+  year: 2023
+  kind: extension
+  url: https://extension.umd.edu/resource/growing-garlic-home-garden
+- id: umn-onions
+  title: Growing onions in home gardens
+  publisher: University of Minnesota Extension
+  authors: M. Schuh, C. Tong
+  year: 2024
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-onions
+- id: umn-garlic
+  title: Growing garlic in home gardens
+  publisher: University of Minnesota Extension
+  authors: M. Schuh, C. J. Rosen, C. Tong
+  year: 2023
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-garlic
+- id: usu-onions
+  title: How to grow onions in your garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/onions-in-the-garden
+- id: usu-garlic
+  title: How to grow garlic in your garden
+  publisher: Utah State University Extension
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/garlic-in-the-garden
+- id: usu-shallots
+  title: How to grow shallots in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/shallots-in-the-garden.pdf
+- id: umass-alliums
+  title: Onions and related crops, growing tips
+  publisher: UMass Amherst Center for Agriculture, Food, and the Environment
+  kind: extension
+  url: https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/onions-related-crops-growing-tips
+- id: vt-426-411
+  title: Onions, garlic, and shallots (426-411)
+  publisher: Virginia Cooperative Extension
+  authors: D. Relf, A. McDaniel
+  year: 2026
+  kind: extension
+  url: https://pubs.ext.vt.edu/426/426-411/426-411.html
+- id: ncsu-garlic
+  title: Allium sativum (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/allium-sativum/
+- id: ncsu-garlic-chives
+  title: Allium tuberosum (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/allium-tuberosum/
+- id: wisc-garlic-chives
+  title: Garlic chives, Allium tuberosum
+  publisher: University of Wisconsin–Madison Division of Extension
+  kind: extension
+  url: https://hort.extension.wisc.edu/articles/garlic-chives-allium-tuberosum/
+- id: unh-garlic-chives
+  title: How to grow garlic chives (Allium tuberosum)
+  publisher: University of New Hampshire Extension
+  kind: extension
+  url: https://extension.unh.edu/resource/how-grow-garlic-chives-allium-tuberosum
+- id: uaex-fsa6082
+  title: 'Home gardening series: chives (FSA6082)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6082.pdf
+- id: illinois-chives
+  title: Chives (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/chives
+- id: udel-chives
+  title: Chives
+  publisher: University of Delaware Cooperative Extension
+  authors: R. Judd, G. Hermenau
+  year: 2024
+  kind: extension
+  url: https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/chives/
+- id: uaex-fsa6095
+  title: 'Home gardening series: shallots (FSA6095)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6095.pdf

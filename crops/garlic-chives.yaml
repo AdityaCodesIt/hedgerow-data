@@ -11,24 +11,46 @@ frostTolerance: hardy
 hardinessZones: { min: 3, max: 9 }
 sun: full
 water: moderate
-feeding: light
+feeding: moderate
 spacingCm:
   inRow: 30
   betweenRows: 30
 sowingDepthCm: 0.6
 germinationDays: { min: 7, max: 14 }
 minSoilTemperatureC: 10
-soilPh: { min: 6.3, max: 6.8 }
+soilPh: { min: 5.8, max: 7.0 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
   end: 0.9
 windows:
-  indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
+  indoorStart: { frost: last, weeksEarliest: -10, weeksLatest: -8 }
   directSow: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 1 }
 daysToMaturity: { min: 80, max: 90 }
-notes: Flat, mildly garlic-flavored leaves and white late-summer flowers. It self-sows heavily, so cut the flower heads before they seed. Clumps can be divided in early spring. Or sow in fall as soon as the seed ripens. The indoor start is from a seed company (Johnny's Seeds); extension guides give no weeks, so the other windows are those of chives. Values from Wisconsin, New Hampshire, Clemson, and Virginia Tech guides; soil pH is Virginia Tech's range for most herbs. Crop coefficients are chives'.
+notes: Flat, mildly garlic-flavored leaves and white flowers in late summer. It self-sows freely, so cut the flower heads before seed sets. Divide clumps every three years or so, in early spring. Illinois says it is grown just as chives are, so the sowing windows are those of chives. Arkansas gives soil pH and feeding for chives, garlic chives among them. Crop coefficients are green onions' (Pereira et al. 2021), with FAO-56's small-vegetable initial value, as for chives.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wisc-garlic-chives
+    fields: [names, habit, use, lifeCycle, frostTolerance, hardinessZones, sun, notes]
+  - id: ncsu-garlic-chives
+    fields: [hardinessZones, sun]
+  - id: unh-garlic-chives
+    fields: [hardinessZones, spacingCm, sowingDepthCm, germinationDays, minSoilTemperatureC]
+  - id: uaex-fsa6082
+    fields: [frostTolerance, water, feeding, soilPh, daysToMaturity, notes]
+  - id: udel-chives
+    fields: [daysToMaturity]
+  - id: illinois-chives
+    fields: [windows, notes]
+  - id: umn-chives
+    fields: [windows]
+  - id: usu-chives
+    fields: [windows]
+  - id: ncsu-chives
+    fields: [windows]
+  - id: pereira-2021
+    fields: [cropCoefficients, notes]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

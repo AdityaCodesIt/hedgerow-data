@@ -8,25 +8,27 @@ habit: herbaceous
 use: vegetable
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 3, max: 9 }
+hardinessZones: { min: 4, max: 9 }
 sun: full
 water: moderate
-feeding: moderate
+feeding: heavy
 spacingCm:
   inRow: 15
   betweenRows: 30
 sowingDepthCm: 5
-soilPh: { min: 6.5, max: 7.0 }
+temperatureC: { min: 7, optimal: 18, max: 29 }
+soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
   end: 0.7
 windows:
-  directSow: { frost: first, weeksEarliest: -2, weeksLatest: 4 }
-daysToMaturity: { min: 240, max: 270 }
+  directSow: { frost: first, weeksEarliest: 1, weeksLatest: 2 }
+daysToMaturity: { min: 250, max: 270 }
 varieties:
   - id: garlic-music
     name: Music
+    notes: A winter variety for west of the Cascades, from Oregon State's list. A hardneck type.
   - id: garlic-italian-late
     name: Italian Late
     notes: A winter variety for west of the Cascades, from Oregon State's list.
@@ -39,7 +41,26 @@ varieties:
   - id: garlic-premium-northern-white
     name: Premium Northern White
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: Grown from cloves planted in fall, pointed end up, and harvested the next summer when the lower leaves turn brown. Grown as an annual crop. Hardneck types such as Music suit cold winters; softneck types suit mild ones. Oregon State gives pH 6.5 as the minimum. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
+notes: Plant single cloves, pointed end up, about 5 cm deep in fall, a week or two after the first hard frost, so roots grow before the ground freezes; mulch over winter. Spring planting gives smaller bulbs. Hardneck types such as Music suit cold winters and send up scapes, which can be cut and eaten; softneck types suit milder ones and store longer. Stop watering about two weeks before harvest. Oregon State aims for pH 6.5. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-garlic
+    fields:
+      [names, habit, use, lifeCycle, frostTolerance, sun, feeding, spacingCm, daysToMaturity, notes]
+  - id: usu-garlic
+    fields: [lifeCycle, frostTolerance, sun, water, sowingDepthCm, notes]
+  - id: umn-garlic
+    fields: [feeding, spacingCm, soilPh, windows, notes]
+  - id: vt-426-411
+    fields: [lifeCycle, water, spacingCm]
+  - id: ncsu-garlic
+    fields: [hardinessZones, sun]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
+  - id: pereira-2021
+    fields: [cropCoefficients, notes]
+  - id: osu-pnw548
+    fields: [varieties, notes]
