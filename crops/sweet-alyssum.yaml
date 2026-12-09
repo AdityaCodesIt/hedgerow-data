@@ -13,22 +13,31 @@ water: moderate
 feeding: light
 spacingCm:
   inRow: 15
-  betweenRows: 25
-minSoilTemperatureC: 10
-germinationDays: { min: 5, max: 15 }
-temperatureC: { min: 7, optimal: 18, max: 27 }
-soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
   end: 0.95
 windows:
-  indoorStart: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
-  directSow: { frost: last, weeksEarliest: -2, weeksLatest: 0 }
-  transplant: { frost: last, weeksEarliest: 0, weeksLatest: 1 }
-daysToMaturity: { min: 40, max: 50 }
-notes: Sow on the surface; the seed needs light. Its small flowers feed hoverflies, whose larvae eat aphids. A favorite host of Bagrada bug, so skip it where that pest is building up. Days to maturity are days to first bloom. Crop coefficients (FAO-56's small-vegetable values) and soil temperature for sowing are general guidelines for half-hardy annuals, as no study measures them; guides give only the best, 20 to 22 °C.
+  indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -5 }
+  directSow: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+  transplant: { frost: last, weeksEarliest: -2, weeksLatest: 0 }
+daysToMaturity: { min: 42, max: 56 }
+notes: Barely cover the seed; it needs light to germinate. Its flowers feed hoverflies and parasitoid wasps, which attack aphids and other pests. Heavy feeding gives leaves instead of flowers. Blooms fade in hot summers. Bagrada bug favors it; where that pest is dense, grow something outside the mustard family. Days to maturity are days to first bloom. Crop coefficients are FAO-56's small-vegetable values, a general guideline, as no study measures sweet alyssum.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: uw-sweet-alyssum
+    fields:
+      [names, habit, lifeCycle, frostTolerance, sun, water, feeding, windows, daysToMaturity, notes]
+  - id: clemson-sweet-alyssum
+    fields: [use, lifeCycle, sun, windows, daysToMaturity, notes]
+  - id: ncsu-sweet-alyssum
+    fields: [frostTolerance, sun, spacingCm, windows, notes]
+  - id: tsu-beneficial-plants
+    fields: [notes]
+  - id: ucipm-bagrada-bug
+    fields: [notes]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

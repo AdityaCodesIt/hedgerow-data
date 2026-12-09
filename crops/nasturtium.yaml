@@ -13,21 +13,39 @@ water: low
 feeding: light
 spacingCm:
   inRow: 30
-  betweenRows: 45
-sowingDepthCm: 1.5
-germinationDays: { min: 7, max: 12 }
-temperatureC: { min: 10, optimal: 21, max: 30 }
-minSoilTemperatureC: 13
-soilPh: { min: 6.0, max: 7.5 }
+sowingDepthCm: 1.3
+germinationDays: { min: 7, max: 14 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
   end: 0.95
 windows:
+  indoorStart: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
   directSow: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
-daysToMaturity: { min: 50, max: 60 }
-notes: Sow where it is to grow; it resents transplanting. Rich soil gives leaves instead of flowers. Leaves and flowers are edible. Days to maturity are days to first bloom. Crop coefficients are FAO-56's small-vegetable group values, a general guideline, as no study measures nasturtium; Pereira et al. (2024) found herbs fall in the vegetables' range.
+  transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
+notes: Best sown where it is to grow, after the last frost; it does not transplant well, so start it indoors only in peat pots. Cover the seed, as it needs darkness to germinate. Do not fertilize except on very poor soil; feeding gives leaves instead of flowers. Leaves and flowers are edible, with a peppery taste. Crop coefficients are FAO-56's small-vegetable values, a general guideline, as no study measures nasturtium.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: uw-nasturtium
+    fields:
+      [
+        lifeCycle,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        germinationDays,
+        windows,
+        notes,
+      ]
+  - id: ncsu-nasturtium
+    fields: [names, habit, use, lifeCycle, sun, water, feeding, notes]
+  - id: isu-germination
+    fields: [germinationDays, windows, notes]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

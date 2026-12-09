@@ -16,7 +16,7 @@ spacingCm:
   inRow: 90
   betweenRows: 120
 sowingDepthCm: 5
-soilPh: { min: 6.0, max: 7.0 }
+soilPh: { min: 6.0, max: 6.8 }
 cropCoefficients:
   initial: 0.5
   mid: 1.0
@@ -26,8 +26,23 @@ windows:
 varieties:
   - id: rhubarb-victoria
     name: Victoria
-notes: Planted as crowns, with the buds just below the surface. Eat only the stalks; the leaves are poisonous. Skip harvest the first year, then pull stalks in spring and early summer. Needs a cold winter to do well. Crop coefficients are FAO-56 Table 12's values for perennial vegetables with winter dormancy; FAO-56 does not list rhubarb.
+    notes: Green stalks speckled pink to red; sends up flower stalks often and young, so cut them out.
+notes: Planted as dormant crowns in early spring, buds 2.5 to 5 cm deep. Eat only the stalks; the leaves are poisonous. Skip harvest the first year, then pull stalks in spring and early summer, about 8 weeks once established. Cut out flower stalks. Needs a cold winter (500 hours between -2 and 4 °C) and does poorly in hot, humid summers. Crop coefficients are FAO-56 Table 12's values for perennial vegetables with winter dormancy; FAO-56 does not list rhubarb.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: umn-rhubarb
+    fields:
+      [names, use, lifeCycle, frostTolerance, hardinessZones, sun, water, feeding, spacingCm, notes]
+  - id: illinois-rhubarb
+    fields: [lifeCycle, feeding, spacingCm, sowingDepthCm, windows, notes]
+  - id: osu-rhubarb
+    fields: [frostTolerance, spacingCm, sowingDepthCm, soilPh, windows, varieties, notes]
+  - id: usu-rhubarb
+    fields: [spacingCm, sowingDepthCm, windows, varieties, notes]
+  - id: ncsu-rhubarb
+    fields: [habit, hardinessZones, sun, windows, notes]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

@@ -258,8 +258,20 @@ fork the repository, branch from `main`, then:
    [icon style guide](icons/README.md). Credit it in
    [icons/CREDITS.md](icons/CREDITS.md): an icon taken from open-crop-icons
    also goes in the OpenFarm list in `REUSE.toml`, which `npm test` checks.
-3. Run `npm ci`, then `npm run validate` and `npm test`.
-4. Open a pull request against `main` and fill in the template, sources
+3. Cite every value you add or change (see "Citing guides and papers"):
+   - read the guide or paper itself, not a summary of it, and take its value
+     when ours differs;
+   - add the reference to `references.yaml` if it is not there yet, then list
+     it under the crop's `references` with the fields it supports;
+   - prefer extension guides and papers; a seed catalog backs only a
+     variety's own facts;
+   - if no source you can read gives a value, leave it out rather than guess.
+4. Run `npm ci`, then `npm run validate`, `npm test`, and
+   `npm run check:wording` (it flags wording copied from a cited page).
+   `npm run report` lists what each crop still lacks.
+5. Add a line under **Unreleased** in `CHANGELOG.md` saying what changed
+   for gardeners, such as a corrected value (see "Changelog and releases").
+6. Open a pull request against `main` and fill in the template, sources
    included.
 
 **After you open it.** On a first contribution, GitHub holds CI until a
