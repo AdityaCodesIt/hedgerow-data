@@ -678,6 +678,13 @@
   kind: regulation
   url: https://www.ecfr.gov/current/title-7/subtitle-B/chapter-I/subchapter-M/part-205
   terms: Public domain (U.S. government work).
+- id: usda-phzm
+  title: 2023 USDA Plant Hardiness Zone Map
+  publisher: U.S. Department of Agriculture, Agricultural Research Service, and Oregon State University
+  year: 2023
+  kind: database
+  url: https://planthardiness.ars.usda.gov/
+  terms: Public domain (U.S. government work).
 
 # Seed catalogs: variety facts only
 - id: territorial-carrot-merida
