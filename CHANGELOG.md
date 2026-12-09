@@ -44,7 +44,7 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 - Celery, chives, dill, pumpkin, and winter squash cite a reference for every value (#78). Checking them corrected:
   - celery: lowest soil temperature 4 °C, soil pH 6.0 to 6.8, and 70 to 84 days from transplant. Tall Utah's days are removed, as no source gives them from transplant;
   - chives: hardiness zones 4 to 8, growing temperatures 7 to 29 °C, indoor start 10 to 8 weeks before the last frost, and first harvest at 60 days. Its germination days are removed, as no source we could read gives them;
-  - dill: frost-tender, rows of plants 25 cm apart, soil pH 5.5 to 6.5, sowing from the last frost date, and leaves ready in 42 to 56 days. Its growing temperatures are removed, as no source gives them;
+  - dill: frost-tender, plants 25 cm apart in the row, soil pH 5.5 to 6.5, sowing from the last frost date, and leaves ready in 42 to 56 days. Its growing temperatures are removed, as no source gives them;
   - pumpkin and winter squash: lowest growing temperature 10 °C, indoor start 3 weeks before planting out, and soil pH up to 6.8 (pumpkin) or 6.5 (squash). Pumpkins take 80 to 120 days and Connecticut Field 100; winter squash takes 60 to 100 days and Waltham Butternut 100.
 
 ### Documentation
