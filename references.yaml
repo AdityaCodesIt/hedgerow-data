@@ -1279,3 +1279,102 @@
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/selecting-blackberry-cultivars-for-utah.php
+- id: usu-red-currant
+  title: Red currants in the garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/red-currants-in-the-garden
+- id: usu-gooseberry
+  title: Gooseberries in the garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/gooseberries-in-the-garden.php
+- id: umn-currants-gooseberries
+  title: Growing currants and gooseberries in the home garden
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-currants-and-gooseberries-in-the-home-garden
+- id: wisc-uncommon-red-currant
+  title: The red currant group (Uncommon Fruits)
+  publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
+  kind: extension
+  url: https://uncommonfruit.cias.wisc.edu/the-red-currant-group/
+- id: wisc-uncommon-gooseberry
+  title: Gooseberry (Uncommon Fruits)
+  publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
+  kind: extension
+  url: https://uncommonfruit.cias.wisc.edu/gooseberry/
+- id: usu-elderberry
+  title: Elderberry in the garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/elderberry-in-the-garden
+- id: wisc-uncommon-elderberry
+  title: American elderberry (Uncommon Fruits)
+  publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
+  kind: extension
+  url: https://uncommonfruit.cias.wisc.edu/american-elderberry/
+- id: umn-black-chokeberry
+  title: Black chokeberry
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/trees-and-shrubs/black-chokeberry
+- id: osu-aronia
+  title: Aronia berry production (ANR-0157)
+  publisher: The Ohio State University Extension
+  kind: extension
+  url: https://ohioline.osu.edu/factsheet/anr-0157
+- id: umaine-aronia
+  title: Culture of aronia for fruit production
+  publisher: University of Maine Cooperative Extension
+  kind: extension
+  url: https://extension.umaine.edu/agriculture/?p=557
+- id: wisc-uncommon-aronia
+  title: Aronia (black chokeberry) (Uncommon Fruits)
+  publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
+  kind: extension
+  url: https://uncommonfruit.cias.wisc.edu/aronia-black-chokeberry/
+- id: usu-serviceberry
+  title: How to grow serviceberries in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/serviceberry-in-the-garden
+- id: ncsu-amelanchier-alnifolia
+  title: Amelanchier alnifolia (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/amelanchier-alnifolia/
+- id: wisc-uncommon-saskatoon
+  title: Saskatoon (Uncommon Fruits)
+  publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
+  kind: extension
+  url: https://uncommonfruit.cias.wisc.edu/saskatoon/
+- id: usask-saskatoon
+  title: Saskatoon (Gardenline fruit pages)
+  publisher: University of Saskatchewan, Gardening at USask
+  kind: extension
+  url: https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/fruit/saskatoon.php
+- id: cornell-small-farms-juneberry
+  title: "Juneberries: they go where blueberries can't"
+  publisher: Cornell Small Farms Program
+  year: 2011
+  kind: extension
+  url: https://smallfarms.cornell.edu/2011/10/juneberries-they-go-where-blueberries-cant/
+- id: usu-haskap
+  title: Haskap in the garden
+  publisher: Utah State University Extension
+  authors: E. Lauritzen, T. Maughan, B. Black
+  year: 2015
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/haskap-in-the-garden.pdf
+- id: usask-growing-haskap
+  title: Growing haskap in Canada
+  publisher: University of Saskatchewan, Department of Plant Sciences
+  authors: B. Bors
+  kind: extension
+  url: https://cropsandsoils.extension.wisc.edu/files/2023/08/Growing-Haskap-in-Canada.pdf
+- id: wisc-uncommon-honeyberry
+  title: Honeyberry (Uncommon Fruits)
+  publisher: University of Wisconsin-Madison, Center for Integrated Agricultural Systems
+  kind: extension
+  url: https://uncommonfruit.cias.wisc.edu/honeyberry/

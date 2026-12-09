@@ -8,7 +8,7 @@ habit: shrub
 use: fruit
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 3, max: 6 }
+hardinessZones: { min: 2, max: 6 }
 sun: full
 water: moderate
 feeding: moderate
@@ -25,14 +25,52 @@ windows:
 varieties:
   - id: haskap-tundra
     name: Tundra
-    notes: Firm, fairly large fruit; resists powdery mildew.
+    notes: A Saskatchewan release for fruit growers; 1.2 to 1.5 m, with firm, fairly large fruit; resists powdery mildew (Utah State, Saskatchewan).
   - id: haskap-borealis
     name: Borealis
-    notes: About 1.2 m tall, with large, very good-tasting fruit; suits a home garden.
+    notes: A Saskatchewan release for home gardens; about 1.2 m, with large fruit, among the best tasting (Utah State, Saskatchewan).
   - id: haskap-indigo-gem
     name: Indigo Gem
-    notes: Heavy crops of smaller, tangier fruit; somewhat prone to powdery mildew.
-notes: Honeyberry, an extremely hardy shrub up to 1.8 m that lives about 30 years and ripens blue berries early in summer. Needs an unrelated variety that blooms at the same time for pollination. Above zone 6 it suffers leaf scorch, mildew, and early leaf drop. It grows best in slightly acid soil but tolerates alkaline soil to about pH 8. Values from Utah State extension and a University of Saskatchewan trial (soil pH); crop coefficients from FAO-56 Table 12 (berries, bushes).
+    notes: 1.5 to 1.8 m; very heavy crops of smaller, tangier fruit; somewhat prone to powdery mildew (Utah State).
+  - id: haskap-blue-lightning
+    name: Blue Lightning
+    notes: A popular Russian kind, about 1.5 m, with heavy crops of sweet-tart dark blue berries (Utah State).
+  - id: haskap-kamchatka
+    name: Kamchatka
+    notes: Russian, 1.5 to 1.8 m, with plentiful large dark blue fruit (Utah State).
+  - id: haskap-berry-blue
+    name: Berry Blue
+    notes: An early-blooming Russian kind, an upright bush about 1.8 m; elongated, somewhat tart fruit about the size of a blueberry. Still thriving after 10 years in Wisconsin.
+  - id: haskap-blue-moon
+    name: Blue Moon
+    notes: A late-blooming Russian kind with low, spreading growth; in Wisconsin it declined from the second year and was dead by the fourth.
+  - id: haskap-blue-velvet
+    name: Blue Velvet
+    notes: A late-blooming Russian kind with low, spreading growth; in Wisconsin it declined from the second year and was dead by the fourth.
+notes: Honeyberry, an extremely hardy shrub up to 1.8 m that lives about 30 years, does not sucker, and ripens blue berries before strawberries. Needs an unrelated variety that blooms at the same time; open flowers take about -7 °C. Not drought tolerant; water deeply every 5 to 7 days. Above zone 6 it scorches and drops leaves early. Crops from year 3 or 4, then 2 to 7 kg a year. Feed only in spring; net against birds. Crop coefficients from FAO-56 Table 12 (berries, bushes).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: usu-haskap
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        hardinessZones,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: usask-growing-haskap
+    fields: [hardinessZones, soilPh, varieties, notes]
+  - id: wisc-uncommon-honeyberry
+    fields: [varieties]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
