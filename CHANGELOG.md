@@ -109,6 +109,11 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - Brussels sprouts: grown for fall, so its windows count back from the first frost (start indoors 20 to 17 weeks before, sow 17 to 16, set out 14 to 13), germination in 5 to 8 days, soil pH 6.0 to 7.0, and 80 to 100 days from transplanting. Jade Cross and Diablo are added. Its minimum soil temperature is removed, as no source gives it;
   - kale: germination in 4 to 7 days, air temperature up to 24 °C, start indoors 9 to 11 weeks and set out or sow 4 to 5 weeks before the last frost, a fall sowing 8 to 5 weeks before the first frost, and 40 to 80 days to harvest. Starbor, Red Russian, and Scarlet are added, and six varieties gain their days. Its minimum soil temperature is removed, as no source gives it;
   - collards: tolerates part shade, air temperature 4 to 24 °C, soil pH 6.0 to 7.5, sow 4 to 3 weeks before the last frost or 13 to 8 weeks before the first, and 40 to 80 days to harvest. Its indoor-start and transplant windows are removed, as no source gives them.
+- Kohlrabi, mustard greens, turnip, and bok choy cite a reference for every value (#78). Checking them corrected:
+  - kohlrabi: heavy feeding, air temperature 4 to 24 °C, start indoors 8 to 6 weeks and sow or set out 2 to 1 weeks before the last frost, a fall sowing 5 weeks before the first frost, and 35 to 60 days to harvest. Quickstar, Grand Duke, White Vienna, and Purple Vienna are added;
+  - mustard greens: half-hardy, tolerates part shade, air temperature 7 to 24 °C, soil pH 6.0 to 6.4, start indoors 6 to 5 weeks before the last frost, sow 4 to 3 weeks before it, set out at it, a fall sowing 8 to 5 weeks before the first frost, and 40 to 80 days to harvest. Florida Broadleaf, Giant Curled, and Giant Red are added;
+  - turnip: air temperature 4 to 24 °C, soil pH 6.0 to 7.5, sow 3 to 2 weeks before the last frost or 8 weeks before the first, and 60 to 80 days to harvest. Shogoin, grown for greens, is added;
+  - bok choy: tolerates part shade, air temperature 4 to 24 °C, sow 4 to 3 weeks before the last frost or 13 to 8 weeks before the first, and 40 to 80 days to harvest. Its row spacing is removed, as no source gives it. Joi-Choi, Mei Qing Choi, Asian Delight, and Bopak are added.
 
 ### Documentation
 
