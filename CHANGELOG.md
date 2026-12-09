@@ -88,6 +88,13 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - grape: hardiness zones 3 to 10, low water once established, vines 2.4 by 2.7 m apart, and soil pH 6.0 to 6.5. The claim that Concord is hardy only to zone 5 is removed. 23 varieties are added, from Minnesota's list and Cornell's wine hybrids and seedless grapes;
   - hardy kiwi: soil pH 5.5 to 7.0, and planting from the last frost to 2 weeks after. The advice to plant a male within about 12 m is removed, as no source we could read gives that distance. MSU, Ken's Red, Jumbo, and Krupnoplodnaya are added;
   - fig: hardiness zones 7 to 10; stems are hurt below about -7 °C, not -18 °C, and figs first ripen fruit in their second to fourth year, not their fifth or sixth. Chicago Hardy, Marseilles, Osborne Prolific, Conadria, Alma, Hunt, Kadota, Green Ischia, LSU Purple, Olympia, Violette de Bordeaux, and Black Mission are added.
+- Cucumber, melon, watermelon, and summer squash cite a reference for every value (#78). Checking them corrected:
+  - all four: soil pH 6.0 to 6.5, and sow once the soil reaches 18 °C;
+  - cucumber: moderate feeding, rows 1.2 m apart, germination in 5 to 10 days, air temperature 16 to 32 °C, start indoors only 0 to 2 weeks before the last frost, and 50 to 65 days to harvest. Spacemaster, Sweet Success, SMR 58, Boston Pickling, and Armenian are added;
+  - melon: moderate feeding, rows 1.6 m apart, sow 2.5 cm deep, germination in 3 to 12 days, air temperature 16 to 32 °C, and 80 to 100 days to harvest. Ambrosia, Classic Hybrid, Mission, Rocky Sweet, and Summit Hybrid are added;
+  - watermelon: plants 90 cm apart, sow 2.5 cm deep, germination in 3 to 12 days, air temperature 18 to 35 °C, and 80 to 100 days to harvest. Crimson Sweet, Mirage Hybrid, Mickylee, Minilee, Golden Crown, and Yellow Baby are added;
+  - summer squash: moderate feeding, germination in 3 to 12 days, air temperature 10 to 32 °C, start indoors only 0 to 2 weeks before the last frost, and 50 to 65 days to harvest.
+  - Marketmore 76 and Sugar Baby no longer give their own days to harvest, as the catalog's figures fall outside the crop's cited range.
 
 ### Documentation
 

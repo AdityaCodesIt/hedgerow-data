@@ -10,30 +10,76 @@ lifeCycle: annual
 frostTolerance: tender
 sun: full
 water: moderate
-feeding: heavy
+feeding: moderate
 spacingCm:
-  inRow: 45
-  betweenRows: 150
-sowingDepthCm: 1.5
-germinationDays: { min: 4, max: 10 }
-temperatureC: { min: 18, optimal: 27, max: 35 }
-minSoilTemperatureC: 21
-soilPh: { min: 6.0, max: 7.0 }
+  inRow: 60
+  betweenRows: 160
+sowingDepthCm: 2.5
+germinationDays: { min: 3, max: 12 }
+temperatureC: { min: 16, optimal: 24, max: 32 }
+minSoilTemperatureC: 18
+soilPh: { min: 6.0, max: 6.5 }
 cropCoefficients:
   initial: 0.5
   mid: 1.05
   end: 0.85
   stageDays: { initial: 25, development: 35, mid: 40, late: 20 }
 windows:
-  indoorStart: { frost: last, weeksEarliest: -4, weeksLatest: -3 }
+  indoorStart: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
   directSow: { frost: last, weeksEarliest: 2, weeksLatest: 4 }
   transplant: { frost: last, weeksEarliest: 2, weeksLatest: 4 }
-daysToMaturity: { min: 70, max: 90 }
+daysToMaturity: { min: 80, max: 100 }
 varieties:
   - id: melon-hales-best-jumbo
-    name: "Hale's Best Jumbo"
-    daysToMaturity: { min: 80, max: 90 }
-notes: Includes cantaloupe and honeydew. Needs a long, hot season; black plastic mulch helps in cool areas. Water less as fruit ripens for sweeter melons; cantaloupes are ripe when they slip from the vine. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
+    name: Hale's Best Jumbo
+    daysToMaturity: { min: 85, max: 85 }
+    notes: A netted muskmelon recommended for Utah (Utah State).
+  - id: melon-ambrosia
+    name: Ambrosia
+    notes: A cantaloupe recommended for Utah (Utah State).
+  - id: melon-classic-hybrid
+    name: Classic Hybrid
+    notes: A cantaloupe recommended for Utah (Utah State).
+  - id: melon-mission
+    name: Mission
+    notes: A cantaloupe recommended for Utah (Utah State).
+  - id: melon-rocky-sweet
+    name: Rocky Sweet
+    notes: A cantaloupe recommended for Utah (Utah State).
+  - id: melon-summit-hybrid
+    name: Summit Hybrid
+    notes: A cantaloupe recommended for Utah (Utah State).
+notes: Includes cantaloupe (muskmelon) and honeydew. Needs a long, hot season; in the north choose kinds that ripen in under 90 days, and use black plastic and row covers to plant 2 to 3 weeks sooner. Honeydew and other winter melons need 2 to 4 weeks longer than cantaloupe and are better from transplants. Water less as fruit ripens for sweeter melons. A muskmelon is ripe when it slips easily from the vine; honeydew does not slip. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-melons
+    fields:
+      [
+        names,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        feeding,
+        spacingCm,
+        windows,
+        daysToMaturity,
+        notes,
+      ]
+  - id: umn-melons
+    fields: [habit, soilPh, windows, notes]
+  - id: usu-cantaloupe
+    fields: [water, spacingCm, sowingDepthCm, minSoilTemperatureC, varieties, notes]
+  - id: usu-honeydew
+    fields: [notes]
+  - id: csu-vegetable-planting-guide
+    fields: [germinationDays]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2021
+    fields: [cropCoefficients, notes]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: botanical-interests-melon-hales-best-jumbo
+    fields: [varieties]
