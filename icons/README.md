@@ -65,8 +65,9 @@ standing out.
 - Name groups by what they are (`id="highlight"`, `id="outline"`), not
   `Layer_1`, where the drawing has layers.
 - No scripts, event handlers, embedded images, fonts or text, or links to
-  other files. The check refuses them, because apps put these files on their
-  pages.
+  other files: `href` and `url(…)` may point only inside the drawing
+  (`#id`). The check refuses anything else, because apps put these files on
+  their pages.
 - Aim for under 20 kB. Simplify paths exported from a drawing program. The
   check refuses anything over 150 kB.
 
