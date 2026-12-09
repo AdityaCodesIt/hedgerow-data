@@ -10,12 +10,12 @@ lifeCycle: perennial
 frostTolerance: hardy
 hardinessZones: { min: 3, max: 9 }
 sun: full
-water: moderate
+water: low
 feeding: light
 spacingCm:
   inRow: 180
   betweenRows: 460
-soilPh: { min: 5.6, max: 7.2 }
+soilPh: { min: 5.6, max: 7.5 }
 cropCoefficients:
   initial: 0.45
   mid: 0.9
@@ -25,43 +25,49 @@ windows:
 varieties:
   - id: hazelnut-rose9-2
     name: Rose9-2
-    notes: UMHDI hybrid selection, hardy to zone 3.
+    notes: UMHDI hybrid, hardy to zone 3. UMHDI's best all-round selection and its top yielder per plant, with a thin shell; the kernel's thick fiber comes off with roasting.
   - id: hazelnut-pricew41
     name: PriceW41
-    notes: UMHDI hybrid selection, hardy to zone 3.
+    notes: UMHDI hybrid, hardy to zone 3. Consistent yields; more compact and upright than Rose9-2, with moderate suckering.
   - id: hazelnut-minar342
     name: Minar342
-    notes: UMHDI hybrid selection, hardy to zone 3.
+    notes: UMHDI hybrid, hardy to zone 3. The largest nuts of the selections, slightly sweet; tall, with few stems. Some eastern filbert blight in trials, which it has tolerated so far; bears a year later than most.
   - id: hazelnut-rose18-10
     name: Rose18-10
-    notes: UMHDI hybrid selection, hardy to zone 3.
+    notes: UMHDI hybrid, hardy to zone 3. Large, round nuts with a thin shell; moderate but steady yields on a compact, upright bush.
   - id: hazelnut-spc-2d5
     name: SpC-2D5
-    notes: UMHDI hybrid selection, hardy to zone 3.
+    notes: UMHDI hybrid, hardy to zone 3. High-yielding, compact, and upright; no eastern filbert blight seen.
   - id: hazelnut-stapn2-7
     name: StapN2-7
-    notes: UMHDI hybrid selection, hardy to zone 3.
+    notes: UMHDI hybrid, hardy to zone 3. High-yielding; a wide bush that suckers and droops under heavy crops.
   - id: hazelnut-sheprosy
     name: ShepRosy
-    notes: UMHDI hybrid selection, hardy to zone 3.
+    notes: UMHDI hybrid, hardy to zone 3. One of the largest kernels, with no fiber; compact and tall, with little suckering. It did not fill its kernels well in northern Wisconsin, so it may need a longer season.
   - id: hazelnut-cuddy2-28
     name: Cuddy2-28
-    notes: UMHDI hybrid selection, hardy to zone 3.
+    notes: UMHDI hybrid, hardy to zone 3. Small, round nuts with no fiber and excellent flavor on a compact, upright bush that bears young. Ripens late; picked early, the husks cling.
+  - id: hazelnut-arb4-3
+    name: Arb4-3
+    notes: UMHDI hybrid, hardy to zone 3. Of all the selections it bears the most nuts for its size, being compact, upright, and quick to bear. Small kernels that roast white.
   - id: hazelnut-gibs5-15
     name: Gibs5-15
-    notes: UMHDI hybrid selection, hardy to zone 3.
+    notes: UMHDI hybrid, hardy to zone 3. Very round kernels and a high yield per plant, but a thick shell; a wide bush that suckers. Crops best on good soil with a long season.
   - id: hazelnut-eric4-21
     name: Eric4-21
-    notes: UMHDI hybrid selection, hardy to zone 3.
+    notes: UMHDI hybrid, hardy to zone 3. Compact, quick to bear, and steady every year, with a thick shell. It filled its kernels poorly in northern Wisconsin, so grow it further south.
   - id: hazelnut-handfats
     name: HandFats
-    notes: UMHDI hybrid selection, hardy to zone 3.
+    notes: UMHDI hybrid, hardy to zone 3. One of the largest kernels, with a high kernel share; a large, vigorous bush that suckers. Small blight lesions in trials, so far tolerated.
   - id: hazelnut-grand-traverse
     name: Grand Traverse
-    notes: Hybrid, hardy to zone 5 (Arbor Day Foundation, Great Plains Nursery).
+    notes: An earlier hybrid selection, hardy to zone 5 (Hybrid Hazelnut Consortium).
   - id: hazelnut-hhc1
     name: HHC1
-    notes: Hybrid, hardy to zone 5 (Arbor Day Foundation, Great Plains Nursery).
+    notes: Hybrid, hardy to zone 5 (Hybrid Hazelnut Consortium).
+  - id: hazelnut-hhc2
+    name: HHC2
+    notes: Hybrid, hardy to zone 5 (Hybrid Hazelnut Consortium).
   - id: hazelnut-raritan
     name: Raritan
     notes: European hazelnut from Rutgers, bred to resist eastern filbert blight; zones 6 to 7, on trial in 5. Its catkins are frost-tender, so plant it with American or hybrid hazelnuts to pollinate it.
@@ -76,36 +82,51 @@ varieties:
     notes: European hazelnut from Rutgers, bred to resist eastern filbert blight; zones 6 to 7, on trial in 5. Its catkins are frost-tender, so plant it with American or hybrid hazelnuts to pollinate it.
   - id: hazelnut-andrew
     name: Andrew
-    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4.
+    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4; its parent is a cross of Asian and American hazelnut.
   - id: hazelnut-aldara
     name: Aldara
-    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4.
+    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4; its parent is a cross of Asian and American hazelnut.
   - id: hazelnut-marion
     name: Marion
-    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4.
+    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4; its parent is a cross of Saskatchewan American and New York hybrid hazelnut.
   - id: hazelnut-northern-blais
     name: Northern Blais
-    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4.
+    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4; its parent is a cross of Asian and American hazelnut.
   - id: hazelnut-dermis
     name: Dermis
-    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4.
+    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4; a seedling of a Skinner hybrid.
   - id: hazelnut-dawn
     name: Dawn
-    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4.
+    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4; its parent is a cross of Asian and American hazelnut.
   - id: hazelnut-frank
     name: Frank
-    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4.
+    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4; its parent is a cross of Saskatchewan American and New York hybrid hazelnut.
   - id: hazelnut-kiara
     name: Kiara
-    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4.
+    notes: Hybrid from Grimo Nut Nursery, hardy to zone 4; its parent is a cross of Saskatchewan American and New York hybrid hazelnut.
   - id: hazelnut-photon
     name: Photon
     notes: Hybrid from Z's Nutty Ridge, hardy to zone 4.
   - id: hazelnut-nitka
     name: Nitka
     notes: Hybrid from Z's Nutty Ridge, hardy to zone 4.
-notes: American hazelnut and its hybrids. Natives are hardy to zone 3; European ones only to zone 7, and in the East most die of eastern filbert blight. Plant two or more varieties to cross-pollinate. First nuts in year four, full crop from year eight. Bushes grow 3.7 m tall. Lime below pH 5.6. Water 2.5 cm a week the first year; keep a 1 m strip weed-free for three. Squirrels and jays take nuts. From UMHDI, Utah State, Oregon State; Kc from López-Urrea et al. 2024 (Irrigation Science), mature bush.
+notes: American hazelnut and its hybrids, bushes about 3.7 m tall. Natives are hardy to zone 3; European ones only to zone 7, and in the East most die of eastern filbert blight. Plant two or more varieties to cross-pollinate. First nuts in year four, full crop from year eight. Lime below pH 5.6. Water 2.5 cm a week the first year; once settled they are very drought tolerant. Keep the planting strip weeded for three years. Crop coefficients are a mature bush's (López-Urrea et al. 2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: umhdi-choosing-plants
+    fields: [names, habit, use, lifeCycle, frostTolerance, hardinessZones, varieties, notes]
+  - id: umhdi-establishment
+    fields: [hardinessZones, water, spacingCm, soilPh, windows, notes]
+  - id: umhdi-selections
+    fields: [varieties]
+  - id: sare-hazelnut-guide
+    fields: [feeding, soilPh, notes]
+  - id: usfs-hybrid-hazelnuts
+    fields: [sun, notes]
+  - id: ncsu-hazelnut
+    fields: [hardinessZones, water, notes]
+  - id: lopez-urrea-2024
+    fields: [cropCoefficients, notes]

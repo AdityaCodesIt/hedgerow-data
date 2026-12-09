@@ -65,6 +65,11 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - pear: light feeding, standard trees 6.1 m apart each way and bearing in 5 to 10 years; dwarf and semi-dwarf spacing is scaled from the standard tree's. OHxF 87 is 60 to 70 percent, and Pyrodwarf 50. Pyro 2-22 and OHxF 40 are removed, as no source we could read describes them;
   - Asian pear: light feeding, trees 4.6 m apart, and fruit in 3 to 4 years. Olympic is removed, as no source gives it; 20th Century, Chojuro, and Shinko are added;
   - quince: hardiness zones 5 to 9, light feeding, soil pH 6.0 to 6.5, and fruit in 5 to 6 years. Serbian Gold, Vranja, and Meech's Prolific are added.
+- Mulberry, pawpaw, American persimmon, and hazelnut cite a reference for every value (#78). Checking them corrected:
+  - mulberry: low water, trees 4.6 m apart each way, and fruit in 3 to 4 years. Illinois Everbearing, Northrop, and Cornell's five best red mulberries (Hicks Everbearing, Johnson, Stubbs, Townsend, and Travis) are added;
+  - pawpaw: hardiness zones 5 to 9, moderate feeding, soil pH 5.5 to 7.0, and trees 4.5 to 9 m tall that fruit in 4 to 8 years. The advice to plant two varieties within about 9 m of each other is removed, as no source gives that distance;
+  - American persimmon: hardiness zones 4 to 9, low water, and trees 6.1 m apart each way. Its soil pH is removed, as no source we could read gives it. Killen, Miller, Woolbright, Ennis, Hicks, Juhl, Claypool, Dollywood, C-100, Meader, and Morris Burton are added, and the Prok and Yates notes now say only what their sources do;
+  - hazelnut: low water once established and soil pH 5.6 to 7.5. Arb4-3 and HHC2 are added, and each UMHDI selection's note now describes its nuts and bush from UMHDI's trial report.
 
 ### Documentation
 
