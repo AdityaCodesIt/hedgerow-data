@@ -57,6 +57,9 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - sour cherry: trees 5.5 by 7.3 m apart;
   - peach: hardiness zones 5 to 9, soil pH 6.0 to 6.5, and standard trees 4.6 by 6.1 m, 4.5 to 7.5 m tall, bearing in 4 years. MP-29 is 60 to 75 percent of Guardian's size. The dwarf class is removed, as no source gives it, and the rootstock notes were rewritten from Kentucky and Alabama;
   - nectarine: hardiness zones 5 to 9 and trees 4.6 by 6.1 m apart.
+- Almond, apricot, and plum cite a reference for every value (#78). Checking them corrected:
+  - almond: hardiness zones 6 to 9 (Utah State rates 6 to 7; zones 8 and 9 come from a UC trial orchard in Stanislaus County, zone 9b on the USDA map), trees 6.1 m apart each way, and nuts in 4 to 6 years. Its soil pH is removed, as only a fertilizer maker gave it; the notes keep that iron and zinc run short above pH 7.5;
+  - apricot and plum: notes now say both are prone to iron chlorosis in alkaline soil; Myrobalan's zone 3 hardiness is removed, as only a nursery catalog gave it.
 
 ### Documentation
 

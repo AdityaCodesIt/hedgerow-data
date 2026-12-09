@@ -29,7 +29,7 @@ windows:
 varieties:
   - id: apricot-goldrich
     name: Goldrich
-    notes: Winter hardy and among the latest to bloom, so it escapes more spring frosts.
+    notes: Winter hardy and among the latest to bloom, so it escapes more spring frosts; suits warmer sites in New Hampshire.
   - id: apricot-harglow
     name: Harglow
     notes: Winter hardy and late blooming.
@@ -38,7 +38,7 @@ varieties:
     notes: Does well on warmer sites in New Hampshire.
   - id: apricot-moorpark
     name: Moorpark
-    notes: An old winter-hardy, later-blooming variety.
+    notes: A winter-hardy, later-blooming variety.
   - id: apricot-harcot
     name: Harcot
     notes: The earliest to ripen of Cornell's picks for the Northeast.
@@ -48,8 +48,32 @@ varieties:
   - id: apricot-goldcot
     name: Goldcot
     notes: The latest to ripen of Cornell's picks for the Northeast.
-notes: Sources differ on pollination; Cornell says it needs a second variety, others that most are self-fruitful, so plant two that bloom together. It blooms very early, so spring frost often takes the crop even in zones where the tree is hardy; choose later-blooming varieties and a slope, not a frost pocket. Poor in wet or heavy soil. Values from Utah State, New Hampshire, and Cornell extension; crop coefficients from López-Urrea et al. (2024).
+notes: Utah State says most are self-fruitful, Cornell that they need a second variety; two that bloom together crop better either way. It blooms very early, so spring frost often takes the crop even where the tree is hardy; choose later-blooming varieties and raised ground, not a frost pocket. Poor in wet or heavy soil, and prone to iron chlorosis in alkaline soil. Thin to one fruit every 10 to 15 cm, 4 to 6 weeks after bloom. Crop coefficients from López-Urrea et al. (2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: usu-apricot
+    fields:
+      [
+        names,
+        lifeCycle,
+        frostTolerance,
+        hardinessZones,
+        water,
+        feeding,
+        spacingCm,
+        rootstocks,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: ncsu-apricot
+    fields: [habit, use, sun]
+  - id: unh-stone-fruit
+    fields: [sun, soilPh, windows, varieties, notes]
+  - id: cornell-fruit-guide
+    fields: [rootstocks, varieties, notes]
+  - id: lopez-urrea-2024
+    fields: [cropCoefficients, notes]

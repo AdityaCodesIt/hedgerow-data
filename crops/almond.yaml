@@ -13,13 +13,12 @@ sun: full
 water: moderate
 feeding: heavy
 spacingCm:
-  inRow: 490
-  betweenRows: 640
+  inRow: 610
+  betweenRows: 610
 rootstocks:
   standard:
-    spacingCm: { inRow: 490, betweenRows: 640 }
-    yearsToFruit: { min: 3, max: 6 }
-soilPh: { min: 5.8, max: 7.0 }
+    spacingCm: { inRow: 610, betweenRows: 610 }
+    yearsToFruit: { min: 4, max: 6 }
 cropCoefficients:
   initial: 0.45
   mid: 0.85
@@ -29,18 +28,46 @@ windows:
 varieties:
   - id: almond-nonpareil
     name: Nonpareil
-    notes: The leading California almond, with flat kernels of excellent quality; ripens late August there.
+    notes: The premier California almond, with a paper-thin shell that is often poorly sealed.
   - id: almond-mission
     name: Mission
-    notes: Also sold as Texas. Ripens 40 to 60 days after Nonpareil, with a hard shell and strongly flavored kernels.
+    notes: Also sold as Texas. Harvested 40 to 60 days after Nonpareil, with a hard, well-sealed shell and strongly flavored kernels.
   - id: almond-carmel
     name: Carmel
-    notes: A smaller tree than Nonpareil, so it is planted closer; widely spaced trees may never fill their space.
+    notes: A smaller tree than Nonpareil; in a 22-year California trial it yielded most when planted 3 m apart in the row.
   - id: almond-all-in-one
     name: All-in-One
-    notes: Paper-shelled and sweet; sold as hardy to zone 5, partly dwarfing, and self-fruitful.
-notes: Not self-fruitful; plant a second variety, or a peach that blooms at the same time. It blooms very early, and frost below about -2 °C kills the flowers, so it suits warm, low sites with 400 to 500 hours below 7 °C in winter. Needs deep, well-drained soil; very salt-sensitive, and above pH 7.5 short of iron and zinc. Values from Utah State, UC, the Almond Board, and Oregon State; soil pH from a fertilizer maker (Yara), as no extension guide gives it; Kc from López-Urrea et al. (2024).
+    notes: Paper-shelled and sweet. Nurseries sell it as hardy to zone 5, self-fruitful, and partly dwarfing.
+notes: Not self-fruitful; plant a second variety, or a peach that blooms at the same time. It blooms early, and frost below -2 °C during or after bloom kills the flowers, so plant on a gentle slope where cold air drains away. Needs 400 to 500 hours below 7 °C in winter, and deep, well-drained soil; very salt-sensitive, and above pH 7.5 short of iron and zinc. Zones 8 and 9 are derived; a UC trial orchard grows it in Stanislaus County, zone 9b on the USDA map. Kc from López-Urrea et al. (2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: usu-almond
+    fields:
+      [
+        names,
+        use,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        rootstocks,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: usu-tree-browser-almond
+    fields: [habit, lifeCycle, hardinessZones]
+  - id: ucipm-almond-site
+    fields: [sun, notes]
+  - id: abc-salinity-guide
+    fields: [notes]
+  - id: duncan-almond-spacing
+    fields: [hardinessZones, varieties, notes]
+  - id: usda-phzm
+    fields: [hardinessZones, notes]
+  - id: lopez-urrea-2024
+    fields: [cropCoefficients, notes]

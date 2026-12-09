@@ -22,10 +22,10 @@ rootstocks:
     named:
       - id: lovell
         name: Lovell (peach)
-        notes: The preferred rootstock for European plums in Alabama.
+        notes: Alabama's preferred rootstock for European plums.
       - id: myrobalan
         name: Myrobalan
-        notes: A plum seedling rootstock for European plums, hardy to zone 3.
+        notes: A plum seedling rootstock that Alabama also accepts for European plums, though it prefers Lovell.
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.5
@@ -36,21 +36,46 @@ windows:
 varieties:
   - id: plum-stanley
     name: Stanley
-    notes: A European plum that grows well in New Hampshire.
+    notes: One of New Hampshire's suggested European plums.
   - id: plum-early-italian
     name: Early Italian
-    notes: A European plum that grows well in New Hampshire.
+    notes: One of New Hampshire's suggested European plums.
   - id: plum-green-gage
     name: Green Gage
-    notes: A European plum that grows well in New Hampshire.
+    notes: One of New Hampshire's suggested European plums.
   - id: plum-castleton
     name: Castleton
-    notes: A European plum that grows well in New Hampshire.
+    notes: One of New Hampshire's suggested European plums.
   - id: plum-french-damson
     name: French Damson
     notes: A European damson recommended by Cornell; ripens after Stanley.
-notes: European plum. Many are self-fruitful but bear more with a second European variety nearby. Japanese plums (zones 5 to 9) need a Japanese or American plum to pollinate them, as European plum pollen does not work. Poor in wet or heavy soil. Values from Utah State, Alabama, New Hampshire, and Cornell extension guides; crop coefficients from López-Urrea et al. (2024).
+notes: European plum. Many are self-fruitful but bear more with another European variety nearby. Japanese plums (zones 5 to 9) bloom 10 to 14 days earlier and need a Japanese or American plum to pollinate them, as European plum pollen does not work. Poor in wet or heavy soil, and somewhat prone to iron chlorosis in alkaline soil. Prune every year in late winter or early spring, to a modified central leader. Crop coefficients from López-Urrea et al. (2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: usu-plum
+    fields:
+      [
+        names,
+        lifeCycle,
+        frostTolerance,
+        hardinessZones,
+        water,
+        feeding,
+        spacingCm,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: ncsu-plum
+    fields: [habit, use, sun]
+  - id: unh-stone-fruit
+    fields: [sun, soilPh, windows, varieties]
+  - id: cornell-fruit-guide
+    fields: [rootstocks, varieties, notes]
+  - id: aces-anr-0053-g
+    fields: [rootstocks]
+  - id: lopez-urrea-2024
+    fields: [cropCoefficients, notes]
