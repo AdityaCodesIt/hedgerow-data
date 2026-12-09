@@ -790,6 +790,77 @@
   publisher: Utah State University Extension
   kind: extension
   url: https://extension.usu.edu/yardandgarden/research/kale-in-the-garden
+- id: umn-kohlrabi
+  title: Growing kohlrabi in home gardens
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-kohlrabi
+- id: umn-turnips-rutabagas
+  title: Growing turnips and rutabagas in home gardens
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-turnips-and-rutabagas
+- id: umn-chinese-cabbage-bok-choy
+  title: Growing Chinese cabbage and bok choy in home gardens
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-chinese-cabbage-and-bok-choy
+- id: usu-kohlrabi
+  title: How to grow kohlrabi in your garden
+  publisher: Utah State University Extension
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/kohlrabi-in-the-garden
+- id: usu-mustard
+  title: How to grow mustard in your garden
+  publisher: Utah State University Extension
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/mustard-in-the-garden
+- id: usu-rutabagas-turnips
+  title: How to grow rutabagas and turnips in your garden
+  publisher: Utah State University Extension
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/rutabagas-and-turnips-in-the-garden
+- id: ncsu-kohlrabi
+  title: Brassica oleracea (Kohlrabi Group) (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/brassica-oleracea-kohlrabi-group/
+- id: ncsu-mustard
+  title: Brassica juncea (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/brassica-juncea/
+- id: ncsu-turnip
+  title: Brassica rapa (Rapifera Group) (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/brassica-rapa-rapifera-group/
+- id: ncsu-bok-choy
+  title: Brassica rapa (Chinensis Group) (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/brassica-rapa-chinensis-group/
+- id: tamu-kohlrabi
+  title: Kohlrabi (vegetable crop guide)
+  publisher: Texas AgriLife Extension Service
+  authors: J. Masabni
+  kind: extension
+  url: https://aggiehorticulture.tamu.edu/vegetable/wp-content/uploads/sites/10/2011/10/kohlrabi.pdf
+- id: clemson-hgic-1306
+  title: Chinese Vegetables (HGIC 1306)
+  publisher: Clemson Cooperative Extension, Home & Garden Information Center
+  year: 2024
+  kind: extension
+  url: https://hgic.clemson.edu/factsheet/chinese-vegetables/
+- id: mu-chinese-cabbage
+  title: Cool-loving Chinese cabbage grows well in Missouri autumns
+  publisher: University of Missouri Extension
+  authors: D. Trinklein
+  kind: extension
+  url: https://extension.missouri.edu/news/cool-loving-chinese-cabbage-grows-well-in-missouri-autumns
 
 # Research
 - id: riesselman-2006
