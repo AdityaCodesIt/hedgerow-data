@@ -30,7 +30,6 @@
   reference: Pinero (2017), University of Missouri Environment & Garden; UMN; Clemson (Hubbard types are the most damaged by squash bug)
   references: [mu-pinero-2017, umn-companion-planting, clemson-hgic-2207]
   pests: [squash-bug, cucumber-beetles, squash-vine-borer]
-  source: hand-curation
 - crops: [winter-squash, cucumber]
   kind: helps
   benefits: [trap-crop]
@@ -42,7 +41,6 @@
   reference: UMN
   references: [umn-companion-planting]
   pests: [cucumber-beetles]
-  source: hand-curation
 - crops: [nasturtium, summer-squash]
   kind: helps
   benefits: [deters-pests]
@@ -54,7 +52,6 @@
   reference: Riesselman (2006), Iowa State Research Farm Progress Reports 295; Doughty et al. (2016), Journal of Integrated Pest Management 7(1); UMN
   references: [riesselman-2006, doughty-2016, umn-companion-planting]
   pests: [squash-bug, cucumber-beetles]
-  source: hand-curation
 - crops: [marigold, summer-squash]
   kind: helps
   benefits: [deters-pests, attracts-beneficials]
@@ -68,7 +65,6 @@
   reference: Riesselman (2006), Iowa State Research Farm Progress Reports 295; Lopez & Liburd (2019), SARE report GS17-171; UMN
   references: [riesselman-2006, lopez-liburd-2019, umn-companion-planting]
   pests: [squash-bug, cucumber-beetles, aphids]
-  source: hand-curation
 - crops: [sweet-alyssum, summer-squash]
   kind: helps
   benefits: [attracts-beneficials]
@@ -80,7 +76,6 @@
   reference: Lopez & Liburd (2019), SARE report GS17-171; UMN
   references: [lopez-liburd-2019, umn-companion-planting]
   pests: [aphids]
-  source: hand-curation
 
 # Cabbage family
 - crops: [thyme, broccoli]
@@ -94,7 +89,6 @@
   reference: Riesselman (2006), Iowa State Research Farm Progress Reports 295; UMN
   references: [riesselman-2006, umn-companion-planting]
   pests: [imported-cabbageworm, cabbage-looper]
-  source: hand-curation
 - crops: [nasturtium, broccoli]
   kind: helps
   benefits: [deters-pests]
@@ -106,7 +100,6 @@
   reference: Riesselman (2006), Iowa State Research Farm Progress Reports 295; UMN
   references: [riesselman-2006, umn-companion-planting]
   pests: [imported-cabbageworm, cabbage-looper]
-  source: hand-curation
 - crops: [onion, broccoli]
   kind: helps
   benefits: [deters-pests]
@@ -118,7 +111,6 @@
   reference: Riesselman (2006), Iowa State Research Farm Progress Reports 295; UMN
   references: [riesselman-2006, umn-companion-planting]
   pests: [imported-cabbageworm, cabbage-looper]
-  source: hand-curation
 - crops: [marigold, cabbage]
   kind: helps
   benefits: [deters-pests]
@@ -130,7 +122,6 @@
   reference: Riesselman (2006), Iowa State Research Farm Progress Reports 295; UMN
   references: [riesselman-2006, umn-companion-planting]
   pests: [imported-cabbageworm, cabbage-looper]
-  source: hand-curation
 - crops: [nasturtium, cabbage]
   kind: helps
   benefits: [deters-pests]
@@ -142,7 +133,6 @@
   reference: Riesselman (2006), Iowa State Research Farm Progress Reports 295; UMN
   references: [riesselman-2006, umn-companion-planting]
   pests: [imported-cabbageworm, cabbage-looper]
-  source: hand-curation
 - crops: [onion, cabbage]
   kind: helps
   benefits: [deters-pests]
@@ -154,7 +144,6 @@
   reference: Riesselman (2006), Iowa State Research Farm Progress Reports 295; UMN
   references: [riesselman-2006, umn-companion-planting]
   pests: [imported-cabbageworm, cabbage-looper]
-  source: hand-curation
 - crops: [dill, cabbage]
   kind: helps
   benefits: [attracts-beneficials]
@@ -166,7 +155,6 @@
   reference: Clemson Cooperative Extension HGIC, "Attracting Beneficial Insects" (A. Jeffers, 2020)
   references: [clemson-beneficial-insects]
   pests: [imported-cabbageworm, cabbage-looper]
-  source: hand-curation
 - crops: [dill, broccoli]
   kind: helps
   benefits: [attracts-beneficials]
@@ -178,7 +166,6 @@
   reference: Clemson Cooperative Extension HGIC, "Attracting Beneficial Insects" (A. Jeffers, 2020)
   references: [clemson-beneficial-insects]
   pests: [imported-cabbageworm, cabbage-looper]
-  source: hand-curation
 - crops: [parsley, cabbage]
   kind: helps
   benefits: [attracts-beneficials]
@@ -190,7 +177,6 @@
   reference: Clemson Cooperative Extension HGIC, "Attracting Beneficial Insects" (A. Jeffers, 2020)
   references: [clemson-beneficial-insects]
   pests: [imported-cabbageworm, cabbage-looper]
-  source: hand-curation
 - crops: [parsley, broccoli]
   kind: helps
   benefits: [attracts-beneficials]
@@ -202,7 +188,6 @@
   reference: Clemson Cooperative Extension HGIC, "Attracting Beneficial Insects" (A. Jeffers, 2020)
   references: [clemson-beneficial-insects]
   pests: [imported-cabbageworm, cabbage-looper]
-  source: hand-curation
 - crops: [tansy, cabbage]
   kind: helps
   benefits: [attracts-beneficials]
@@ -214,7 +199,6 @@
   reference: Clemson Cooperative Extension HGIC, "Attracting Beneficial Insects" (A. Jeffers, 2020)
   references: [clemson-beneficial-insects]
   pests: [imported-cabbageworm, cabbage-looper]
-  source: hand-curation
 - crops: [tansy, broccoli]
   kind: helps
   benefits: [attracts-beneficials]
@@ -226,7 +210,6 @@
   reference: Clemson Cooperative Extension HGIC, "Attracting Beneficial Insects" (A. Jeffers, 2020)
   references: [clemson-beneficial-insects]
   pests: [imported-cabbageworm, cabbage-looper]
-  source: hand-curation
 - crops: [thyme, brussels-sprouts]
   kind: helps
   benefits: [deters-pests]
@@ -236,7 +219,6 @@
     - where: Greenhouse, United Kingdom
   reference: Dover (1986), Entomologia Experimentalis et Applicata 42; UMN; Clemson
   references: [dover-1986, umn-companion-planting, clemson-repel-insects]
-  source: hand-curation
 
 # Tomato
 - crops: [marigold, tomato]
@@ -248,7 +230,6 @@
     - where: Greenhouse, United Kingdom
   reference: Conboy et al. (2019), PLOS ONE 14(3) e0213071; UMN
   references: [conboy-2019, umn-companion-planting]
-  source: hand-curation
 - crops: [basil, tomato]
   kind: helps
   benefits: [deters-pests]
@@ -268,7 +249,6 @@
       clemson-plant-partners,
       clemson-repel-insects,
     ]
-  source: hand-curation
 
 # Lettuce
 - crops: [cilantro, lettuce]
@@ -282,7 +262,6 @@
   reference: UC IPM
   references: [ucipm-lettuce-aphid]
   pests: [aphids]
-  source: hand-curation
 - crops: [sweet-alyssum, lettuce]
   kind: helps
   benefits: [attracts-beneficials]
@@ -294,7 +273,6 @@
   reference: UC IPM
   references: [ucipm-lettuce-aphid]
   pests: [aphids]
-  source: hand-curation
 
 # Three sisters and space sharing
 - crops: [sweet-corn, pole-bean]
@@ -309,7 +287,6 @@
       zones: { min: 7, max: 9 }
   reference: UMN; Clemson
   references: [umn-companion-planting, clemson-plant-partners]
-  source: hand-curation
 - crops: [sweet-corn, winter-squash]
   kind: helps
   benefits: [ground-cover, shade]
@@ -322,7 +299,6 @@
       zones: { min: 7, max: 9 }
   reference: UMN; Clemson
   references: [umn-companion-planting, clemson-plant-partners]
-  source: hand-curation
 
 # Pollinators for crops that need them
 - crops: [borage, summer-squash]
@@ -335,7 +311,6 @@
       zones: { min: 7, max: 9 }
   reference: Clemson
   references: [clemson-plant-partners]
-  source: hand-curation
 - crops: [borage, melon]
   kind: helps
   benefits: [attracts-pollinators]
@@ -346,7 +321,6 @@
       zones: { min: 7, max: 9 }
   reference: Clemson
   references: [clemson-plant-partners]
-  source: hand-curation
 - crops: [calendula, summer-squash]
   kind: helps
   benefits: [attracts-pollinators]
@@ -357,7 +331,6 @@
       zones: { min: 7, max: 9 }
   reference: Clemson
   references: [clemson-plant-partners]
-  source: hand-curation
 - crops: [calendula, melon]
   kind: helps
   benefits: [attracts-pollinators]
@@ -368,7 +341,6 @@
       zones: { min: 7, max: 9 }
   reference: Clemson
   references: [clemson-plant-partners]
-  source: hand-curation
 
 # Keep apart
 - crops: [tomato, potato]
@@ -382,7 +354,6 @@
   reference: University of Minnesota Extension, "Late blight of tomato and potato"
   references: [umn-late-blight]
   pests: [late-blight]
-  source: hand-curation
 - crops: [potato, eggplant]
   kind: hinders
   benefits: [shares-pests]
@@ -394,7 +365,6 @@
   reference: University of Minnesota Extension, "Colorado potato beetle"
   references: [umn-colorado-potato-beetles]
   pests: [colorado-potato-beetle]
-  source: hand-curation
 - crops: [tomato, sweet-corn]
   kind: hinders
   benefits: [shares-pests]
@@ -405,7 +375,6 @@
       zones: { min: 7, max: 9 }
   reference: Clemson
   references: [clemson-plant-partners]
-  source: hand-curation
 
 # Verticillium wilt: tomato-family crops leave it in the soil for fruit that follows
 - crops: [strawberry, tomato]
@@ -418,7 +387,6 @@
     - where: Pennsylvania, USA
   reference: Utah State University Extension, "How to Grow Strawberries in Your Garden"; Penn State Extension, "Bramble Disease - Verticillium Wilt"
   references: [usu-strawberries, psu-bramble-verticillium-wilt]
-  source: hand-curation
 - crops: [strawberry, potato]
   kind: hinders
   benefits: [shares-pests]
@@ -429,7 +397,6 @@
     - where: Pennsylvania, USA
   reference: Utah State University Extension, "How to Grow Strawberries in Your Garden"; Penn State Extension, "Bramble Disease - Verticillium Wilt"
   references: [usu-strawberries, psu-bramble-verticillium-wilt]
-  source: hand-curation
 - crops: [strawberry, eggplant]
   kind: hinders
   benefits: [shares-pests]
@@ -440,7 +407,6 @@
     - where: Pennsylvania, USA
   reference: Utah State University Extension, "How to Grow Strawberries in Your Garden"; Penn State Extension, "Bramble Disease - Verticillium Wilt"
   references: [usu-strawberries, psu-bramble-verticillium-wilt]
-  source: hand-curation
 - crops: [strawberry, sweet-pepper]
   kind: hinders
   benefits: [shares-pests]
@@ -451,7 +417,6 @@
     - where: Pennsylvania, USA
   reference: Utah State University Extension, "How to Grow Strawberries in Your Garden"; Penn State Extension, "Bramble Disease - Verticillium Wilt"
   references: [usu-strawberries, psu-bramble-verticillium-wilt]
-  source: hand-curation
 - crops: [strawberry, hot-pepper]
   kind: hinders
   benefits: [shares-pests]
@@ -462,7 +427,6 @@
     - where: Pennsylvania, USA
   reference: Utah State University Extension, "How to Grow Strawberries in Your Garden"; Penn State Extension, "Bramble Disease - Verticillium Wilt"
   references: [usu-strawberries, psu-bramble-verticillium-wilt]
-  source: hand-curation
 - crops: [raspberry, tomato]
   kind: hinders
   benefits: [shares-pests]
@@ -473,7 +437,6 @@
     - where: Illinois, USA
   reference: Penn State Extension, "Bramble Disease - Verticillium Wilt"; University of Illinois Extension, "Growing Raspberries"
   references: [psu-bramble-verticillium-wilt, illinois-raspberries]
-  source: hand-curation
 - crops: [raspberry, potato]
   kind: hinders
   benefits: [shares-pests]
@@ -484,7 +447,6 @@
     - where: Illinois, USA
   reference: Penn State Extension, "Bramble Disease - Verticillium Wilt"; University of Illinois Extension, "Growing Raspberries"
   references: [psu-bramble-verticillium-wilt, illinois-raspberries]
-  source: hand-curation
 - crops: [raspberry, eggplant]
   kind: hinders
   benefits: [shares-pests]
@@ -495,7 +457,6 @@
     - where: Illinois, USA
   reference: Penn State Extension, "Bramble Disease - Verticillium Wilt"; University of Illinois Extension, "Growing Raspberries"
   references: [psu-bramble-verticillium-wilt, illinois-raspberries]
-  source: hand-curation
 - crops: [raspberry, sweet-pepper]
   kind: hinders
   benefits: [shares-pests]
@@ -506,7 +467,6 @@
     - where: Illinois, USA
   reference: Penn State Extension, "Bramble Disease - Verticillium Wilt"; University of Illinois Extension, "Growing Raspberries"
   references: [psu-bramble-verticillium-wilt, illinois-raspberries]
-  source: hand-curation
 - crops: [raspberry, hot-pepper]
   kind: hinders
   benefits: [shares-pests]
@@ -517,7 +477,6 @@
     - where: Illinois, USA
   reference: Penn State Extension, "Bramble Disease - Verticillium Wilt"; University of Illinois Extension, "Growing Raspberries"
   references: [psu-bramble-verticillium-wilt, illinois-raspberries]
-  source: hand-curation
 - crops: [raspberry, strawberry]
   kind: hinders
   benefits: [shares-pests]
@@ -528,7 +487,6 @@
     - where: Illinois, USA
   reference: Penn State Extension, "Bramble Disease - Verticillium Wilt"; University of Illinois Extension, "Growing Raspberries"
   references: [psu-bramble-verticillium-wilt, illinois-raspberries]
-  source: hand-curation
 - crops: [blackberry, tomato]
   kind: hinders
   benefits: [shares-pests]
@@ -538,7 +496,6 @@
     - where: Pennsylvania, USA
   reference: Penn State Extension, "Bramble Disease - Verticillium Wilt"
   references: [psu-bramble-verticillium-wilt]
-  source: hand-curation
 - crops: [blackberry, potato]
   kind: hinders
   benefits: [shares-pests]
@@ -548,7 +505,6 @@
     - where: Pennsylvania, USA
   reference: Penn State Extension, "Bramble Disease - Verticillium Wilt"
   references: [psu-bramble-verticillium-wilt]
-  source: hand-curation
 - crops: [blackberry, eggplant]
   kind: hinders
   benefits: [shares-pests]
@@ -558,7 +514,6 @@
     - where: Pennsylvania, USA
   reference: Penn State Extension, "Bramble Disease - Verticillium Wilt"
   references: [psu-bramble-verticillium-wilt]
-  source: hand-curation
 - crops: [blackberry, sweet-pepper]
   kind: hinders
   benefits: [shares-pests]
@@ -568,7 +523,6 @@
     - where: Pennsylvania, USA
   reference: Penn State Extension, "Bramble Disease - Verticillium Wilt"
   references: [psu-bramble-verticillium-wilt]
-  source: hand-curation
 - crops: [blackberry, hot-pepper]
   kind: hinders
   benefits: [shares-pests]
@@ -578,4 +532,3 @@
     - where: Pennsylvania, USA
   reference: Penn State Extension, "Bramble Disease - Verticillium Wilt"
   references: [psu-bramble-verticillium-wilt]
-  source: hand-curation

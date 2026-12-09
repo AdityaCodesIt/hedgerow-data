@@ -53,11 +53,9 @@ varieties:
     name: Meech's Prolific
     notes: A heavy cropper with sweetly scented, pear-shaped yellow fruit (RHS).
 notes: A small tree, to about 4.5 m, grown for hard, fragrant fruit that is cooked, not eaten raw, for jelly, paste, and baking. The RHS says one tree crops alone; Cornell, that a second gives good crops. Bears in 5 or 6 years. Flower buds die below about -26 °C, and it blooms late enough for frost to hurt the flowers, so give it a warm, sheltered spot. Very prone to fire blight, so avoid heavy nitrogen. Crop coefficients are pear's (López-Urrea et al. 2024).
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: cornell-fruit-guide
     fields:
       [

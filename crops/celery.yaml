@@ -33,11 +33,9 @@ varieties:
     name: Tall Utah
     notes: Introduced in 1953; thick, crisp stalks a foot or more tall.
 notes: Needs steady moisture and rich soil. Seed needs light to germinate, so press it onto the surface. Plant out after nights warm up; a long cold spell can make it bolt.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: psu-celery
     fields:
       [

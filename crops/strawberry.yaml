@@ -50,7 +50,6 @@ varieties:
     name: Seascape
     notes: Day-neutral; the largest berries and the most productive of Cornell's day-neutral picks.
 notes: Plant bare-root crowns level with the soil. June-bearing types fruit from the second season; remove their first-year flowers. Day-neutral types such as Albion fruit through summer from the first year. Replant every three or four years. Hardy to zone 3 if covered with straw when nights near -7 °C. Avoid beds that grew tomatoes, potatoes, peppers, eggplants, or strawberries lately (verticillium wilt). Varieties from Cornell. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

@@ -54,7 +54,6 @@ varieties:
     name: Caprio
     notes: A winter cauliflower, ready in January on a farm near Portland, Oregon.
 notes: The fussiest of the cabbage family. Heat, drought, or a check in growth gives small, early heads. Fold the inner leaves over the head once it shows to keep it white. Keep soil at pH 6.3 or above, and lime it above pH 7 where clubroot is in the soil (Oregon State). Crop coefficients from FAO-56, updated by Pereira et al. (2021).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

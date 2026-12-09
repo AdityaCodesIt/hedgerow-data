@@ -53,11 +53,9 @@ varieties:
     name: Shinko
     notes: Large, bronze-russet fruit, best in hot summers; bears every year and is nearly resistant to fire blight.
 notes: Partly self-fruitful, but crops better with two or more varieties planted together, and needs a second where bloom-time weather is cool. About as winter hardy as Bosc pear, to about -29 °C, but less hardy than Bartlett. Thin to one or two fruit per spur for size and a crop every year. The tender skin bruises and darkens after rough handling. On European pear roots most Japanese varieties grow about half size. Crop coefficients from FAO-56 Table 12 (pears).
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: ncsu-asian-pear
     fields:
       [names, habit, use, lifeCycle, frostTolerance, hardinessZones, sun, spacingCm, rootstocks]

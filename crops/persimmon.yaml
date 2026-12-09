@@ -74,11 +74,9 @@ varieties:
     name: Morris Burton
     notes: Listed by NC State.
 notes: A native tree, 9 m or taller. Most trees are male or female, so plant several, or a self-pollinating variety. Fruit is astringent until fully soft. Frost does not ripen it and ruins unripe fruit, so in the north grow early varieties. Drought resistant, but water deeply in very dry spells. Too much nitrogen can make fruit drop. Asian persimmons may die below about -12 °C. Crop coefficients are Asian persimmon's at low to medium density (Pereira et al. 2024).
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: cornell-fruit-guide
     fields:
       [

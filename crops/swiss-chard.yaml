@@ -48,11 +48,9 @@ varieties:
     name: Brilliant Lights
     notes: Stems in a mix of colors from red to gold.
 notes: A beet grown for its leaves and stems rather than a swollen root. Pick the outer leaves and the young ones keep growing, so one planting crops until frost. Crop coefficients are FAO-56 Table 12's small-vegetable group values; FAO-56 does not list chard.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: umd-swiss-chard
     fields:
       [

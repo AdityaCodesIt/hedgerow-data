@@ -45,7 +45,6 @@ varieties:
     name: Pixwell
     notes: American; very productive and easy to propagate, but the fruit is poor and it is hardy only to zone 5.
 notes: A thorny bush 1 to 1.5 m tall and wide; self-fertile, so one plant bears, and a heavy feeder. Needs at least 1,000 hours of winter chill and does best with some shade in the hottest part of the day. Fruits on one-year-old wood and older spurs. Some areas restrict gooseberries, as they host white pine blister rust. Values from Utah State, Minnesota, and Cornell extension guides; crop coefficients from FAO-56 Table 12 (berries, bushes).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

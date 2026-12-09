@@ -23,11 +23,9 @@ cropCoefficients:
 windows:
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: 0 }
 notes: Grown for leaves rich in potassium and nitrogen, for mulch, compost, or a liquid feed (leaves soaked in water for a week); bees work the flowers. Most gardeners plant Russian comfrey ('Bocking 14') from root cuttings laid flat 5 to 10 cm deep. Any piece of root left in the ground sprouts, so choose a permanent spot. Contains pyrrolizidine alkaloids, which damage the liver; do not eat it. Crop coefficients are FAO-56's small-vegetable values, a general guideline.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: usu-comfrey
     fields:
       [

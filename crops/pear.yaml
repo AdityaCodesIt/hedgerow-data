@@ -81,11 +81,9 @@ varieties:
     name: Seckel
     notes: The one pear Cornell does not call very prone to fire blight; sets fruit alone but crops better with a partner (Oklahoma).
 notes: Needs a second variety nearby for pollination. Pick European pears mature but still firm and let them ripen indoors; tree-ripened pears turn gritty. Starts fruiting in 3 to 10 years. All but Seckel are very prone to fire blight, so avoid wet, very acid, or overfed soil. The dwarf and semi-dwarf spacing is scaled from the standard tree's. Varieties from Cornell. Crop coefficients from López-Urrea et al. (2024).
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: ncsu-pear
     fields: [names, habit, use, lifeCycle, frostTolerance, hardinessZones, sun]
   - id: umn-pear

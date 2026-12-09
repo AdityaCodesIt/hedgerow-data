@@ -49,11 +49,9 @@ varieties:
     daysToMaturity: { min: 60, max: 60 }
     notes: A watermelon type, white outside with fuchsia flesh; best sown in early spring or fall.
 notes: Fast and easy. Sow a short row every week or two; roots turn woody and hot if left in the ground or grown in summer heat. Winter radishes are slower, sown in mid to late summer, and keep for months in cold storage.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: umd-radishes
     fields:
       [

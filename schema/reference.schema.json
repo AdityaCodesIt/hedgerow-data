@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/hedgerow-garden/hedgerow-data/schema/reference.schema.json",
   "title": "Reference",
-  "description": "One entry in references.yaml: a guide, paper, database, or regulation a value comes from. Not a data source: the facts are written in our own words. Crops, companion pairs, and pests cite it by id.",
+  "description": "One entry in references.yaml: a guide, paper, database, or regulation a value comes from. Facts are written in our own words; only Wikidata's taxonomy (CC0) is used as is. Crops, companion pairs, and pests cite it by id.",
   "type": "object",
   "additionalProperties": false,
   "required": ["id", "title", "publisher", "kind"],

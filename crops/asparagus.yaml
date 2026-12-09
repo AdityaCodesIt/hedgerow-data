@@ -29,11 +29,9 @@ varieties:
     name: Mary Washington
     notes: Open-pollinated and very cold-hardy, but it yields less than the all-male Jersey varieties.
 notes: Planted as dormant crowns in a trench, which is what transplant means here. A bed crops for 15 years or more. Do not harvest in the first year, and only briefly in the second, so the roots build up.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: umd-asparagus
     fields:
       [names, habit, use, lifeCycle, frostTolerance, sun, feeding, spacingCm, sowingDepthCm, notes]

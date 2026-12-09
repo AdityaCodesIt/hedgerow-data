@@ -5,8 +5,11 @@
 // sentence is not. A required check on every pull request, and weekly. A
 // page that cannot be read is listed, not failed, so an outage cannot fail it.
 //
-//   node scripts/wording.mjs           report, exit 1 when a run is found
-//   node scripts/wording.mjs --json    the same, as JSON
+//   node scripts/wording.mjs               report, exit 1 when a run is found
+//   node scripts/wording.mjs --json        the same, as JSON
+//   node scripts/wording.mjs --base REF    only values added or changed since
+//                                          the git commit REF (a pull request)
+import { execFileSync } from 'node:child_process';
 import { readdirSync, readFileSync } from 'node:fs';
 import { parse } from 'yaml';
 
@@ -123,6 +126,44 @@ export function citedValues(pests, companions, crops = []) {
   return out;
 }
 
+/**
+ * The values that are new since the base: their text, place, or references
+ * changed, or a reference they cite has a new address. A value that only
+ * moved within its file is unchanged.
+ */
+export function changedValues(values, baseValues, references, baseReferences) {
+  const key = (v) => JSON.stringify([v.where, v.text, [...v.refs].sort()]);
+  const before = new Set(baseValues.map(key));
+  const moved = (id) => references.get(id)?.url !== baseReferences.get(id)?.url;
+  return values.filter((v) => !before.has(key(v)) || v.refs.some(moved));
+}
+
+/** The dataset's references and cited values, read with `read(file)`. */
+function load(read, cropFiles) {
+  const references = new Map((read('references.yaml') ?? []).map((r) => [r.id, r]));
+  const crops = cropFiles.map((f) => read(`crops/${f}`));
+  const values = citedValues(read('pests.yaml') ?? [], read('companions.yaml') ?? [], crops);
+  return { references, values };
+}
+
+/** The dataset as it was at a git commit; a file it did not have reads as missing. */
+function loadAt(ref) {
+  const git = (...args) => execFileSync('git', args, { encoding: 'utf8', stdio: 'pipe' });
+  const read = (file) => {
+    try {
+      return parse(git('show', `${ref}:${file}`));
+    } catch {
+      // The file is new since the base, so everything in it counts as changed.
+      return undefined;
+    }
+  };
+  const cropFiles = git('ls-tree', '--name-only', `${ref}`, 'crops/')
+    .split('\n')
+    .filter((f) => f.endsWith('.yaml'))
+    .map((f) => f.slice('crops/'.length));
+  return load(read, cropFiles);
+}
+
 async function fetchPage(url) {
   const res = await fetch(url, {
     headers: { 'user-agent': 'hedgerow-data wording check' },
@@ -136,11 +177,18 @@ async function fetchPage(url) {
 
 async function main() {
   const read = (file) => parse(readFileSync(new URL(`../${file}`, import.meta.url), 'utf8'));
-  const references = new Map(read('references.yaml').map((r) => [r.id, r]));
-  const crops = readdirSync(new URL('../crops/', import.meta.url))
-    .filter((f) => f.endsWith('.yaml'))
-    .map((f) => read(`crops/${f}`));
-  const values = citedValues(read('pests.yaml'), read('companions.yaml'), crops);
+  const cropFiles = readdirSync(new URL('../crops/', import.meta.url)).filter((f) =>
+    f.endsWith('.yaml'),
+  );
+  const { references, values: all } = load(read, cropFiles);
+  const at = process.argv.indexOf('--base');
+  let values = all;
+  if (at !== -1) {
+    const ref = process.argv[at + 1];
+    if (!ref) throw new Error('--base needs a git commit, such as HEAD^1');
+    const base = loadAt(ref);
+    values = changedValues(all, base.values, references, base.references);
+  }
 
   const pages = new Map();
   const unread = [];

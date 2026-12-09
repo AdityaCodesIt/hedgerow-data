@@ -26,7 +26,6 @@ windows:
   indoorStart: { frost: last, weeksEarliest: -4, weeksLatest: -3 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
 notes: A native prairie flower for pollinators; leave the seed heads standing over winter for goldfinches. It grows in sun or part shade and takes drought once established; space it for airflow against mildew. Barely cover the seed. Germination improves after a month or two cold and moist, so chill seed first or sow it outdoors in fall; seedlings take two years or more to fill out. Values from Clemson, Penn State, and Virginia Tech guides. Crop coefficients are yarrow's (Pereira et al. 2024).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

@@ -1,7 +1,7 @@
 # Licence and origin of every file, checked by `reuse lint` in CI
 # (https://reuse.software). Everything here is CC0: see LICENSE and
-# CONTRIBUTING.md. Data values are written in our own words from the sources
-# in sources.yaml; references.yaml lists what they cite.
+# CONTRIBUTING.md. Data values are written in our own words from the guides,
+# papers, and databases in references.yaml.
 version = 1
 
 [[annotations]]

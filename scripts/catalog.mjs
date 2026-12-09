@@ -71,7 +71,6 @@ export function load(dir = ROOT) {
     .map((file) => ({ file, crop: parse(readFileSync(join(cropDir, file), 'utf8')) }));
   return {
     families: read('families.yaml') ?? [],
-    sources: read('sources.yaml') ?? [],
     companions: read('companions.yaml') ?? [],
     pests: read('pests.yaml') ?? [],
     references: read('references.yaml') ?? [],
@@ -84,13 +83,7 @@ export function validate(data, schema = readSchema()) {
   const errors = [];
   const check = new Ajv2020({ allErrors: true, strict: true }).compile(schema);
   const familyIds = idSet(data.families, 'families.yaml', errors);
-  const sourceIds = idSet(data.sources, 'sources.yaml', errors);
   const cite = citations(data.references ?? [], errors);
-  // A source's license must allow CC0 output (schema/source.schema.json).
-  checkEntries(data.sources, 'sources.yaml', 'source.schema.json', errors);
-  const sourceKind = new Map(
-    (Array.isArray(data.sources) ? data.sources : []).map((s) => [s?.id, s?.kind]),
-  );
   const cropIds = new Set();
   const varietyIds = new Set();
   const englishNames = new Map();
@@ -115,18 +108,12 @@ export function validate(data, schema = readSchema()) {
     englishNames.set(name, at);
 
     if (!familyIds.has(crop.family)) errors.push(`${at}: unknown family "${crop.family}"`);
-    for (const s of crop.sources) {
-      if (!sourceIds.has(s.source)) errors.push(`${at}: unknown source "${s.source}"`);
-    }
-    errors.push(...checkProvenance(at, crop, sourceKind));
-    if (crop.references) {
-      cite(
-        `${at} references`,
-        crop.references.map((r) => r.id),
-        true,
-      );
-      errors.push(...checkCited(at, crop, sourceKind, citableFields(schema)));
-    }
+    cite(
+      `${at} references`,
+      crop.references.map((r) => r.id),
+      true,
+    );
+    errors.push(...checkCited(at, crop, citableFields(schema)));
     errors.push(...checkPlausible(at, crop));
     for (const [method, w] of Object.entries(crop.windows)) {
       if (w.weeksEarliest > w.weeksLatest)
@@ -219,9 +206,7 @@ export function validate(data, schema = readSchema()) {
   const pests = data.pests ?? [];
   const pestIds = idSet(pests, 'pests.yaml', errors);
   (Array.isArray(pests) ? pests : []).forEach((pest, i) =>
-    errors.push(
-      ...checkPest(`pests.yaml[${i}] ${pest?.id ?? ''}`.trim(), pest, cropIds, sourceIds, cite),
-    ),
+    errors.push(...checkPest(`pests.yaml[${i}] ${pest?.id ?? ''}`.trim(), pest, cropIds, cite)),
   );
 
   if (!Array.isArray(data.companions)) {
@@ -238,7 +223,6 @@ export function validate(data, schema = readSchema()) {
         errors.push(`${at}: kind must be one of ${[...COMPANION_KINDS].join(', ')}`);
       if (typeof pair.reason !== 'string' || !pair.reason.trim())
         errors.push(`${at}: reason is required`);
-      if (!sourceIds.has(pair.source)) errors.push(`${at}: unknown source "${pair.source}"`);
       const allowed = pair.kind === 'hinders' ? HINDERS : HELPS;
       if (!Array.isArray(pair.benefits) || pair.benefits.length === 0) {
         errors.push(`${at}: benefits must list what the pairing does`);
@@ -266,7 +250,7 @@ export function validate(data, schema = readSchema()) {
 }
 
 /** Problems with one pest or disease in pests.yaml. */
-function checkPest(at, pest, cropIds, sourceIds, cite) {
+function checkPest(at, pest, cropIds, cite) {
   const errors = [];
   if (!/^[a-z][a-z0-9-]*$/.test(pest.id ?? ''))
     errors.push(`${at}: id must be lower case with hyphens`);
@@ -305,7 +289,6 @@ function checkPest(at, pest, cropIds, sourceIds, cite) {
       );
   if (!CONTROL_GROUPS.slice(0, 3).some((g) => pest.controls?.[g]?.length))
     errors.push(`${at}: IPM reaches for a cultural, physical, or biological control first`);
-  if (!sourceIds.has(pest.source)) errors.push(`${at}: unknown source "${pest.source}"`);
 
   const occurs = pest.occursIn;
   if (occurs !== undefined) {
@@ -398,7 +381,7 @@ function checkShownIn(at, shownIn) {
   return errors;
 }
 
-/** The release file's content: every crop, family, source, and pair, in a stable order. */
+/** The release file's content: every crop, family, and pair, in a stable order. */
 export function build(data, version) {
   if (!/^\d+\.\d+\.\d+$/.test(version))
     throw new Error(`version must be MAJOR.MINOR.PATCH, got "${version}"`);
@@ -407,7 +390,6 @@ export function build(data, version) {
     license: 'CC0-1.0',
     units: { length: 'cm', temperature: 'C' },
     families: data.families,
-    sources: data.sources,
     crops: data.crops.map((c) => c.crop),
     companions: data.companions,
     pests: data.pests ?? [],
@@ -629,9 +611,13 @@ export function completeness(data, schema = readSchema()) {
   const applies = (field, crop) =>
     (field !== 'rootstocks' || crop.habit === 'tree') &&
     (field !== 'hardinessZones' || crop.lifeCycle === 'perennial');
+  // Until #78 is done, a crop that cites only its taxonomy lacks references.
+  optional.push('references');
   const rows = data.crops.map(({ crop }) => [
     crop.id,
-    optional.filter((f) => applies(f, crop) && crop[f] === undefined),
+    optional.filter((f) =>
+      f === 'references' ? !citesValues(crop) : applies(f, crop) && crop[f] === undefined,
+    ),
   ]);
   const lines = [
     '## Completeness',
@@ -653,21 +639,12 @@ export function completeness(data, schema = readSchema()) {
   return `${lines.join('\n')}\n`;
 }
 
-/** Taxonomy must come from a reference source; a bootstrap source needs a curator too. */
-function checkProvenance(at, crop, sourceKind) {
-  const errors = [];
-  for (const field of ['scientificName', 'family']) {
-    const backed = crop.sources.some(
-      (s) => sourceKind.get(s.source) === 'reference' && s.fields?.includes(field),
-    );
-    if (!backed)
-      errors.push(`${at}: ${field} must be credited to a reference source (fields: [${field}])`);
-  }
-  const kinds = new Set(crop.sources.map((s) => sourceKind.get(s.source)));
-  if (kinds.has('bootstrap') && !kinds.has('curation')) {
-    errors.push(`${at}: a bootstrap source must be checked by a curator; add the curation source`);
-  }
-  return errors;
+/** Taxonomy is the one thing every crop cites today (Wikidata); #78 cites the rest. */
+const TAXONOMY = ['scientificName', 'family'];
+
+/** Whether a crop cites any value beyond its taxonomy, so every value it has must be cited. */
+function citesValues(crop) {
+  return crop.references.some((r) => r.fields.some((f) => !TAXONOMY.includes(f)));
 }
 
 /** The crop fields that hold values and so must be cited (crop.schema.json). */
@@ -676,20 +653,20 @@ function citableFields(schema) {
 }
 
 /**
- * Every value field a crop has is cited: by a reference that names it, or by
- * a reference source in sources (Wikidata for taxonomy). A curation source
- * does not count: it says who wrote the value, not where it comes from.
+ * Every crop cites its taxonomy. A crop that cites any other value cites every
+ * value field it has, and no field it lacks.
+ * ponytail: crops not yet cited (#78) are checked only for taxonomy and are
+ * listed by the report; once #78 is done, drop citesValues and check them all.
  */
-function checkCited(at, crop, sourceKind, citable) {
+function checkCited(at, crop, citable) {
   const cited = crop.references.flatMap((r) => r.fields);
-  const covered = new Set([
-    ...cited,
-    ...crop.sources
-      .filter((s) => sourceKind.get(s.source) === 'reference')
-      .flatMap((s) => s.fields ?? []),
-  ]);
   const errors = [];
-  const missing = citable.filter((f) => crop[f] !== undefined && !covered.has(f));
+  const uncited = TAXONOMY.filter((f) => !cited.includes(f));
+  if (uncited.length) errors.push(`${at}: no reference cites ${uncited.join(', ')}`);
+  if (!citesValues(crop)) return errors;
+  const missing = citable.filter(
+    (f) => crop[f] !== undefined && !TAXONOMY.includes(f) && !cited.includes(f),
+  );
   if (missing.length) errors.push(`${at}: no reference cites ${missing.join(', ')}`);
   const absent = [...new Set(cited.filter((f) => crop[f] === undefined))];
   if (absent.length)

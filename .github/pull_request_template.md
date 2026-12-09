@@ -14,6 +14,6 @@
 
 - [ ] `npm run validate` and `npm test` pass
 - [ ] A line under **Unreleased** in `CHANGELOG.md` says what changed, if the `changelog` check asks for one
-- [ ] Every crop I touched lists its sources, and new sources are in `sources.yaml` with a CC0-compatible license
+- [ ] Every value I added or changed cites a reference in `references.yaml`, and nothing is copied from a source that is not CC0 or public domain
 - [ ] Every value I added or changed cites a reference I read, listed in `references.yaml`, and `npm run check:wording` finds no copied wording
 - [ ] I release this contribution under CC0 1.0

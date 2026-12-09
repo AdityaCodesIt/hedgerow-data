@@ -98,11 +98,9 @@ varieties:
     name: '421'
     notes: The most productive variety in Alabama A&M's trials; found beside Highway 421 near Bristol, Tennessee.
 notes: A native tree, 4.5 to 9 m, that suckers into a patch. Plant two unrelated varieties; flies and beetles pollinate it poorly, and hand pollinating with a brush helps. It transplants badly, so plant small container-grown trees. Fruits best in full sun; shade it its first year. Not drought tolerant; give 2.5 to 5 cm of water a week. Crop coefficients are cherimoya's, a relative (Paredes et al. 2024); none are published for pawpaw.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: aces-anr-3095
     fields:
       [habit, use, lifeCycle, sun, water, feeding, spacingCm, rootstocks, windows, varieties, notes]

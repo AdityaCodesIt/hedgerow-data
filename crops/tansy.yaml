@@ -17,11 +17,9 @@ spacingCm:
 windows:
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: 2 }
 notes: Its flowers draw lacewings, lady beetles, parasitic wasps, and tachinid flies, natural enemies of garden pests. Invasive in much of North America and a prohibited noxious weed in several states, including Colorado and Minnesota; check local rules before planting. Toxic to people and livestock. Spreads by rhizomes, root fragments, and wind-blown seed, so grow it contained and cut flowers before they set seed. Plant or divide in spring as new growth emerges.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: ncsu-tansy
     fields:
       [

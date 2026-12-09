@@ -47,7 +47,6 @@ varieties:
     name: Fallgold
     notes: Fall-bearing yellow; hardy, with very good flavour but low yields.
 notes: Planted as dormant canes. Summer-bearing types fruit on last year's canes; fall-bearing types such as Heritage fruit on this year's and can be cut to the ground each winter. A wire or trellis keeps rows upright. Suckers spread, so keep a mown path around the row. Crops are reliable in zones 5 to 7; colder winters can kill the canes above ground. Peaks about the third year; replant after about 10. Varieties from Cornell.
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

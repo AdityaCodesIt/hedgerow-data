@@ -107,9 +107,7 @@ test('catches the mistakes a schema cannot', () => {
   tomato.windows.transplant = { frost: 'last', weeksEarliest: 3, weeksLatest: 1 };
   tomato.varieties = [{ id: 'cherry', name: 'Cherry' }];
   data.crops.push({ file: 'wrong-name.yaml', crop: clone(tomatoOf(load()).crop) });
-  data.companions = [
-    { crops: ['tomato', 'nothing'], kind: 'helps', reason: 'x', source: 'hand-curation' },
-  ];
+  data.companions = [{ crops: ['tomato', 'nothing'], kind: 'helps', reason: 'x' }];
 
   const errors = validate(data).join('\n');
   assert.match(errors, /unknown family "no-such-family"/);
@@ -156,38 +154,32 @@ test('trees need rootstocks, and only trees may have them', () => {
   assert.match(errors, /tomato.yaml: rootstocks apply only to trees/);
 });
 
-test('sources need an allowed license and a kind; taxonomy needs a reference source', () => {
+test('every crop cites its scientific name and family', () => {
   const data = clone(load());
-  data.sources.push({
-    id: 'some-wiki',
-    name: 'Some wiki',
-    license: 'CC-BY-SA-4.0',
-    url: 'https://example.org',
-  });
   const tomato = tomatoOf(data).crop;
-  tomato.sources = [{ source: 'hand-curation' }];
+  tomato.references = [{ id: 'wikidata', fields: ['family'] }];
   const errors = validate(data).join('\n');
-  assert.match(
+  assert.match(errors, /tomato.yaml: no reference cites scientificName/);
+  assert.doesNotMatch(
     errors,
-    /sources.yaml some-wiki: \/license must be equal to one of the allowed values/,
+    /cites family|soilPh/,
+    'an uncited crop is checked for taxonomy only',
   );
-  assert.match(errors, /sources.yaml some-wiki: \/ must have required property 'kind'/);
-  data.sources.push({ id: 'my-notes', name: 'My notes', kind: 'curation', license: 'CC0-1.0' });
+  delete tomato.references;
   assert.match(
     validate(data).join('\n'),
-    /sources.yaml my-notes: \/ must have required property 'url'/,
+    /tomato.yaml: \/ must have required property 'references'/,
   );
-  assert.match(errors, /tomato.yaml: scientificName must be credited to a reference source/);
-  assert.match(errors, /tomato.yaml: family must be credited to a reference source/);
 });
 
 test('a crop that cites references must cite every value field it has (#78)', () => {
   const data = clone(load());
   const tomato = tomatoOf(data).crop;
   const valueFields = Object.keys(tomato).filter(
-    (f) => !['id', 'wikidataId', 'sources', 'scientificName', 'family'].includes(f),
+    (f) => !['id', 'wikidataId', 'references', 'scientificName', 'family'].includes(f),
   );
-  tomato.references = [{ id: 'umn-companion-planting', fields: valueFields }];
+  const taxonomy = { id: 'wikidata', fields: ['scientificName', 'family'] };
+  tomato.references = [taxonomy, { id: 'umn-companion-planting', fields: valueFields }];
   assert.deepEqual(
     validate(data).filter((e) => e.includes('tomato')),
     [],
@@ -202,13 +194,9 @@ test('a crop that cites references must cite every value field it has (#78)', ()
   assert.match(errors, /tomato.yaml references: unknown reference "no-such-guide"/);
   assert.match(errors, /tomato.yaml: references cite rootstocks, which it does not have/);
 
-  tomato.references = [{ id: 'umn-companion-planting', fields: ['spacingCm'] }];
-  tomato.sources = [
-    { source: 'wikidata', fields: ['scientificName', 'family'] },
-    { source: 'hand-curation', fields: ['soilPh'] },
-  ];
+  tomato.references = [taxonomy, { id: 'umn-companion-planting', fields: ['spacingCm'] }];
   const missing = validate(data).find((e) => e.includes('no reference cites')) ?? '';
-  assert.match(missing, /soilPh/, 'a curation source is not a citation');
+  assert.match(missing, /soilPh/);
   assert.match(missing, /cropCoefficients/);
   assert.doesNotMatch(missing, /spacingCm|scientificName/);
 });
@@ -236,15 +224,6 @@ test('a deprecated crop or variety may name a replacement that is still current 
   first.deprecated = 'Gone too.';
   second.replacedBy = first.id;
   assert.match(validate(data).join('\n'), /is deprecated too/);
-});
-
-test('a bootstrap source needs a curator', () => {
-  const data = clone(load());
-  tomatoOf(data).crop.sources = [
-    { source: 'wikidata', fields: ['scientificName', 'family'] },
-    { source: 'openfarm-rescue' },
-  ];
-  assert.match(validate(data).join('\n'), /a bootstrap source must be checked by a curator/);
 });
 
 test('catches values that pass the schema but cannot be right', () => {
@@ -360,16 +339,16 @@ test('the completeness report lists optional fields each crop leaves out', () =>
   const withTemperature = load().crops.filter((c) => c.crop.temperatureC).length;
   assert.match(report, new RegExp(`\\| \`temperatureC\` \\| ${withTemperature} \\|`));
   assert.match(report, /\| apple \| [^|]*temperatureC/);
-  // Tomato has every optional field but references, which no crop cites yet (#78).
+  // Tomato cites only its taxonomy so far, so it still lacks references (#78); apple cites them.
   assert.match(report, /\| tomato \| references \|/);
+  assert.doesNotMatch(report, /\| apple \| [^|]*references/);
 });
 
 test('a built release matches the release-file schema', () => {
   const schema = (name) =>
     JSON.parse(readFileSync(new URL(`../schema/${name}`, import.meta.url), 'utf8'));
   const ajv = new Ajv2020({ allErrors: true, strict: true });
-  for (const name of ['crop.schema.json', 'source.schema.json', 'reference.schema.json'])
-    ajv.addSchema(schema(name));
+  for (const name of ['crop.schema.json', 'reference.schema.json']) ajv.addSchema(schema(name));
   const check = ajv.compile(schema('catalog.schema.json'));
   assert.ok(check(build(load(), '1.2.3')), JSON.stringify(check.errors));
   assert.equal(check({ ...build(load(), '1.2.3'), license: 'CC-BY-4.0' }), false);
@@ -463,7 +442,6 @@ test('a companion pair says what it does, how well it is known, and where', () =
       evidence: 'research',
       reason: 'x',
       shownIn: [{ where: 'Iowa', zones: { min: 6, max: 5 } }],
-      source: 'hand-curation',
     },
     {
       crops: ['tomato', 'potato'],
@@ -472,7 +450,6 @@ test('a companion pair says what it does, how well it is known, and where', () =
       evidence: 'hearsay',
       reason: 'x',
       shownIn: [],
-      source: 'hand-curation',
     },
     {
       crops: ['tomato', 'potato'],
@@ -481,7 +458,6 @@ test('a companion pair says what it does, how well it is known, and where', () =
       evidence: 'traditional',
       reason: 'x',
       shownIn: [{ where: 'Anywhere' }],
-      source: 'hand-curation',
     },
   ];
   const errors = validate(data).join('\n');
@@ -578,7 +554,6 @@ test('a pest says what it attacks, when to look, and controls in IPM order', () 
       id: 'chemical-only',
       scout: { stages: ['harvest'] },
       controls: { conventional: ['malathion'], magic: ['wishing'] },
-      source: 'rumour',
     },
     { ...clone(good), id: 'no-regions', regions: [] },
     { ...clone(good), id: 'unnamed', names: { fr: 'Puceron', 'en-us': 'x' }, aliases: ['', 3] },
@@ -597,7 +572,6 @@ test('a pest says what it attacks, when to look, and controls in IPM order', () 
     /conventional products depend on what a country allows; put them under regions/,
   );
   assert.match(errors, /IPM reaches for a cultural, physical, or biological control first/);
-  assert.match(errors, /unknown source "rumour"/);
   assert.match(errors, /no-regions: regions must give the guidance for at least one place/);
   assert.match(errors, /unnamed: names.en is required/);
   assert.match(errors, /unnamed: names.en-us must be a name under a locale such as en or pt-BR/);
@@ -651,7 +625,6 @@ test('a companion pair names only real pests, and only when it acts on pests', (
     evidence: 'traditional',
     reason: 'x',
     shownIn: [{ where: 'Anywhere' }],
-    source: 'hand-curation',
   };
   data.companions = [
     { ...pair, benefits: ['deters-pests'], pests: ['aphids', 'gremlins'] },
@@ -801,5 +774,40 @@ test('the wording check flags 8 words in a row shared with a source, and nothing
       ['crops/basil (Genovese)', 'Large leaves.', ['catalog']],
       ['crops/dill', 'Self-sows.', []],
     ],
+  );
+});
+
+test('on a pull request the wording check takes only values added or changed, or whose source moved', async () => {
+  const { changedValues } = await import('../scripts/wording.mjs');
+  const refs = (entries) => new Map(entries.map(([id, url]) => [id, { id, url }]));
+  const base = [
+    { where: 'crops/a', text: 'Same.', refs: ['g', 'h'] },
+    { where: 'crops/b', text: 'Old words.', refs: ['g'] },
+    { where: 'crops/c', text: 'Same source, new address.', refs: ['m'] },
+  ];
+  const head = [
+    { where: 'crops/a', text: 'Same.', refs: ['h', 'g'] },
+    { where: 'crops/b', text: 'New words.', refs: ['g'] },
+    { where: 'crops/c', text: 'Same source, new address.', refs: ['m'] },
+    { where: 'crops/d', text: 'A new crop.', refs: ['n'] },
+  ];
+  const changed = changedValues(
+    head,
+    base,
+    refs([
+      ['g', 'https://g'],
+      ['h', 'https://h'],
+      ['m', 'https://m/new'],
+      ['n', 'https://n'],
+    ]),
+    refs([
+      ['g', 'https://g'],
+      ['h', 'https://h'],
+      ['m', 'https://m/old'],
+    ]),
+  );
+  assert.deepEqual(
+    changed.map((v) => v.where),
+    ['crops/b', 'crops/c', 'crops/d'],
   );
 });

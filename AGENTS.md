@@ -8,19 +8,18 @@ this repository and the app's, each with a horizon (Now, Next, Later).
 - `npm run validate` and `npm test` must pass; `npm run format:check` too.
 - A change to the data or schema adds a line under **Unreleased** in
   `CHANGELOG.md`.
-- Values come from CC0-compatible sources listed in `sources.yaml`, in our
-  own words.
+- Values are facts in our own words; nothing is copied except Wikidata's
+  taxonomy (CC0). Never copy from a share-alike or non-commercial source.
 - Every value a crop has cites where it comes from: each field, from names
   and spacing to soil pH, crop coefficients, windows, varieties, and the
-  facts in `notes`, is named in the crop's `references` (or, for taxonomy,
-  by a `reference` source such as Wikidata). `hand-curation` is not a
-  citation. Never add or change a value without its reference.
+  facts in `notes`, is named in the crop's `references`; every crop cites
+  Wikidata for `scientificName` and `family`. Never add or change a value
+  without its reference.
 - A guide, paper, database, or regulation is added to `references.yaml`
   before anything cites it, with what `schema/reference.schema.json`
   requires: `id`, `title`, `publisher`, `kind`, and an https `url` (or a
-  `note` saying why there is none); `authors` and `year` where known. A new
-  data source goes in `sources.yaml` with what `schema/source.schema.json`
-  requires, including a CC0-compatible `license`. The validator fails on an
+  `note` saying why there is none); `authors` and `year` where known. The
+  validator fails on an
   entry that breaks its schema and on a citation of an id that is not there.
 - Crops written before this rule are listed under `references` in
   `npm run report` until they are cited (#78); a crop you touch is cited in

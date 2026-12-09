@@ -33,7 +33,6 @@ varieties:
     name: Indigo Gem
     notes: Heavy crops of smaller, tangier fruit; somewhat prone to powdery mildew.
 notes: Honeyberry, an extremely hardy shrub up to 1.8 m that lives about 30 years and ripens blue berries early in summer. Needs an unrelated variety that blooms at the same time for pollination. Above zone 6 it suffers leaf scorch, mildew, and early leaf drop. It grows best in slightly acid soil but tolerates alkaline soil to about pH 8. Values from Utah State extension and a University of Saskatchewan trial (soil pH); crop coefficients from FAO-56 Table 12 (berries, bushes).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

@@ -39,7 +39,6 @@ varieties:
     name: White Imperial
     notes: A white currant, preferred to Blanka where it can be found.
 notes: A bush 1 to 1.5 m tall that stays productive for 20 years; self-fertile and a heavy feeder. Grows best with morning sun and afternoon shade and good air flow; heat above about 29 °C scorches the leaves. Blooms very early, so avoid frost pockets. Some areas restrict currants, as they host white pine blister rust. Values from Utah State, Minnesota, and Cornell extension guides; crop coefficients from FAO-56 Table 12 (berries, bushes).
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

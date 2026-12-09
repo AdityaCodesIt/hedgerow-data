@@ -30,11 +30,9 @@ varieties:
     name: Bouquet
     notes: Flowers early, with large seed heads; leaves are ready in 40 to 45 days and seed in 85 to 105.
 notes: Sow where it will grow; it dislikes transplanting. Leaves are ready in about six weeks and seed heads later in summer. Left to flower, it self-seeds. Crop coefficients are FAO-56 Table 12's small-vegetable group values; FAO-56 does not list dill or other herbs.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: umd-dill
     fields: [names, habit, use, lifeCycle, frostTolerance, windows, notes]
   - id: umn-dill

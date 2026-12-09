@@ -111,11 +111,9 @@ varieties:
     name: Nitka
     notes: Hybrid from Z's Nutty Ridge, hardy to zone 4.
 notes: American hazelnut and its hybrids, bushes about 3.7 m tall. Natives are hardy to zone 3; European ones only to zone 7, and in the East most die of eastern filbert blight. Plant two or more varieties to cross-pollinate. First nuts in year four, full crop from year eight. Lime below pH 5.6. Water 2.5 cm a week the first year; once settled they are very drought tolerant. Keep the planting strip weeded for three years. Crop coefficients are a mature bush's (López-Urrea et al. 2024).
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: umhdi-choosing-plants
     fields: [names, habit, use, lifeCycle, frostTolerance, hardinessZones, varieties, notes]
   - id: umhdi-establishment

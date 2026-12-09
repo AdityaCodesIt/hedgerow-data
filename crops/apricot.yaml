@@ -49,11 +49,9 @@ varieties:
     name: Goldcot
     notes: The latest to ripen of Cornell's picks for the Northeast.
 notes: Utah State says most are self-fruitful, Cornell that they need a second variety; two that bloom together crop better either way. It blooms very early, so spring frost often takes the crop even where the tree is hardy; choose later-blooming varieties and raised ground, not a frost pocket. Poor in wet or heavy soil, and prone to iron chlorosis in alkaline soil. Thin to one fruit every 10 to 15 cm, 4 to 6 weeks after bloom. Crop coefficients from López-Urrea et al. (2024).
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: usu-apricot
     fields:
       [

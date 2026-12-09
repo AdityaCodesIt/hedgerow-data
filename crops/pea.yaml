@@ -34,11 +34,9 @@ varieties:
     daysToMaturity: { min: 58, max: 58 }
     notes: Vines grow to about 6 feet and need a trellis.
 notes: A cool-season crop sown early in spring; heat above about 27 °C (80 °F) makes the flowers drop. Tall vining types need a trellis; shorter types sown close together hold each other up.
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: umd-peas
     fields: [names, use, lifeCycle, frostTolerance, sun, minSoilTemperatureC, daysToMaturity, notes]
   - id: umn-peas

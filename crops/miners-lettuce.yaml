@@ -26,7 +26,6 @@ windows:
   directSow: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
   fallSow: { frost: first, weeksEarliest: -8, weeksLatest: -2 }
 notes: Also called claytonia or winter purslane. A cool-season salad green native to western North America that stays mild in flower; heat makes it bitter, so give it summer shade. Sow in early to mid spring, and late summer to mid fall for winter greens. Thin to 5 cm for cut-and-come-again picking or 10 to 15 cm for whole leaves. It self-sows. Treated as an annual in zone 5 and colder. Values from Cornell's growing guide. Crop coefficients are FAO-56's small-vegetable values, a general guideline.
-sources:
-  - source: wikidata
+references:
+  - id: wikidata
     fields: [scientificName, family]
-  - source: hand-curation

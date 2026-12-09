@@ -60,11 +60,9 @@ varieties:
     name: Travis
     notes: One of Cornell's superior red mulberries.
 notes: White mulberry is the hardiest; some take -32 °C. Black mulberry tastes best but needs zone 6 or warmer. Unpruned it reaches 9 to 18 m; the spacing assumes a pruned tree. It takes thin, dry, wet, alkaline, or salty soil and part shade. Water young trees in dry spells; later it needs no routine watering. Shake ripe fruit onto a sheet. It draws birds off other fruit. Crop coefficients are plum's and apricot's at medium density (López-Urrea et al. 2024).
-sources:
-  - source: wikidata
-    fields: [scientificName, family]
-  - source: hand-curation
 references:
+  - id: wikidata
+    fields: [scientificName, family]
   - id: cornell-fruit-guide
     fields:
       [
