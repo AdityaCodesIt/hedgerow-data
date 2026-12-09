@@ -10,7 +10,7 @@ lifeCycle: annual
 frostTolerance: tender
 sun: full
 water: moderate
-feeding: light
+feeding: moderate
 spacingCm:
   inRow: 60
   betweenRows: 90
@@ -24,7 +24,54 @@ windows:
   indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
 daysToMaturity: { min: 60, max: 75 }
-notes: Plant at least two, since one plant does not set fruit on its own. Sprawls and keeps fruiting until frost; a stake or cage keeps the husked fruit off the ground. Too much fertilizer gives leaves instead of fruit. Days to maturity are from transplanting. Values from Utah State extension. Crop coefficients are FAO-56 Table 12's values for the tomato family (Solanaceae); FAO-56 does not list tomatillo.
+varieties:
+  - id: tomatillo-rendidora
+    name: Rendidora
+    notes: Green; upright and high yielding (Utah State).
+  - id: tomatillo-gigante
+    name: Gigante
+    notes: Green, with sprawling growth (Utah State).
+  - id: tomatillo-tamayo
+    name: Tamayo
+    notes: Green, with sprawling growth (Utah State).
+  - id: tomatillo-toma-verde
+    name: Toma Verde
+    notes: Green, with sprawling growth (Utah State); fruit about 5 cm (Minnesota).
+  - id: tomatillo-gulliver-hybrid
+    name: Gulliver Hybrid
+    notes: Green, with sprawling growth (Utah State).
+  - id: tomatillo-purple-coban
+    name: Purple Coban
+    notes: Purple (Utah State).
+  - id: tomatillo-purple-de-milpa
+    name: Purple De Milpa
+    notes: Purple; small, tangy fruit about 2.5 cm (Utah State, Minnesota).
+  - id: tomatillo-purple-hybrid
+    name: Purple Hybrid
+    notes: Purple (Utah State).
+notes: Plant at least two, since one plant may not set fruit on its own; two different varieties are best. Plants grow 0.9 to 1.2 m tall and wide, sprawl, and keep fruiting until frost; a stake or cage keeps the husked fruit off the ground. Too much nitrogen gives leaves instead of fruit. Fairly drought tolerant. Days to maturity are from transplanting. Crop coefficients are FAO-56 Table 12's values for the tomato family (Solanaceae); FAO-56 does not list tomatillo.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: usu-tomatillos
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        water,
+        spacingCm,
+        sowingDepthCm,
+        minSoilTemperatureC,
+        windows,
+        daysToMaturity,
+        varieties,
+        notes,
+      ]
+  - id: umn-tomatillos
+    fields: [feeding, varieties, notes]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
