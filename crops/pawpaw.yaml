@@ -8,17 +8,19 @@ habit: tree
 use: fruit
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 5, max: 8 }
+hardinessZones: { min: 5, max: 9 }
 sun: full
 water: moderate
-feeding: light
+feeding: moderate
 spacingCm:
   inRow: 300
   betweenRows: 460
 rootstocks:
   standard:
     spacingCm: { inRow: 300, betweenRows: 460 }
-soilPh: { min: 5.5, max: 6.5 }
+    heightM: { min: 4.5, max: 9 }
+    yearsToFruit: { min: 4, max: 8 }
+soilPh: { min: 5.5, max: 7.0 }
 cropCoefficients:
   initial: 0.65
   mid: 0.85
@@ -28,16 +30,16 @@ windows:
 varieties:
   - id: pawpaw-sunflower
     name: Sunflower
-    notes: Among the highest-yielding in north Alabama trials.
+    notes: High-yielding in north Alabama (Alabama); recommended for New York (Cornell).
   - id: pawpaw-overleese
     name: Overleese
-    notes: An older named variety grown in Alabama trials.
+    notes: A high performer in Georgia's trial at Tifton (UGA); also grown in Alabama A&M's trials.
   - id: pawpaw-shenandoah
     name: Shenandoah
-    notes: One of the Peterson pawpaw varieties.
+    notes: One of the Peterson pawpaw varieties (Alabama).
   - id: pawpaw-ksu-atwood
     name: KSU-Atwood
-    notes: A Kentucky State University release.
+    notes: A Kentucky State University release (Alabama).
   - id: pawpaw-davis
     name: Davis
     notes: Recommended for New York (Cornell).
@@ -46,40 +48,40 @@ varieties:
     notes: Recommended for New York (Cornell).
   - id: pawpaw-taytwo
     name: Taytwo
-    notes: Recommended for New York (Cornell).
+    notes: Recommended for New York (Cornell); also grown in Alabama A&M's trials.
   - id: pawpaw-arkansas-beauty
     name: Arkansas Beauty
-    notes: A standard variety from Arkansas, suggested for the South.
+    notes: A standard variety from Arkansas, suggested for the South (Alabama).
   - id: pawpaw-hann
     name: Hann
-    notes: A standard variety from Arkansas, suggested for the South.
+    notes: A standard variety from Arkansas, suggested for the South (Alabama).
   - id: pawpaw-mango
     name: Mango
-    notes: A standard variety from Georgia, suggested for the South.
+    notes: A standard variety from Georgia, suggested for the South (Alabama); a high performer in Georgia's trial at Tifton (UGA).
   - id: pawpaw-allegheny
     name: Allegheny
-    notes: One of the Peterson pawpaw varieties.
+    notes: One of the Peterson pawpaw varieties (Alabama).
   - id: pawpaw-potomac
     name: Potomac
-    notes: One of the Peterson pawpaw varieties.
+    notes: One of the Peterson pawpaw varieties (Alabama).
   - id: pawpaw-rappahannock
     name: Rappahannock
-    notes: One of the Peterson pawpaw varieties.
+    notes: One of the Peterson pawpaw varieties (Alabama).
   - id: pawpaw-susquehanna
     name: Susquehanna
-    notes: One of the Peterson pawpaw varieties.
+    notes: One of the Peterson pawpaw varieties (Alabama).
   - id: pawpaw-tallahatchie
     name: Tallahatchie
-    notes: One of the Peterson pawpaw varieties.
+    notes: One of the Peterson pawpaw varieties (Alabama).
   - id: pawpaw-wabash
     name: Wabash
-    notes: One of the Peterson pawpaw varieties.
+    notes: One of the Peterson pawpaw varieties (Alabama).
   - id: pawpaw-ksu-benson
     name: KSU-Benson
-    notes: A Kentucky State University release.
+    notes: A Kentucky State University release (Alabama).
   - id: pawpaw-ksu-chappell
     name: KSU-Chappell
-    notes: A Kentucky State University release.
+    notes: A Kentucky State University release (Alabama).
   - id: pawpaw-mitchell
     name: Mitchell
     notes: Grown in Alabama A&M's north Alabama trials.
@@ -95,8 +97,22 @@ varieties:
   - id: pawpaw-421
     name: '421'
     notes: The most productive variety in Alabama A&M's trials; found beside Highway 421 near Bristol, Tennessee.
-notes: A native understory tree, 4.5 to 9 m. Plant two unrelated varieties within about 9 m; flies and beetles pollinate it, and hand pollinating helps. Fruits best in full sun; shade it its first year. Not drought tolerant; give 2.5 to 5 cm of water a week. Suckers into a patch. Grafted trees bear in 5 years. Values from Clemson, Maryland, Penn State, Illinois, Missouri, Alabama, NC State, and Cornell. Crop coefficients are cherimoya's, a relative (Paredes et al. 2024); none are published for pawpaw.
+notes: A native tree, 4.5 to 9 m, that suckers into a patch. Plant two unrelated varieties; flies and beetles pollinate it poorly, and hand pollinating with a brush helps. It transplants badly, so plant small container-grown trees. Fruits best in full sun; shade it its first year. Not drought tolerant; give 2.5 to 5 cm of water a week. Crop coefficients are cherimoya's, a relative (Paredes et al. 2024); none are published for pawpaw.
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: aces-anr-3095
+    fields:
+      [habit, use, lifeCycle, sun, water, feeding, spacingCm, rootstocks, windows, varieties, notes]
+  - id: uga-pawpaw
+    fields: [hardinessZones, rootstocks, varieties, notes]
+  - id: ncsu-pawpaw
+    fields: [hardinessZones, rootstocks, notes]
+  - id: purdue-ho220
+    fields: [sun, soilPh, notes]
+  - id: cornell-fruit-guide
+    fields: [names, frostTolerance, sun, varieties, notes]
+  - id: paredes-2024
+    fields: [cropCoefficients, notes]

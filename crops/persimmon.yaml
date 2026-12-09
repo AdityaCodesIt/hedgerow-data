@@ -8,17 +8,16 @@ habit: tree
 use: fruit
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 5, max: 8 }
+hardinessZones: { min: 4, max: 9 }
 sun: full
-water: moderate
+water: low
 feeding: light
 spacingCm:
-  inRow: 460
+  inRow: 610
   betweenRows: 610
 rootstocks:
   standard:
-    spacingCm: { inRow: 460, betweenRows: 610 }
-soilPh: { min: 4.4, max: 7.0 }
+    spacingCm: { inRow: 610, betweenRows: 610 }
 cropCoefficients:
   initial: 0.3
   mid: 0.65
@@ -28,21 +27,83 @@ windows:
 varieties:
   - id: persimmon-prok
     name: Prok
-    notes: Grafted and self-pollinating, with large crops of sweet fruit from mid-September.
+    notes: Self-pollinating (Tennessee); recommended for its flavor and texture (Illinois).
   - id: persimmon-yates
     name: Yates
-    notes: Grafted and self-pollinating; fast-growing, with sweet fruit ripening in early September.
+    notes: Self-pollinating (Tennessee).
   - id: persimmon-garretson
     name: Garretson
-    notes: A superior American persimmon for the north; heavy bloom, ripening in early October.
+    notes: A superior variety for the north, with heavy bloom and tender-skinned fruit ripening in early October (Cornell).
   - id: persimmon-john-rick
     name: John Rick
-    notes: Larger, better-looking fruit than Garretson.
+    notes: Larger, better-looking fruit than Garretson (Cornell); excellent flavor and firmness, ripening in early October in southern Indiana (Purdue).
   - id: persimmon-early-golden
     name: Early Golden
-    notes: Good fruit, though less productive than others.
-notes: A native tree hardy to zone 5. Some varieties bear alone, but two trees crop more reliably. Fruit ripens late in fall and is astringent until fully soft; in the north, grow early varieties. Too much nitrogen can make fruit drop. Asian persimmons survive only to about -12 °C. Values from Illinois, Oregon State, Penn State, Missouri, NC State, Mississippi State, and Cornell guides. Crop coefficients are Asian persimmon's at low density, from Pereira et al. (2024), Irrigation Science 42:1019–1058.
+    notes: Cornell says it has good fruit but crops less than others; Purdue, as Even Golden, calls it very productive, ripening in mid-September in southern Indiana.
+  - id: persimmon-killen
+    name: Killen
+    notes: Firm, well-flavored fruit ripening in early October; moderately productive (Purdue). Recommended in Illinois.
+  - id: persimmon-miller
+    name: Miller
+    notes: A good late variety with large, firm, well-flavored fruit; productive (Purdue).
+  - id: persimmon-woolbright
+    name: Woolbright
+    notes: Large fruit of excellent flavor ripening in early October, but soft, so it splits when it falls; productive (Purdue).
+  - id: persimmon-ennis
+    name: Ennis
+    notes: Seedless, ripening in mid-October, with soft fruit of excellent flavor; moderately productive (Purdue).
+  - id: persimmon-hicks
+    name: Hicks
+    notes: Performs well, but not as well as Garretson (Cornell).
+  - id: persimmon-juhl
+    name: Juhl
+    notes: Performs well, but not as well as Garretson (Cornell).
+  - id: persimmon-claypool
+    name: Claypool
+    notes: Recommended for its flavor and texture (Illinois).
+  - id: persimmon-dollywood
+    name: Dollywood
+    notes: Recommended for its flavor and texture (Illinois).
+  - id: persimmon-c-100
+    name: C-100
+    notes: Recommended for its flavor and texture (Illinois).
+  - id: persimmon-meader
+    name: Meader
+    notes: Listed by NC State.
+  - id: persimmon-morris-burton
+    name: Morris Burton
+    notes: Listed by NC State.
+notes: A native tree, 9 m or taller. Most trees are male or female, so plant several, or a self-pollinating variety. Fruit is astringent until fully soft. Frost does not ripen it and ruins unripe fruit, so in the north grow early varieties. Drought resistant, but water deeply in very dry spells. Too much nitrogen can make fruit drop. Asian persimmons may die below about -12 °C. Crop coefficients are Asian persimmon's at low to medium density (Pereira et al. 2024).
 sources:
   - source: wikidata
     fields: [scientificName, family]
   - source: hand-curation
+references:
+  - id: cornell-fruit-guide
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        hardinessZones,
+        sun,
+        water,
+        feeding,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: ncsu-persimmon
+    fields: [hardinessZones, water, varieties, notes]
+  - id: purdue-ho108
+    fields: [feeding, spacingCm, rootstocks, varieties, notes]
+  - id: ut-d234
+    fields: [varieties, notes]
+  - id: uga-c784
+    fields: [feeding, notes]
+  - id: illinois-persimmon
+    fields: [water, varieties]
+  - id: pereira-2024
+    fields: [cropCoefficients, notes]
