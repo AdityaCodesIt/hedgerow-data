@@ -654,6 +654,62 @@
   kind: extension
   url: https://extension.illinois.edu/gardening/summer-squash
 
+- id: umd-tomatoes
+  title: Growing tomatoes in a home garden
+  publisher: University of Maryland Extension
+  kind: extension
+  url: https://extension.umd.edu/resource/tomatoes
+- id: umd-peppers
+  title: Growing peppers in a home garden
+  publisher: University of Maryland Extension
+  kind: extension
+  url: https://extension.umd.edu/resource/peppers
+- id: umd-eggplant
+  title: Growing eggplant in a home garden
+  publisher: University of Maryland Extension
+  kind: extension
+  url: https://extension.umd.edu/resource/eggplant
+- id: umn-tomatoes
+  title: Growing tomatoes in home gardens
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-tomatoes
+- id: umn-peppers
+  title: Growing peppers in home gardens
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-peppers
+- id: umn-eggplant
+  title: Growing eggplant in home gardens
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-eggplant
+- id: umn-tomatillos
+  title: Growing tomatillos and ground cherries
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-tomatillos-and-ground-cherries
+- id: usu-tomatoes
+  title: How to grow tomatoes in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/tomatoes-in-the-garden
+- id: usu-peppers
+  title: How to grow peppers in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/peppers-in-the-garden
+- id: usu-eggplant
+  title: How to grow eggplant in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/eggplant-in-the-garden
+- id: usu-tomatillos
+  title: How to grow tomatillos in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/tomatillos-in-the-garden.php
+
 # Research
 - id: riesselman-2006
   title: Companion planting trials (Iowa State Research Farm Progress Reports 295)
@@ -1499,3 +1555,18 @@
   publisher: Botanical Interests
   kind: catalog
   url: https://www.botanicalinterests.com/product/Hale-s-Best-Jumbo-Muskmelon-Cantaloupe-Melon-Seeds
+- id: baker-creek-pepper-california-wonder
+  title: California Wonder sweet pepper
+  publisher: Baker Creek Heirloom Seeds
+  kind: catalog
+  url: https://www.rareseeds.com/products/pepper-sweet-california-wonder
+- id: baker-creek-pepper-cayenne
+  title: Cayenne Long Thin hot pepper
+  publisher: Baker Creek Heirloom Seeds
+  kind: catalog
+  url: https://www.rareseeds.com/products/pepper-hot-cayenne-long-thin
+- id: baker-creek-eggplant-black-beauty
+  title: Black Beauty eggplant
+  publisher: Baker Creek Heirloom Seeds
+  kind: catalog
+  url: https://www.rareseeds.com/products/eggplant-black-beauty

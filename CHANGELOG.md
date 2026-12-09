@@ -95,6 +95,13 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - watermelon: plants 90 cm apart, sow 2.5 cm deep, germination in 3 to 12 days, air temperature 18 to 35 °C, and 80 to 100 days to harvest. Crimson Sweet, Mirage Hybrid, Mickylee, Minilee, Golden Crown, and Yellow Baby are added;
   - summer squash: moderate feeding, germination in 3 to 12 days, air temperature 10 to 32 °C, start indoors only 0 to 2 weeks before the last frost, and 50 to 65 days to harvest.
   - Marketmore 76 and Sugar Baby no longer give their own days to harvest, as the catalog's figures fall outside the crop's cited range.
+- Tomato, sweet pepper, hot pepper, eggplant, and tomatillo cite a reference for every value (#78). Checking them corrected:
+  - tomato: plants 60 cm apart, germination in 6 to 14 days, air temperature 18 to 27 °C, soil pH 5.5 to 7.0, start indoors 4 to 6 weeks before the last frost, and 65 to 90 days from transplanting. The Cherry type's own days to harvest and spacing are removed, as no source gives them;
+  - sweet pepper: germination in 10 to 20 days, air temperature 18 to 27 °C, soil pH 6.5 to 7.0, and 70 to 85 days from transplanting; plant out once nights stay above 10 °C, not 13 °C;
+  - hot pepper: germination in 10 to 20 days, air temperature 18 to 35 °C, sow once the soil reaches 18 °C, soil pH 6.5 to 7.0, and 70 to 120 days from transplanting. Habanero is added. The claim that dry spells make fruit hotter is removed, as no source we could read gives it;
+  - eggplant: air temperature 18 to 35 °C, soil at least 16 °C, soil pH 5.5 to 7.5, start indoors 6 to 8 weeks before the last frost, and 55 to 80 days from transplanting;
+  - tomatillo: moderate feeding. Rendidora, Gigante, Tamayo, Toma Verde, Gulliver Hybrid, Purple Coban, Purple De Milpa, and Purple Hybrid are added.
+  - Jalapeño and Black Beauty eggplant no longer give their own days to harvest: no source gave the old figures, and the catalogs' fall outside the crop's cited range.
 
 ### Documentation
 
