@@ -25,11 +25,42 @@ windows:
 varieties:
   - id: aronia-viking
     name: Viking
-    notes: Large, abundant fruit clusters and fall color.
+    notes: Selected in Russia for fruit; a large, upright bush to about 2.4 m with big, plentiful fruit clusters and fall colour (Minnesota, Ohio State). Probably part mountain ash, and likes drier ground than wild aronia (Wisconsin).
+  - id: aronia-nero
+    name: Nero
+    notes: Selected in Russia for fruit; much like Viking but a smaller bush, so it yields a little less (Wisconsin, Ohio State).
+  - id: aronia-galicjanka
+    name: Galicjanka
+    notes: One of the three common fruiting varieties, with Viking and Nero (Ohio State).
   - id: aronia-autumn-magic
     name: Autumn Magic
-    notes: Compact, with large, abundant fruit clusters and fall color.
-notes: Black chokeberry, a native shrub that spreads to 2 to 3 m across, with tart, dark berries for juice and jam. Self-compatible, though a second variety can improve fruit set. Fruits best in full sun. Values from Illinois, Minnesota, and Oregon State guides; crop coefficients from FAO-56 Table 12 (berries, bushes).
+    notes: Compact, about 1.2 m, with fall colour and large fruit clusters, but bred as an ornamental and not well suited to a fruit crop (Minnesota, Ohio State).
+  - id: aronia-iroquois-beauty
+    name: Iroquois Beauty
+    notes: A compact ornamental with fall colour, not bred for fruit (Minnesota, Ohio State).
+notes: Black chokeberry, a native, suckering shrub 1 to 2.4 m tall, with tart, astringent berries for juice and jam. Self-fertile, though a second variety can raise yields. Fruits best in full sun but still crops in half shade. Takes wet ground and pH up to about 8.5. Blooms in late spring, so avoid frost pockets. Next year's buds form as this year's fruit ripens, so prune lightly. Few pests. Crop coefficients from FAO-56 Table 12 (berries, bushes).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umn-black-chokeberry
+    fields:
+      [
+        names,
+        habit,
+        lifeCycle,
+        frostTolerance,
+        hardinessZones,
+        sun,
+        water,
+        soilPh,
+        varieties,
+        notes,
+      ]
+  - id: osu-aronia
+    fields: [use, spacingCm, windows, varieties, notes]
+  - id: umaine-aronia
+    fields: [feeding, notes]
+  - id: wisc-uncommon-aronia
+    fields: [varieties, notes]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

@@ -127,6 +127,7 @@ test('a perennial needs hardiness zones, in order', () => {
   assert.match(validate(data).join('\n'), /hardinessZones.min is above max/);
   // Tomato is frost-tender, so as a perennial it survives only from zone 9.
   tomato.hardinessZones = { min: 9, max: 11 };
+  tomato.references.find((r) => r.id !== 'wikidata')?.fields.push('hardinessZones');
   assert.deepEqual(validate(data), []);
 });
 
@@ -181,7 +182,7 @@ test('a crop that cites references must cite every value field it has (#78)', ()
   const taxonomy = { id: 'wikidata', fields: ['scientificName', 'family'] };
   tomato.references = [taxonomy, { id: 'umn-companion-planting', fields: valueFields }];
   assert.deepEqual(
-    validate(data).filter((e) => e.includes('tomato')),
+    validate(data).filter((e) => e.includes('tomato.yaml')),
     [],
     'Wikidata covers taxonomy; the reference covers the rest',
   );
@@ -231,7 +232,7 @@ test('catches values that pass the schema but cannot be right', () => {
   const tomato = tomatoOf(data).crop;
   tomato.windows.transplant = { frost: 'last', weeksEarliest: -2, weeksLatest: 1 };
   tomato.windows.indoorStart = { frost: 'last', weeksEarliest: -6, weeksLatest: -1 };
-  tomato.germinationDays = { min: 5, max: 60 };
+  tomato.germinationDays = { min: 5, max: tomato.daysToMaturity.min };
   tomato.spacingCm = { inRow: 90, betweenRows: 50 };
   const carrot = data.crops.find((c) => c.crop.id === 'carrot').crop;
   carrot.windows.indoorStart = { frost: 'last', weeksEarliest: -6, weeksLatest: -4 };
@@ -339,9 +340,11 @@ test('the completeness report lists optional fields each crop leaves out', () =>
   const withTemperature = load().crops.filter((c) => c.crop.temperatureC).length;
   assert.match(report, new RegExp(`\\| \`temperatureC\` \\| ${withTemperature} \\|`));
   assert.match(report, /\| apple \| [^|]*temperatureC/);
-  // Tomato cites only its taxonomy so far, so it still lacks references (#78); apple cites them.
-  assert.match(report, /\| tomato \| references \|/);
+  // A crop that cites only its taxonomy still lacks references (#78); apple cites them.
   assert.doesNotMatch(report, /\| apple \| [^|]*references/);
+  const data = clone(load());
+  tomatoOf(data).crop.references = [{ id: 'wikidata', fields: ['scientificName', 'family'] }];
+  assert.match(completeness(data), /\| tomato \| references \|/);
 });
 
 test('a built release matches the release-file schema', () => {

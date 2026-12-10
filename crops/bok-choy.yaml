@@ -8,23 +8,50 @@ habit: herbaceous
 use: vegetable
 lifeCycle: biennial
 frostTolerance: half-hardy
-sun: full
+sun: part
 water: moderate
 feeding: moderate
 spacingCm:
   inRow: 30
-  betweenRows: 45
 sowingDepthCm: 1
+temperatureC: { min: 4, optimal: 18, max: 24 }
 soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
   end: 1.0
 windows:
-  directSow: { frost: last, weeksEarliest: -2, weeksLatest: 3 }
-  fallSow: { frost: first, weeksEarliest: -11, weeksLatest: -7 }
-daysToMaturity: { min: 30, max: 50 }
-notes: A late spring frost or a week of nights below about 10 °C makes young plants bolt once it warms, and heat while heads form loosens them, so a crop sown in summer to mature in cool fall weather is the easier one. Dwarf types can sit closer. Values from Minnesota, Maryland, and Washington State extension guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+  directSow: { frost: last, weeksEarliest: -4, weeksLatest: -3 }
+  fallSow: { frost: first, weeksEarliest: -13, weeksLatest: -8 }
+daysToMaturity: { min: 40, max: 80 }
+varieties:
+  - id: bok-choy-joi-choi
+    name: Joi-Choi
+    notes: Vigorous, slow to bolt, and tolerant of cold.
+  - id: bok-choy-mei-qing-choi
+    name: Mei Qing Choi
+    notes: A baby bok choy with pale green stems.
+  - id: bok-choy-asian-delight
+    name: Asian Delight
+    notes: An All-America Selections winner with heads 13 to 18 cm tall.
+  - id: bok-choy-bopak
+    name: Bopak
+    notes: An All-America Selections winner with heads 13 to 18 cm tall.
+notes: A late spring frost, or over seven nights in a row under 10 °C, makes young plants bolt once it warms, and warm weather alone can bring on flowers, so a crop sown in summer to mature in cool fall weather is the easier one. Pick the oldest outer leaves as needed, or cut the whole head while those leaves are still tender. Space dwarf types 30 cm apart and full-size ones 45 cm.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umn-chinese-cabbage-bok-choy
+    fields: [names, habit, use, water, spacingCm, sowingDepthCm, soilPh, notes]
+  - id: umd-leafy-greens
+    fields: [lifeCycle, sun, feeding, windows, daysToMaturity]
+  - id: ncsu-bok-choy
+    fields: [frostTolerance, sun]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients]
+  - id: clemson-hgic-1306
+    fields: [varieties]
+  - id: mu-chinese-cabbage
+    fields: [varieties]

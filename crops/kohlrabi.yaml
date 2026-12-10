@@ -10,13 +10,13 @@ lifeCycle: biennial
 frostTolerance: hardy
 sun: full
 water: moderate
-feeding: moderate
+feeding: heavy
 spacingCm:
   inRow: 15
   betweenRows: 30
 sowingDepthCm: 1
 germinationDays: { min: 3, max: 10 }
-temperatureC: { min: 7, optimal: 21, max: 24 }
+temperatureC: { min: 4, optimal: 18, max: 24 }
 minSoilTemperatureC: 4
 soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
@@ -24,11 +24,11 @@ cropCoefficients:
   mid: 1.05
   end: 0.95
 windows:
-  indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -5 }
-  directSow: { frost: last, weeksEarliest: -3, weeksLatest: -1 }
+  indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
+  directSow: { frost: last, weeksEarliest: -2, weeksLatest: -1 }
   transplant: { frost: last, weeksEarliest: -2, weeksLatest: -1 }
-  fallSow: { frost: first, weeksEarliest: -8, weeksLatest: -4 }
-daysToMaturity: { min: 40, max: 60 }
+  fallSow: { frost: first, weeksEarliest: -5, weeksLatest: -5 }
+daysToMaturity: { min: 35, max: 60 }
 varieties:
   - id: kohlrabi-azur-star
     name: Azur Star
@@ -48,7 +48,36 @@ varieties:
   - id: kohlrabi-york
     name: York
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: Grown for its swollen stem; pick it at 5 to 8 cm across, before it turns woody. A week or more of nights below about 10 °C can make young plants bolt, and summer heat makes the stems tough, so grow it in spring or fall. Values from Utah State, Minnesota, and Colorado State extension guides. Crop coefficients are FAO-56 Table 12's small-vegetable group values; FAO-56 does not list kohlrabi.
+  - id: kohlrabi-quickstar
+    name: Quickstar
+    daysToMaturity: { min: 40, max: 40 }
+    notes: Purple skin.
+  - id: kohlrabi-grand-duke
+    name: Grand Duke
+    daysToMaturity: { min: 50, max: 50 }
+  - id: kohlrabi-white-vienna
+    name: White Vienna
+    daysToMaturity: { min: 60, max: 60 }
+  - id: kohlrabi-purple-vienna
+    name: Purple Vienna
+    daysToMaturity: { min: 60, max: 60 }
+notes: Grown for its swollen stem; pick it at 5 to 8 cm across, as bigger stems turn woody and bitter. A late frost, or over seven nights in a row under 10 °C, can make young plants bolt once it warms, and heat or uneven watering makes the stem tough, so grow it in spring or fall. Crop coefficients are FAO-56 Table 12's small-vegetable group values; FAO-56 does not list kohlrabi.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: usu-kohlrabi
+    fields: [names, habit, use, sun, water, spacingCm, windows, varieties, notes]
+  - id: umn-kohlrabi
+    fields: [soilPh, daysToMaturity, notes]
+  - id: ncsu-kohlrabi
+    fields: [lifeCycle, sun]
+  - id: tamu-kohlrabi
+    fields: [feeding]
+  - id: csu-vegetable-planting-guide
+    fields: [frostTolerance, sowingDepthCm, germinationDays, minSoilTemperatureC]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
+  - id: osu-pnw548
+    fields: [varieties]

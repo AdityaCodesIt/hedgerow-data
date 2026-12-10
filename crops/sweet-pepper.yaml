@@ -15,10 +15,10 @@ spacingCm:
   inRow: 45
   betweenRows: 75
 sowingDepthCm: 0.6
-germinationDays: { min: 7, max: 21 }
-temperatureC: { min: 15, optimal: 24, max: 32 }
+germinationDays: { min: 10, max: 20 }
+temperatureC: { min: 18, optimal: 24, max: 27 }
 minSoilTemperatureC: 18
-soilPh: { min: 6.0, max: 7.0 }
+soilPh: { min: 6.5, max: 7.0 }
 cropCoefficients:
   initial: 0.6
   mid: 1.1
@@ -27,12 +27,43 @@ cropCoefficients:
 windows:
   indoorStart: { frost: last, weeksEarliest: -10, weeksLatest: -8 }
   transplant: { frost: last, weeksEarliest: 2, weeksLatest: 4 }
-daysToMaturity: { min: 60, max: 90 }
+daysToMaturity: { min: 70, max: 85 }
 varieties:
   - id: sweet-pepper-california-wonder
     name: California Wonder
-    daysToMaturity: { min: 70, max: 75 }
-notes: Slow to germinate and needs warm soil. Plant out once nights stay above about 13 °C; cold nights stall growth. Crop coefficients from FAO-56, updated by Pereira et al. (2021), for bell peppers.
+    daysToMaturity: { min: 70, max: 80 }
+    notes: A blocky bell pepper.
+notes: Slow to germinate and needs warm soil; planted before the soil reaches 18 °C, plants just sit. Plant out once nights stay above 10 °C. Bell peppers reach full size green and need 2 to 3 more weeks to ripen to colour. Very hot nights, above 24 °C, slow fruiting. Uneven watering causes flower drop and blossom-end rot. Crop coefficients from FAO-56, updated by Pereira et al. (2021), for bell peppers.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-peppers
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        feeding,
+        spacingCm,
+        minSoilTemperatureC,
+        windows,
+        daysToMaturity,
+        notes,
+      ]
+  - id: umn-peppers
+    fields: [sowingDepthCm, soilPh, windows, notes]
+  - id: usu-peppers
+    fields: [water, notes]
+  - id: csu-vegetable-planting-guide
+    fields: [germinationDays]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2021
+    fields: [cropCoefficients, notes]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: baker-creek-pepper-california-wonder
+    fields: [varieties]

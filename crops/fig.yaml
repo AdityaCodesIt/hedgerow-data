@@ -8,7 +8,7 @@ habit: shrub
 use: fruit
 lifeCycle: perennial
 frostTolerance: half-hardy
-hardinessZones: { min: 7, max: 9 }
+hardinessZones: { min: 7, max: 10 }
 sun: full
 water: moderate
 feeding: light
@@ -25,14 +25,62 @@ windows:
 varieties:
   - id: fig-celeste
     name: Celeste
-    notes: Fairly hardy; small violet-brown fruit with pink pulp, ripening from mid-July in North Carolina.
+    notes: Fairly hardy and among the best; small violet-brown fruit with pink flesh, good fresh or preserved, ripening from mid-July in North Carolina. The eye is tightly closed, so it resists pests and rot, but it may drop fruit in hot weather (NC State, Georgia, Maryland, Penn State).
   - id: fig-brown-turkey
     name: Brown Turkey
-    notes: Also sold as Texas Everbearing. Medium to large coppery fruit; regrows and fruits on suckers after a freeze.
+    notes: Also sold as Texas Everbearing. Medium to large coppery fruit with amber flesh; good fresh, excellent preserved, and suited to a container. After a freeze it fruits on new shoots from the roots (NC State, Georgia, Penn State).
   - id: fig-brunswick
     name: Brunswick
-    notes: Also called Magnolia. Large fruit that splits in hot, humid weather, so best for preserves; fairly cold hardy.
-notes: Grown as a bush or small tree. Choose a variety that sets fruit without pollination, such as Celeste, Brown Turkey, or Marseilles. Temperatures near -18 °C kill parts of the plant, so give it a sunny, sheltered spot; it starts bearing in about five or six years. Values from North Carolina State, Georgia, and Oregon State guides; crop coefficients from Paredes et al. (2024), Irrigation Science, doi:10.1007/s00271-024-00925-7 (CC BY 4.0), for a mature planting.
+    notes: Also called Magnolia. Large, hollow fruit that splits and sours in hot, humid weather, so it is for preserves; hardier than Brown Turkey or Celeste but not vigorous (NC State, Georgia).
+  - id: fig-chicago-hardy
+    name: Chicago Hardy
+    notes: Medium purple fruit with sweet, jammy flesh; very cold hardy, to about -12 °C, and takes heat and drought (Penn State, Maryland). Suited to Georgia's mountains and Piedmont.
+  - id: fig-marseilles
+    name: Marseilles
+    notes: A white fig, fast growing and fairly cold hardy; Thomas Jefferson's favourite (Maryland).
+  - id: fig-osborne-prolific
+    name: Osborne Prolific
+    notes: Heavy crops of very sweet fruit with white to amber flesh (Maryland).
+  - id: fig-conadria
+    name: Conadria
+    notes: One of the best figs in Georgia's Piedmont and south (Georgia).
+  - id: fig-alma
+    name: Alma
+    notes: Small greenish-brown fruit of very good quality; ripens late, extending the season (Georgia).
+  - id: fig-hunt
+    name: Hunt
+    notes: Small to medium dull bronze fruit with white specks; excellent for preserves (Georgia).
+  - id: fig-kadota
+    name: Kadota
+    notes: Small to medium bright greenish-yellow fruit; fair fresh, excellent for preserves (Georgia).
+  - id: fig-green-ischia
+    name: Green Ischia
+    notes: Medium bright green fruit, good fresh or preserved, though the seeds can be a nuisance (Georgia).
+  - id: fig-lsu-purple
+    name: LSU Purple
+    notes: Medium reddish to dark purple fruit, good fresh (Georgia).
+  - id: fig-olympia
+    name: Olympia
+    notes: Large purple fruit with green stripes and red flesh; two reliable crops a year, hardy to zone 6 (Penn State).
+  - id: fig-violette-de-bordeaux
+    name: Violette de Bordeaux
+    notes: Also sold as Negronne. Purple-black fruit, small to medium, with deep red flesh and a rich, sweet taste; hardy, productive, and suited to a container (Penn State).
+  - id: fig-black-mission
+    name: Black Mission
+    notes: Large purplish-black fruit, excellent dried, with a big early crop; not cold hardy, so grow it in a container in the north (Penn State).
+notes: Grown as a bush or small tree; in cold areas, where it often freezes to the ground, grow a bush. Choose a common fig, which sets fruit without the pollinating wasp. Stems are often hurt below about -7 °C, so plant it in a sunny, sheltered spot and mound mulch round young trunks in winter. Too much nitrogen makes fruit drop and split. It first ripens fruit in its second to fourth year. Crop coefficients from Paredes et al. (2024), for a mature planting.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: ncsu-fig-culture
+    fields: [names, habit, use, lifeCycle, frostTolerance, sun, soilPh, varieties, notes]
+  - id: uga-c945-figs
+    fields: [water, feeding, spacingCm, windows, varieties, notes]
+  - id: ncsu-ficus-carica
+    fields: [hardinessZones]
+  - id: umd-figs
+    fields: [varieties, notes]
+  - id: psu-figs
+    fields: [soilPh, varieties, notes]
+  - id: paredes-2024
+    fields: [cropCoefficients, notes]

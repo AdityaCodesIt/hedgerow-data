@@ -15,28 +15,39 @@ spacingCm:
   inRow: 45
   betweenRows: 60
 sowingDepthCm: 1
-germinationDays: { min: 5, max: 10 }
-temperatureC: { min: 4, optimal: 18, max: 27 }
-minSoilTemperatureC: 7
+germinationDays: { min: 4, max: 7 }
+temperatureC: { min: 4, optimal: 18, max: 24 }
 soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
   initial: 0.6
   mid: 0.95
   end: 0.95
 windows:
-  indoorStart: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
-  directSow: { frost: last, weeksEarliest: -4, weeksLatest: -1 }
-  transplant: { frost: last, weeksEarliest: -3, weeksLatest: 0 }
-daysToMaturity: { min: 50, max: 65 }
+  indoorStart: { frost: last, weeksEarliest: -11, weeksLatest: -9 }
+  directSow: { frost: last, weeksEarliest: -5, weeksLatest: -4 }
+  transplant: { frost: last, weeksEarliest: -5, weeksLatest: -4 }
+  fallSow: { frost: first, weeksEarliest: -8, weeksLatest: -5 }
+daysToMaturity: { min: 40, max: 80 }
 varieties:
   - id: kale-lacinato
     name: Lacinato
-    daysToMaturity: { min: 55, max: 65 }
+    daysToMaturity: { min: 62, max: 62 }
+  - id: kale-starbor
+    name: Starbor
+    daysToMaturity: { min: 55, max: 55 }
+  - id: kale-red-russian
+    name: Red Russian
+    daysToMaturity: { min: 50, max: 60 }
+  - id: kale-scarlet
+    name: Scarlet
+    daysToMaturity: { min: 55, max: 55 }
   - id: kale-darkibor
     name: Darkibor
+    daysToMaturity: { min: 65, max: 65 }
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: kale-dazzling-blue
     name: Dazzling Blue
+    daysToMaturity: { min: 60, max: 60 }
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: kale-north-star-polaris
     name: North Star Polaris
@@ -49,17 +60,36 @@ varieties:
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: kale-redbor
     name: Redbor
+    daysToMaturity: { min: 60, max: 60 }
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: kale-white-russian
     name: White Russian
+    daysToMaturity: { min: 60, max: 60 }
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: kale-wild-garden-lacinato
     name: Wild Garden Lacinato
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: kale-winterbor
     name: Winterbor
+    daysToMaturity: { min: 60, max: 60 }
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: Pick the outer leaves and let the centre keep growing. Light frost sweetens the leaves, and plants often crop into winter. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+notes: Strip the older outer leaves first and the young ones keep coming. Leaves taste best from plants that grow fast before summer heat, or after fall frosts, and many gardeners leave kale in the ground all winter. Uneven watering makes leaves tough.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-leafy-greens
+    fields: [names, habit, use, lifeCycle, frostTolerance, feeding, spacingCm, daysToMaturity]
+  - id: umn-collards-kale
+    fields: [soilPh]
+  - id: usu-kale
+    fields: [sun, water, spacingCm, sowingDepthCm, windows, varieties, notes]
+  - id: isu-germination
+    fields: [germinationDays]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients]
+  - id: osu-pnw548
+    fields: [varieties]
+  - id: fedco-kale-and-collards
+    fields: [varieties]

@@ -10,14 +10,14 @@ lifeCycle: biennial
 frostTolerance: hardy
 sun: full
 water: moderate
-feeding: moderate
+feeding: heavy
 spacingCm:
   inRow: 10
   betweenRows: 30
 sowingDepthCm: 1
-germinationDays: { min: 7, max: 14 }
-temperatureC: { min: 7, optimal: 18, max: 27 }
-minSoilTemperatureC: 7
+germinationDays: { min: 7, max: 12 }
+temperatureC: { min: 7, optimal: 18, max: 29 }
+minSoilTemperatureC: 2
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.7
@@ -25,10 +25,10 @@ cropCoefficients:
   end: 0.65
   stageDays: { initial: 15, development: 25, mid: 70, late: 40 }
 windows:
-  indoorStart: { frost: last, weeksEarliest: -12, weeksLatest: -8 }
+  indoorStart: { frost: last, weeksEarliest: -16, weeksLatest: -10 }
   directSow: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
-daysToMaturity: { min: 90, max: 120 }
+daysToMaturity: { min: 85, max: 120 }
 varieties:
   - id: onion-bianco-di-maggio
     name: Bianco di Maggio
@@ -42,7 +42,39 @@ varieties:
   - id: onion-walla-walla
     name: Walla Walla
     notes: Sown in late summer to overwinter west of the Cascades; plants should go into winter only about pencil-thick, or they bolt.
-notes: Bulbs form in response to day length, so choose a type for your latitude. Short-day onions suit mild-winter regions; long-day onions suit the north. Direct sowing here means planting sets (small bulbs), 2–3 cm deep. Crop coefficients from FAO-56, updated by Pereira et al. (2021), for dry onions.
+notes: Bulbs start to form once days reach a set length, so choose long-day onions in the north and short-day onions where winters are mild. Start seed indoors 8 to 12 weeks before setting plants out. Keep the soil evenly moist, as the roots are shallow, and stop watering when the tops fall over. Large sets tend to bolt. Lift when half or more of the tops are down, then cure somewhere warm and airy. Crop coefficients are FAO-56's for dry onions, updated by Pereira et al. (2021).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-onions
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        windows,
+        daysToMaturity,
+        notes,
+      ]
+  - id: usu-onions
+    fields: [water, spacingCm, sowingDepthCm, windows, daysToMaturity, notes]
+  - id: umn-onions
+    fields: [sun, water, spacingCm, soilPh, windows, notes]
+  - id: vt-426-411
+    fields: [lifeCycle, frostTolerance, water, feeding, windows]
+  - id: csu-vegetable-planting-guide
+    fields: [germinationDays, minSoilTemperatureC, windows]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
+  - id: pereira-2021
+    fields: [cropCoefficients, notes]
+  - id: osu-pnw548
+    fields: [varieties, notes]

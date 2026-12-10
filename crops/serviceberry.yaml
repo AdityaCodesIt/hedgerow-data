@@ -8,14 +8,14 @@ habit: shrub
 use: fruit
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 2, max: 7 }
+hardinessZones: { min: 2, max: 9 }
 sun: full
 water: moderate
 feeding: light
 spacingCm:
-  inRow: 180
+  inRow: 120
   betweenRows: 360
-soilPh: { min: 5.5, max: 7.0 }
+soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.55
   mid: 0.9
@@ -25,11 +25,49 @@ windows:
 varieties:
   - id: serviceberry-smoky
     name: Smoky
-    notes: Among the best flavoured (Cornell).
+    notes: Among the best flavoured (Cornell); small berries with a strong almond taste, high yielding, but suckers freely (Saskatchewan). In Wisconsin's trial its fruit often dried and hardened.
   - id: serviceberry-pembina
     name: Pembina
-    notes: Among the best flavoured (Cornell).
-notes: Also called saskatoon or juneberry. A native shrub, 2 to 3 m, with blueberry-like fruit in early summer. Self-fruitful, very hardy, takes pH 8. Best in full sun, not clay. Bears lightly at 2 years, fully by 8, for up to 20. Fruit forms on 2- to 4-year-old stems; cut out a third of the old wood each late winter. Drip watering limits leaf spot; net against birds. Values from Utah State, Wisconsin, Montana, and Cornell. Crop coefficients are highbush blueberry's, as a guideline.
+    notes: Among the best flavoured (Cornell); high yielding and low suckering, with small, very tasty fruit (Utah State, Saskatchewan). The best of five in Wisconsin's trial, reaching 3 m.
+  - id: serviceberry-thiessen
+    name: Thiessen
+    notes: Large, well-flavoured fruit over a long season; very high yielding and low suckering, but a big bush, about 4.5 by 3.5 m (Utah State, Saskatchewan).
+  - id: serviceberry-northline
+    name: Northline
+    notes: Heavy crops of medium to large berries with few seeds, ripening together; the main commercial kind in Canada. Suckers freely; about 3 by 1.8 m (Utah State, Saskatchewan).
+  - id: serviceberry-honeywood
+    name: Honeywood
+    notes: Late, very productive, with clusters of medium to large fruit and little suckering; about 3.5 by 2.7 m (Utah State, Saskatchewan). Juicy and good flavoured in Wisconsin.
+  - id: serviceberry-martin
+    name: Martin
+    notes: Very large fruit that ripens evenly, late in the season; about 4 by 2.7 m (Utah State, Saskatchewan).
+  - id: serviceberry-parkhill
+    name: Parkhill
+    notes: High yielding, ripening over a long mid-season, so it suits a home garden; about 3.5 by 2.4 m (Utah State).
+  - id: serviceberry-regent
+    name: Regent
+    notes: The smallest, about 1.8 m tall and wide, with little suckering; small, mild fruit (Utah State, Saskatchewan).
+  - id: serviceberry-shannon
+    name: Shannon
+    notes: Very productive, with large fruit (Cornell).
+  - id: serviceberry-indian
+    name: Indian
+    notes: Very productive, with large fruit (Cornell).
+notes: Also called saskatoon or juneberry. A native shrub, 1.8 to 9 m by variety, with mild, sweet fruit in late June and July. Self-fruitful and very hardy; takes pH 4.8 to 8. Best in full sun, away from frost pockets and clay. Bears at 3 to 5 years, fully by 8, for up to 20. Flowers on 2- to 4-year-old stems; cut out a third of the old wood each late winter. Keep it away from junipers (rust); net against birds. Crop coefficients are highbush blueberry's, as a guideline.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: cornell-fruit-guide
+    fields: [names, habit, use, lifeCycle, frostTolerance, hardinessZones, varieties]
+  - id: usu-serviceberry
+    fields: [sun, water, feeding, windows, varieties, notes]
+  - id: ncsu-amelanchier-alnifolia
+    fields: [hardinessZones]
+  - id: wisc-uncommon-saskatoon
+    fields: [soilPh, varieties, notes]
+  - id: usask-saskatoon
+    fields: [varieties, notes]
+  - id: cornell-small-farms-juneberry
+    fields: [spacingCm, notes]
+  - id: lopez-urrea-2024
+    fields: [cropCoefficients, notes]

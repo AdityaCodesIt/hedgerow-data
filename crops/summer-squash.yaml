@@ -10,30 +10,61 @@ lifeCycle: annual
 frostTolerance: tender
 sun: full
 water: moderate
-feeding: heavy
+feeding: moderate
 spacingCm:
   inRow: 90
   betweenRows: 120
 sowingDepthCm: 2.5
-germinationDays: { min: 5, max: 10 }
-temperatureC: { min: 15, optimal: 24, max: 32 }
-minSoilTemperatureC: 16
-soilPh: { min: 6.0, max: 7.0 }
+germinationDays: { min: 3, max: 12 }
+temperatureC: { min: 10, optimal: 24, max: 32 }
+minSoilTemperatureC: 18
+soilPh: { min: 6.0, max: 6.5 }
 cropCoefficients:
   initial: 0.5
   mid: 1.0
   end: 0.75
   stageDays: { initial: 25, development: 35, mid: 25, late: 15 }
 windows:
-  indoorStart: { frost: last, weeksEarliest: -4, weeksLatest: -3 }
+  indoorStart: { frost: last, weeksEarliest: -2, weeksLatest: 0 }
   directSow: { frost: last, weeksEarliest: 1, weeksLatest: 3 }
   transplant: { frost: last, weeksEarliest: 1, weeksLatest: 3 }
-daysToMaturity: { min: 45, max: 60 }
+daysToMaturity: { min: 50, max: 65 }
 varieties:
   - id: summer-squash-black-beauty
     name: Black Beauty
     daysToMaturity: { min: 50, max: 60 }
-notes: Bush-type plants, including zucchini. Pick fruit young and often; one or two plants feed most households. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
+    notes: A dark green zucchini.
+notes: Bush-type plants, including zucchini, crookneck, straightneck, and pattypan. Pick fruit young and often, every day or two, when elongated kinds are 15 to 20 cm long. Sow part of the planting and the rest 3 weeks later for a longer harvest, or sow a second crop in early July. The flowers are edible. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-summer-squash
+    fields:
+      [
+        names,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        feeding,
+        spacingCm,
+        windows,
+        daysToMaturity,
+        notes,
+      ]
+  - id: umn-summer-squash
+    fields: [habit, soilPh, windows, notes]
+  - id: usu-squash
+    fields: [water, spacingCm, sowingDepthCm, minSoilTemperatureC]
+  - id: illinois-summer-squash
+    fields: [notes]
+  - id: csu-vegetable-planting-guide
+    fields: [germinationDays]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2021
+    fields: [cropCoefficients, notes]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: baker-creek-squash-black-beauty
+    fields: [varieties]

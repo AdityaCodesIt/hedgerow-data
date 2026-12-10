@@ -8,23 +8,23 @@ habit: herbaceous
 use: vegetable
 lifeCycle: biennial
 frostTolerance: hardy
-sun: full
+sun: part
 water: moderate
 feeding: moderate
 spacingCm:
   inRow: 30
   betweenRows: 90
 sowingDepthCm: 1
-soilPh: { min: 6.0, max: 6.5 }
+temperatureC: { min: 4, optimal: 18, max: 24 }
+soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
   initial: 0.6
   mid: 0.95
   end: 0.95
 windows:
-  indoorStart: { frost: last, weeksEarliest: -10, weeksLatest: -8 }
-  transplant: { frost: last, weeksEarliest: -2, weeksLatest: 0 }
-  fallSow: { frost: first, weeksEarliest: -13, weeksLatest: -10 }
-daysToMaturity: { min: 60, max: 80 }
+  directSow: { frost: last, weeksEarliest: -4, weeksLatest: -3 }
+  fallSow: { frost: first, weeksEarliest: -13, weeksLatest: -8 }
+daysToMaturity: { min: 40, max: 80 }
 varieties:
   - id: collards-bulldog
     name: Bulldog
@@ -34,6 +34,7 @@ varieties:
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: collards-flash
     name: Flash
+    daysToMaturity: { min: 55, max: 55 }
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: collards-hi-crop
     name: Hi-crop
@@ -41,7 +42,32 @@ varieties:
   - id: collards-vates
     name: Vates
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: Seed comes up slowly in cold spring soil, so start spring plants indoors and sow in place in late summer for fall. Pick the lower leaves and the plant keeps growing; it stands through frost and light freezes. Values from Clemson and Penn State extension guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+notes: Pick the outer leaves as they reach size and the plant keeps growing. Collards stand heat better than kale and keep growing well past the first fall frosts; leaves can be picked even after they freeze.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-leafy-greens
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        feeding,
+        spacingCm,
+        windows,
+        daysToMaturity,
+        notes,
+      ]
+  - id: umn-collards-kale
+    fields: [water, sowingDepthCm, soilPh, windows, notes]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients]
+  - id: osu-pnw548
+    fields: [varieties]
+  - id: fedco-kale-and-collards
+    fields: [varieties]

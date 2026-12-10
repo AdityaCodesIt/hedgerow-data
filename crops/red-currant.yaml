@@ -8,14 +8,14 @@ habit: shrub
 use: fruit
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 3, max: 6 }
+hardinessZones: { min: 3, max: 5 }
 sun: part
 water: moderate
 feeding: heavy
 spacingCm:
   inRow: 120
-  betweenRows: 270
-soilPh: { min: 6.0, max: 7.0 }
+  betweenRows: 240
+soilPh: { min: 6.0, max: 6.5 }
 cropCoefficients:
   initial: 0.3
   mid: 1.05
@@ -25,20 +25,61 @@ windows:
 varieties:
   - id: red-currant-red-lake
     name: Red Lake
-    notes: Widely available and vigorous, with large, bright red berries; prone to powdery mildew.
+    notes: A 1933 Minnesota release, widely sold; vigorous, with large, bright red berries of good quality, but prone to powdery mildew (Minnesota). Common in Utah.
   - id: red-currant-rovada
     name: Rovada
-    notes: Large berries in long clusters; flowers late, so it misses frosts, and resists powdery mildew.
+    notes: Cornell's pick as the best red currant; long clusters of large berries that are easy to pick. Flowers late, so it escapes frost, and resists powdery mildew. Ripens late, about two weeks after the early kinds; sprawls under its crop (Wisconsin).
   - id: red-currant-honeyqueen
     name: Honeyqueen
-    notes: A long harvest of tender, juicy fruit; resists powdery mildew.
+    notes: A long harvest of tender, juicy, well-flavoured fruit; resists powdery mildew (Minnesota).
+  - id: red-currant-jonkheer-van-tets
+    name: Jonkheer van Tets
+    notes: The first red currant to ripen in Wisconsin's trial; good-sized, dark red, tart fruit, best cooked or juiced.
+  - id: red-currant-perfection
+    name: Perfection
+    notes: A common, vigorous kind with red berries in clusters (Utah State).
+  - id: red-currant-wilder
+    name: Wilder
+    notes: A common, vigorous kind with red berries in clusters (Utah State).
+  - id: red-currant-pink-champagne
+    name: Pink Champagne
+    notes: A pink currant, old and among the best tasting; compact and disease resistant, but yields can be low and the short clusters are slow to pick (Minnesota, Wisconsin).
   - id: red-currant-blanka
     name: Blanka
-    notes: A white currant (a colour form of red currant); large, mild, pale yellow berries, and the one most often sold.
+    notes: A white currant (a colour form of red currant) and the white kind most often sold; large, mild, pale berries. Flowers late, so frost seldom takes it, and resists powdery mildew (Minnesota). Yields were uneven in Wisconsin's trial.
   - id: red-currant-white-imperial
     name: White Imperial
-    notes: A white currant, preferred to Blanka where it can be found.
-notes: A bush 1 to 1.5 m tall that stays productive for 20 years; self-fertile and a heavy feeder. Grows best with morning sun and afternoon shade and good air flow; heat above about 29 °C scorches the leaves. Blooms very early, so avoid frost pockets. Some areas restrict currants, as they host white pine blister rust. Values from Utah State, Minnesota, and Cornell extension guides; crop coefficients from FAO-56 Table 12 (berries, bushes).
+    notes: A white currant with medium, sweet, juicy, pinkish-white berries; resists powdery mildew (Minnesota). Cornell prefers it to Blanka where it can be found.
+  - id: red-currant-primus
+    name: Primus
+    notes: A white currant with very sweet, richly flavoured translucent berries, high in vitamin C; prone to powdery mildew in Minnesota, but healthier than Blanka in Wisconsin. Small clusters, so slower to pick.
+  - id: red-currant-swedish-white
+    name: Swedish White
+    notes: A white currant, very productive, with sweet berries a little below Primus; the most disease resistant of the white kinds in Wisconsin's trial.
+notes: A thornless bush 1 to 1.5 m tall that stays productive for 20 years; self-fertile, though a second variety raises yields, and a heavy feeder. Takes partial shade; good air flow keeps down powdery mildew, and heat above about 29 °C harms it. Blooms very early, so avoid frost pockets. A light crop in year 2, a full one in year 3, best on 2- and 3-year-old canes. Some areas restrict currants, as they host white pine blister rust. Crop coefficients from FAO-56 Table 12 (berries, bushes).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: cornell-fruit-guide
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        feeding,
+        spacingCm,
+        soilPh,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: usu-red-currant
+    fields: [sun, water, varieties, notes]
+  - id: umn-currants-gooseberries
+    fields: [varieties, notes]
+  - id: wisc-uncommon-red-currant
+    fields: [hardinessZones, soilPh, varieties]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

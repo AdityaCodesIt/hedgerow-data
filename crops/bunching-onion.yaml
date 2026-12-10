@@ -6,25 +6,43 @@ wikidataId: Q27938
 family: amaryllidaceae
 habit: herbaceous
 use: vegetable
-lifeCycle: annual
+lifeCycle: biennial
 frostTolerance: hardy
 sun: full
 water: moderate
-feeding: moderate
+feeding: heavy
 spacingCm:
   inRow: 5
   betweenRows: 30
 sowingDepthCm: 0.6
-minSoilTemperatureC: 10
-soilPh: { min: 6.2, max: 7.2 }
+germinationDays: { min: 7, max: 12 }
+minSoilTemperatureC: 2
+soilPh: { min: 6.0, max: 6.8 }
 cropCoefficients:
   initial: 0.7
   mid: 1.0
   end: 1.0
 windows:
-  directSow: { frost: last, weeksEarliest: -2, weeksLatest: 10 }
-daysToMaturity: { min: 60, max: 70 }
-notes: Welsh onion, grown for green scallions; it never forms a bulb. Pull it any time after it is about 15 cm tall, and sow every few weeks through spring and summer. Left in place it forms a perennial clump that can be divided. Values from Penn State, Oregon State, Colorado State, and University of California guides; crop coefficients from FAO-56 Table 12 (green onions).
+  directSow: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
+daysToMaturity: { min: 50, max: 60 }
+varieties:
+  - id: bunching-onion-evergreen-white-bunching
+    name: Evergreen White Bunching
+    notes: A mild green onion Utah State recommends.
+notes: Grown for green stalks (scallions), not bulbs. Sow thickly and thin to about 5 cm apart, eating the thinnings; pull the rest once the tops are about 15 cm tall. It takes partial shade better than bulb onions. Extension guides treat it with green onions, so its values are theirs. Crop coefficients from FAO-56 Table 12 (green onions).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-onions
+    fields: [names, habit, use, lifeCycle, frostTolerance, sun, feeding, spacingCm, notes]
+  - id: vt-426-411
+    fields: [lifeCycle, frostTolerance, sun, water, feeding, spacingCm, notes]
+  - id: csu-vegetable-planting-guide
+    fields:
+      [spacingCm, sowingDepthCm, germinationDays, minSoilTemperatureC, windows, daysToMaturity]
+  - id: usu-onions
+    fields: [daysToMaturity, varieties]
+  - id: umass-alliums
+    fields: [soilPh, notes]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

@@ -6,8 +6,8 @@ wikidataId: Q178547
 family: asteraceae
 habit: herbaceous
 use: vegetable
-lifeCycle: biennial
-frostTolerance: half-hardy
+lifeCycle: annual
+frostTolerance: hardy
 sun: full
 water: moderate
 feeding: moderate
@@ -15,18 +15,20 @@ spacingCm:
   inRow: 25
   betweenRows: 45
 sowingDepthCm: 1
-germinationDays: { min: 5, max: 9 }
-soilPh: { min: 6.0, max: 7.0 }
+temperatureC: { min: 7, optimal: 18, max: 24 }
+soilPh: { min: 5.5, max: 7.0 }
 cropCoefficients:
   initial: 0.4
   mid: 0.9
   end: 0.85
 windows:
-  directSow: { frost: last, weeksEarliest: -3, weeksLatest: 4 }
-daysToMaturity: { min: 50, max: 90 }
+  directSow: { frost: last, weeksEarliest: -3, weeksLatest: -1 }
+  fallSow: { frost: first, weeksEarliest: -14, weeksLatest: -12 }
+daysToMaturity: { min: 85, max: 98 }
 varieties:
   - id: endive-full-heart-batavian
     name: Full Heart Batavian
+    daysToMaturity: { min: 85, max: 85 }
     notes: A winter variety for west of the Cascades, from Oregon State's list. An escarole.
   - id: endive-lorca
     name: Lorca
@@ -37,7 +39,48 @@ varieties:
   - id: endive-salanca
     name: Salanca
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: Curly endive and broad-leaved escarole, grown like lettuce but more bitter; tying the outer leaves over the heart for a week or two before harvest blanches it milder. Values from Washington State and Penn State extension guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+  - id: endive-green-curled
+    name: Green Curled
+    daysToMaturity: { min: 95, max: 95 }
+    notes: Finely cut, curled dark green leaves (Arkansas).
+  - id: endive-salad-king
+    name: Salad King
+    daysToMaturity: { min: 98, max: 98 }
+    notes: Dark green with white ribs; stands both heat and frost (Arkansas).
+  - id: endive-broad-leaved-batavian
+    name: Broad Leaved Batavian
+    daysToMaturity: { min: 90, max: 90 }
+    notes: An escarole with large, broad leaves and a deep heart that blanches well (Arkansas).
+notes: Curly endive and broad-leaved escarole, grown like lettuce but more bitter. Tie the outer leaves over the heart for two or three weeks before harvest to blanch it milder, but only when the plants are dry, or the heart may rot. It does poorly in heat, so grow it in spring or, better, fall; it stands frost into early winter. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: uaex-fsa6068
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        soilPh,
+        daysToMaturity,
+        varieties,
+        notes,
+      ]
+  - id: ncsu-endive
+    fields: [lifeCycle, sun]
+  - id: umn-lettuce-endive-radicchio
+    fields: [sowingDepthCm, windows, notes]
+  - id: usu-planting-dates
+    fields: [windows]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]
+  - id: osu-pnw548
+    fields: [varieties, notes]

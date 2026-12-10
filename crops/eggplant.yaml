@@ -16,23 +16,39 @@ spacingCm:
   betweenRows: 75
 sowingDepthCm: 0.6
 germinationDays: { min: 7, max: 14 }
-temperatureC: { min: 15, optimal: 26, max: 35 }
-minSoilTemperatureC: 18
-soilPh: { min: 5.5, max: 7.0 }
+temperatureC: { min: 18, optimal: 29, max: 35 }
+minSoilTemperatureC: 16
+soilPh: { min: 5.5, max: 7.5 }
 cropCoefficients:
   initial: 0.6
   mid: 1.05
   end: 1.0
   stageDays: { initial: 30, development: 45, mid: 40, late: 25 }
 windows:
-  indoorStart: { frost: last, weeksEarliest: -10, weeksLatest: -8 }
+  indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
   transplant: { frost: last, weeksEarliest: 2, weeksLatest: 4 }
-daysToMaturity: { min: 65, max: 85 }
+daysToMaturity: { min: 55, max: 80 }
 varieties:
   - id: eggplant-black-beauty
     name: Black Beauty
-    daysToMaturity: { min: 75, max: 85 }
-notes: Needs more heat than tomatoes or peppers. Plant out only once nights stay warm; a cold spell stunts plants for weeks. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
+    notes: A large, glossy, purple-black eggplant.
+notes: Needs more heat than tomatoes or peppers and is far less cold hardy than tomatoes. Plant out only once nights stay above 10 °C; a chilled plant may never recover to bear. Pinch off flowers that open indoors. Uneven watering makes fruit tough and leathery. Pick when fruit is full size, smooth, and glossy. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-eggplant
+    fields: [names, habit, use, lifeCycle, frostTolerance, sun, feeding, windows, daysToMaturity]
+  - id: umn-eggplant
+    fields: [spacingCm, sowingDepthCm, soilPh, windows, notes]
+  - id: usu-eggplant
+    fields: [water, minSoilTemperatureC, notes]
+  - id: csu-vegetable-planting-guide
+    fields: [germinationDays]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2021
+    fields: [cropCoefficients, notes]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: baker-creek-eggplant-black-beauty
+    fields: [varieties]

@@ -8,43 +8,46 @@ habit: herbaceous
 use: vegetable
 lifeCycle: biennial
 frostTolerance: half-hardy
-sun: full
+sun: part
 water: moderate
-feeding: moderate
+feeding: heavy
 spacingCm:
   inRow: 8
   betweenRows: 30
 sowingDepthCm: 1.3
-germinationDays: { min: 5, max: 14 }
+germinationDays: { min: 7, max: 10 }
 temperatureC: { min: 4, optimal: 18, max: 24 }
-minSoilTemperatureC: 7
-soilPh: { min: 6.0, max: 7.5 }
+minSoilTemperatureC: 4
+soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.5
   mid: 1.05
   end: 1.0
   stageDays: { initial: 15, development: 25, mid: 20, late: 10 }
 windows:
-  directSow: { frost: last, weeksEarliest: -3, weeksLatest: 2 }
+  directSow: { frost: last, weeksEarliest: -3, weeksLatest: -2 }
 daysToMaturity: { min: 50, max: 70 }
 varieties:
   - id: beet-detroit-dark-red
     name: Detroit Dark Red
-    daysToMaturity: { min: 55, max: 65 }
+    daysToMaturity: { min: 60, max: 68 }
   - id: beet-3-root-grex
     name: 3 Root Grex
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: beet-bulls-blood
     name: Bulls Blood
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    daysToMaturity: { min: 58, max: 58 }
+    notes: Dark red leaves good in salads; pick the roots young. A winter variety for west of the Cascades, from Oregon State's list.
   - id: beet-chioggia
     name: Chioggia
+    daysToMaturity: { min: 55, max: 55 }
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: beet-pink-stem-lutz
     name: Pink Stem Lutz
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: beet-red-ace
     name: Red Ace
+    daysToMaturity: { min: 53, max: 55 }
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: beet-shiraz
     name: Shiraz
@@ -52,7 +55,53 @@ varieties:
   - id: beet-touchstone-gold
     name: Touchstone Gold
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: Each seed is a cluster that sends up several seedlings; thin to one. The young leaves are good to eat too. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
+  - id: beet-blankoma
+    name: Blankoma
+    daysToMaturity: { min: 55, max: 55 }
+    notes: White roots that stay tender when large.
+  - id: beet-burpees-golden
+    name: Burpee's Golden
+    daysToMaturity: { min: 55, max: 55 }
+    notes: Yellow roots; the seed often comes up poorly.
+  - id: beet-cylindra
+    name: Cylindra
+    daysToMaturity: { min: 60, max: 60 }
+    notes: Long, cylindrical roots that slice evenly.
+  - id: beet-egyptian-flat
+    name: Egyptian Flat
+    daysToMaturity: { min: 50, max: 50 }
+  - id: beet-red-cloud
+    name: Red Cloud
+    daysToMaturity: { min: 60, max: 60 }
+  - id: beet-ruby-queen
+    name: Ruby Queen
+    daysToMaturity: { min: 54, max: 55 }
+  - id: beet-golden-detroit
+    name: Golden Detroit
+    daysToMaturity: { min: 55, max: 55 }
+    notes: Orange roots whose color stays put in cooking.
+  - id: beet-lutz-green-leaf
+    name: Lutz Green Leaf
+    notes: A late beet, about 80 days, that keeps well in winter storage.
+notes: Each seed is a cluster that sends up several seedlings, so thin to 5 to 8 cm apart; crowded beets make leaves but no roots, and the thinnings are good greens. Pull roots at 2.5 to 8 cm across, as bigger ones turn fibrous. Even watering keeps roots from cracking, and heat with dry soil makes them woody. Black spots inside the root mean the soil is short of boron.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-beets
+    fields: [names, habit, use, lifeCycle, frostTolerance, sun, feeding, notes]
+  - id: usu-beets
+    fields: [water, spacingCm, windows, notes]
+  - id: isu-beets
+    fields: [sowingDepthCm, daysToMaturity, varieties, notes]
+  - id: uaex-fsa6063
+    fields: [feeding, soilPh, varieties, notes]
+  - id: csu-vegetable-planting-guide
+    fields: [germinationDays, minSoilTemperatureC]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: pereira-2021
+    fields: [cropCoefficients]
+  - id: osu-pnw548
+    fields: [varieties]

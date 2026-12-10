@@ -14,7 +14,7 @@ water: moderate
 feeding: heavy
 spacingCm:
   inRow: 120
-  betweenRows: 270
+  betweenRows: 300
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.3
@@ -25,26 +25,70 @@ windows:
 varieties:
   - id: gooseberry-poorman
     name: Poorman
-    notes: An American type, very productive and very cold hardy, with medium red fruit; resists powdery mildew.
+    notes: An American type and one of the largest; very productive and very cold hardy, with good red fruit over a long season and few small thorns; resists powdery mildew. A good home-garden choice (Cornell, Minnesota, Utah State).
   - id: gooseberry-hinnomaki-red
     name: Hinnonmäki Red
-    notes: Sweet berries with tart skins; resists powdery mildew and may fruit the year it is planted.
-  - id: gooseberry-invicta
-    name: Invicta
-    notes: A European type with heavy crops of large green berries on very spiny bushes; resists powdery mildew.
-  - id: gooseberry-captivator
-    name: Captivator
-    notes: Large, sweet, reddish fruit on tall bushes with few spines; resists powdery mildew.
-  - id: gooseberry-oregon-champion
-    name: Oregon Champion
-    notes: American; medium to large yellow-green berries, good for cooking.
+    notes: From Finland; sweet, well-flavoured dark red berries with tart skins; resists powdery mildew and may fruit the year after planting, or even the year it is planted (Minnesota, Wisconsin). Yielded well in Wisconsin's trial.
   - id: gooseberry-hinnonmaki-yellow
     name: Hinnonmäki Yellow
-    notes: Medium-sized green fruit.
+    notes: From Finland; sweet yellow-green fruit with an apricot-like flavour, on low, spreading, thorny bushes that need good soil (Cornell, Wisconsin).
+  - id: gooseberry-invicta
+    name: Invicta
+    notes: A European type, rated by some the best gooseberry in North America; very heavy crops of large, mildly flavoured green berries on vigorous, very spiny bushes. Resists powdery mildew and partly resists blister rust, but gets leaf spot (Cornell, Minnesota).
+  - id: gooseberry-captivator
+    name: Captivator
+    notes: An American-European cross; sweet, red, teardrop fruit on tall bushes with few spines; resists powdery mildew. Low yields in Wisconsin, where ripe fruit dropped.
+  - id: gooseberry-colossal
+    name: Colossal
+    notes: Very large fruit, deep red when fully ripe; vigorous and hardy, and tolerates blister rust and powdery mildew (Minnesota).
+  - id: gooseberry-tixia
+    name: Tixia
+    notes: Nearly thornless, with large, bright red teardrop fruit; resists powdery mildew (Minnesota). Did poorly in Wisconsin's trial.
+  - id: gooseberry-welcome
+    name: Welcome
+    notes: A 1957 Minnesota release; rather tart reddish fruit on hardy, upright, nearly spineless bushes; partly resists powdery mildew.
+  - id: gooseberry-jahns-prairie
+    name: Jahn's Prairie
+    notes: From Alberta; large, sweet-tart pinkish-red fruit on upright bushes with few thorns. Only moderate yields in Wisconsin.
+  - id: gooseberry-oregon-champion
+    name: Oregon Champion
+    notes: American; medium to large yellow-green berries, good for cooking and preserving (Cornell, Utah State).
+  - id: gooseberry-downing
+    name: Downing
+    notes: American and widely grown; small green fruit with very good flavour; resists powdery mildew (Utah State).
   - id: gooseberry-pixwell
     name: Pixwell
-    notes: American; very productive and easy to propagate, but the fruit is poor and it is hardy only to zone 5.
-notes: A thorny bush 1 to 1.5 m tall and wide; self-fertile, so one plant bears, and a heavy feeder. Needs at least 1,000 hours of winter chill and does best with some shade in the hottest part of the day. Fruits on one-year-old wood and older spurs. Some areas restrict gooseberries, as they host white pine blister rust. Values from Utah State, Minnesota, and Cornell extension guides; crop coefficients from FAO-56 Table 12 (berries, bushes).
+    notes: American; crops heavily and roots easily, but its fruit is poor, and it survives winters only to zone 5 (Cornell).
+  - id: gooseberry-careless
+    name: Careless
+    notes: European, one of the most grown; green fruit (Cornell, Utah State).
+  - id: gooseberry-leveller
+    name: Leveller
+    notes: European, a British standard; yellow fruit (Cornell).
+  - id: gooseberry-achilles
+    name: Achilles
+    notes: European; large red fruit with few hairs and excellent flavour (Cornell, Utah State).
+  - id: gooseberry-chautauqua
+    name: Chautauqua
+    notes: European; very compact, perhaps for a container; large green fruit with good flavour, and fairly resistant to powdery mildew (Utah State).
+  - id: gooseberry-early-sulfur
+    name: Early Sulfur
+    notes: European; hairy yellow fruit with good flavour, but prone to powdery mildew (Cornell).
+  - id: gooseberry-catherina
+    name: Catherina
+    notes: European; large green fruit (Cornell).
+notes: A thorny bush 1 to 1.5 m tall and wide; self-fertile and a heavy feeder, though too much nitrogen invites mildew. Needs at least 1,000 hours of winter chill and likes some shade in the hottest part of the day. Fruits mostly on 2- and 3-year-old wood. American types resist mildew; European ones have bigger, better fruit. A mature bush yields about 4 kg. Some areas restrict it, as it hosts white pine blister rust. Crop coefficients from FAO-56 Table 12 (berries, bushes).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: cornell-fruit-guide
+    fields:
+      [names, habit, use, lifeCycle, frostTolerance, feeding, spacingCm, windows, varieties, notes]
+  - id: usu-gooseberry
+    fields: [hardinessZones, sun, water, soilPh, varieties, notes]
+  - id: umn-currants-gooseberries
+    fields: [varieties, notes]
+  - id: wisc-uncommon-gooseberry
+    fields: [varieties]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

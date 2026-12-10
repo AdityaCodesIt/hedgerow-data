@@ -15,10 +15,10 @@ spacingCm:
   inRow: 45
   betweenRows: 60
 sowingDepthCm: 0.6
-germinationDays: { min: 7, max: 21 }
-temperatureC: { min: 15, optimal: 27, max: 35 }
-minSoilTemperatureC: 21
-soilPh: { min: 6.0, max: 7.0 }
+germinationDays: { min: 10, max: 20 }
+temperatureC: { min: 18, optimal: 29, max: 35 }
+minSoilTemperatureC: 18
+soilPh: { min: 6.5, max: 7.0 }
 cropCoefficients:
   initial: 0.6
   mid: 1.1
@@ -27,15 +27,50 @@ cropCoefficients:
 windows:
   indoorStart: { frost: last, weeksEarliest: -10, weeksLatest: -8 }
   transplant: { frost: last, weeksEarliest: 2, weeksLatest: 4 }
-daysToMaturity: { min: 65, max: 90 }
+daysToMaturity: { min: 70, max: 120 }
 varieties:
   - id: hot-pepper-jalapeno
     name: Jalapeño
-    daysToMaturity: { min: 70, max: 80 }
+    notes: A thick-walled hot pepper, picked green or red (Maryland).
   - id: hot-pepper-cayenne
     name: Cayenne
-    daysToMaturity: { min: 70, max: 85 }
-notes: Grown like sweet pepper but likes it warmer; seeds sprout slowly in cool soil. Fruit grows hotter as it ripens, and dry spells at fruiting raise the heat further. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, chili pepper; stage lengths from FAO-56.
+    daysToMaturity: { min: 70, max: 70 }
+    notes: A long, thin red hot pepper.
+  - id: hot-pepper-habanero
+    name: Habanero
+    daysToMaturity: { min: 90, max: 120 }
+    notes: Very hot and slow, ripening 90 to 120 days from transplanting (Maryland).
+notes: Grown like sweet pepper, in the same species, and planting the two side by side does not make sweet peppers hot. Most kinds bear 70 to 85 days from transplanting; habaneros take 90 to 120. Plant out once the soil reaches 18 °C and nights stay above 10 °C. Very hot nights slow fruiting, so some late-afternoon shade helps in hot areas. Crop coefficients from Pereira et al. (2021), chili pepper; stage lengths from FAO-56.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umd-peppers
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        feeding,
+        minSoilTemperatureC,
+        windows,
+        daysToMaturity,
+        varieties,
+        notes,
+      ]
+  - id: umn-peppers
+    fields: [sowingDepthCm, soilPh, windows, notes]
+  - id: usu-peppers
+    fields: [water, spacingCm]
+  - id: csu-vegetable-planting-guide
+    fields: [germinationDays]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2021
+    fields: [cropCoefficients, notes]
+  - id: fao-56
+    fields: [cropCoefficients]
+  - id: baker-creek-pepper-cayenne
+    fields: [varieties]
