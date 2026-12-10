@@ -134,6 +134,14 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - napa cabbage: 45 cm apart, soil from 10 °C, an air temperature range, a fall sowing 13 to 8 weeks before the first frost, and 60 to 70 days to harvest. Its spring sowing is removed, as spring plants bolt, and so are its germination days, as no source gives them. China Express, China Pride, Blues, and China Gold are added;
   - watercress: a perennial for zones 6 to 9, germination in about 5 days, and soil from 10 °C;
   - dandelion: zones 3 to 8, 30 cm apart in rows 45 cm apart, sown on the surface, soil from 5 °C, soil pH 5.2 to 8.0, and sowing or transplanting 1 to 6 weeks after the last frost. Its fall sowing and germination days came from a seed catalog and are removed.
+- Parsley, cilantro, Florence fennel, celeriac, salsify, black salsify, and lovage cite a reference for every value (#78). Checking them corrected:
+  - parsley: moderate feeding, 15 cm apart in rows 45 cm apart, germination in 14 to 35 days, an air temperature range, soil pH 5.8 to 7.2, an indoor start 10 to 6 weeks before the last frost, and transplanting in the 2 weeks after it. Its minimum soil temperature is removed, as no source gives it. Extra Curled Dwarf, Green River, Dark Green Italian, Hamburg, Banquet, and Argon are added, and Giant of Italy and Forest Green gain their days;
+  - cilantro: 5 cm apart in rows 38 cm apart, sowing 1.3 cm deep, germination in about 21 days, soil from 13 °C, soil pH 6.0 to 6.4, an indoor start 6 to 4 weeks before the last frost, and sowing or transplanting in the 2 weeks after it. Its days to harvest are removed, as no source gives them for the crop. Leisure, Slow Bolting, Costa Rica, California Long Standing, Lemon, Delfino, and Moroccan are added;
+  - Florence fennel: a fall sowing 17 to 11 weeks before the first frost. Zefa Fino and Cantino are added and Orion gains its days;
+  - celeriac: 15 cm apart in rows 60 cm apart, sowing 0.6 cm deep, germination in about 21 days, soil pH 5.8 to 6.5, transplanting within a week of the last frost, and 100 to 115 days to harvest. Giant Prague and Diamant are added, and Brilliant and Monarch gain their days;
+  - salsify: 5 cm apart, germination in 8 to 10 days, soil pH 5.8 to 7.5, sowing 3 to 1 weeks before the last frost, and 120 days to harvest. Mammoth Sandwich Island gains its days;
+  - black salsify: 90 to 120 days to harvest, and Belstar Super is added. Its minimum soil temperature came from a gardening site and is removed;
+  - lovage: zones 4 to 9. Its soil pH and spring transplanting are removed, as no source gives them.
 
 ### Documentation
 

@@ -2053,3 +2053,109 @@
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/taraxacum-officinale/
+- id: uaex-fsa6091
+  title: 'Home gardening series: parsley (FSA6091)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6091.pdf
+- id: uaex-fsa6080
+  title: 'Home gardening series: celeriac (FSA6080)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6080.pdf
+- id: uaex-fsa6083
+  title: 'Home gardening series: fennel (FSA6083)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6083.pdf
+- id: uaex-fsa6094
+  title: 'Home gardening series: salsify (FSA6094)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6094.pdf
+- id: umn-parsley
+  title: Growing parsley in home gardens
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-parsley
+- id: wisc-parsley
+  title: Parsley, Petroselinum crispum
+  publisher: University of Wisconsin–Madison Division of Extension
+  authors: S. Mahr
+  kind: extension
+  url: https://hort.extension.wisc.edu/articles/parsley/
+- id: ncsu-parsley
+  title: Petroselinum crispum (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/petroselinum-crispum/
+- id: illinois-parsley
+  title: Parsley (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/parsley
+- id: usu-cilantro
+  title: Cilantro/coriander in the garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden
+- id: illinois-cilantro
+  title: Cilantro (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/cilantro
+- id: ncsu-cilantro
+  title: Coriandrum sativum (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/coriandrum-sativum/
+- id: sare-cilantro
+  title: 'Cilantro (Northeast crop production and harvest manual)'
+  publisher: SARE
+  kind: extension
+  url: https://www.sare.org/publications/northeast-crop-production-harvest-manual/cilantro/
+- id: usu-fennel
+  title: How to grow fennel in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/fennel-in-the-garden
+- id: illinois-fennel
+  title: Fennel (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/fennel
+- id: sare-celeriac
+  title: 'Celeriac (Northeast crop production and harvest manual)'
+  publisher: SARE
+  kind: extension
+  url: https://www.sare.org/publications/northeast-crop-production-harvest-manual/celeriac/
+- id: usu-black-salsify
+  title: How to grow black salsify in your garden
+  publisher: Utah State University Extension
+  authors: J. M. H. Moser, D. Drost
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/black-salsify-in-the-garden
+- id: ncsu-salsify
+  title: Tragopogon porrifolius (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/tragopogon-porrifolius/
+- id: illinois-lovage
+  title: Lovage (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/lovage
+- id: umd-lovage
+  title: Lovage
+  publisher: University of Maryland Extension
+  kind: extension
+  url: https://extension.umd.edu/resource/lovage
+- id: ncsu-lovage
+  title: Levisticum officinale (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/levisticum-officinale/

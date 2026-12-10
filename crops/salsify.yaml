@@ -12,26 +12,57 @@ sun: full
 water: moderate
 feeding: moderate
 spacingCm:
-  inRow: 8
+  inRow: 5
   betweenRows: 45
 sowingDepthCm: 1.3
-germinationDays: { min: 14, max: 20 }
-soilPh: { min: 6.2, max: 7.2 }
+germinationDays: { min: 8, max: 10 }
+soilPh: { min: 5.8, max: 7.5 }
 cropCoefficients:
   initial: 0.5
   mid: 1.1
   end: 0.95
 windows:
-  directSow: { frost: last, weeksEarliest: -2, weeksLatest: 4 }
-daysToMaturity: { min: 110, max: 150 }
+  directSow: { frost: last, weeksEarliest: -3, weeksLatest: -1 }
+daysToMaturity: { min: 120, max: 120 }
 varieties:
   - id: salsify-fiore-blu
     name: Fiore Blu
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: salsify-mammoth-sandwich-island
     name: Mammoth Sandwich Island
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: A long, slender root with an oyster-like flavor, sown in place in spring and dug in fall; frost improves it, and roots can stay in the ground into winter. Needs deep, loose soil. Values from Maryland, Penn State, and Washington State extension guides. Crop coefficients are FAO-56 Table 12's root and tuber group values; FAO-56 does not list salsify. Oregon State thins seedlings to 5 to 8 cm.
+    daysToMaturity: { min: 120, max: 120 }
+    notes: A winter variety for west of the Cascades, from Oregon State's list. Easy to grow, best dug after a frost, and an excellent keeper (Arkansas).
+notes: A long, slender root with an oyster-like flavor, grown much like parsnip. Sow in deep, loose soil and keep young plants weeded, as they grow slowly; established plants stand dry spells. Hard fall frosts sweeten the roots, which can stay in the ground under mulch and be dug through winter. Crop coefficients are FAO-56 Table 12's root and tuber group values; FAO-56 does not list salsify.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: uaex-fsa6094
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        soilPh,
+        daysToMaturity,
+        varieties,
+        notes,
+      ]
+  - id: ncsu-salsify
+    fields: [lifeCycle, sun, germinationDays]
+  - id: usu-planting-dates
+    fields: [windows]
+  - id: usu-black-salsify
+    fields: [daysToMaturity]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
+  - id: osu-pnw548
+    fields: [varieties]

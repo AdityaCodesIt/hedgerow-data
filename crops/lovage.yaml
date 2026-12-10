@@ -8,22 +8,30 @@ habit: herbaceous
 use: herb
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 4, max: 8 }
+hardinessZones: { min: 4, max: 9 }
 sun: full
 water: moderate
 feeding: moderate
 spacingCm:
   inRow: 75
   betweenRows: 75
-soilPh: { min: 6.3, max: 6.8 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
   end: 1.0
 windows:
-  transplant: { frost: last, weeksEarliest: -2, weeksLatest: 1 }
   fallSow: { frost: first, weeksEarliest: -10, weeksLatest: -6 }
-notes: A tall celery-flavored perennial, 90 to 120 cm, for rich, fairly moist soil; shade helps in hot summers. Sow seed in late summer (10 to 6 weeks before the first frost); plant divisions in early spring. Divide clumps every 2 to 4 years, and cut off flowers for bushier growth. Zones from Johnny's Seeds, as extension guides give none. Values from Maryland, Illinois, Missouri, UNH, and Virginia Tech guides; soil pH is Virginia Tech's range for most herbs. Crop coefficients are celery's (FAO-56).
+notes: A tall, celery-flavored perennial, 90 to 180 cm, for rich, fairly moist soil; light shade improves its quality. Grow it from seed sown in late summer, or from divisions in spring or fall. Young leaves are the most tender, and every part is edible. It can spread by seed, so cut seed heads before they ripen. Crop coefficients are celery's (FAO-56).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: illinois-lovage
+    fields: [names, habit, use, lifeCycle, frostTolerance, water, feeding, notes]
+  - id: umd-lovage
+    fields: [lifeCycle, frostTolerance, water, feeding, spacingCm, windows, notes]
+  - id: ncsu-lovage
+    fields: [lifeCycle, hardinessZones, sun, notes]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

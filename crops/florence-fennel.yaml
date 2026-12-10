@@ -26,11 +26,13 @@ windows:
   indoorStart: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
   directSow: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
+  fallSow: { frost: first, weeksEarliest: -17, weeksLatest: -11 }
 daysToMaturity: { min: 60, max: 90 }
 varieties:
   - id: florence-fennel-orion
     name: Orion
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    daysToMaturity: { min: 85, max: 85 }
+    notes: A winter variety for west of the Cascades, from Oregon State's list. Large, smooth, uniform bulbs and compact plants (Arkansas); resistant to bolting (Utah State).
   - id: florence-fennel-perfection
     name: Perfection
     notes: A winter variety for west of the Cascades, from Oregon State's list.
@@ -43,7 +45,44 @@ varieties:
   - id: florence-fennel-victorio
     name: Victorio
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: The bulbing fennel, not the seed fennel grown as an herb. Keep the soil evenly moist; drought, root damage, long days, and heat make it bolt, so pick a slow-bolting variety and time it to mature in cool weather. Sow a short row every three to four weeks for a steady supply. Values from Utah State extension. Crop coefficients are FAO-56 Table 12's small-vegetable group values; FAO-56 does not list fennel.
+  - id: florence-fennel-zefa-fino
+    name: Zefa Fino
+    daysToMaturity: { min: 80, max: 80 }
+    notes: Large, flat-round bulbs; resistant to bolting (Arkansas, Utah State).
+  - id: florence-fennel-cantino
+    name: Cantino
+    notes: Very slow to bolt, so good for early planting (Illinois).
+notes: The bulbing fennel, not the seed fennel grown as an herb. Drought, root damage, long days, and heat make it bolt, so keep the soil evenly moist and time it to mature in cool weather; Illinois sows it from mid-June to July for fall. Hill soil halfway up the bulb once it is egg-sized to blanch it. Sow a short row every three to four weeks for a steady supply. Crop coefficients are FAO-56 Table 12's small-vegetable group values; FAO-56 does not list fennel.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: usu-fennel
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        germinationDays,
+        minSoilTemperatureC,
+        soilPh,
+        windows,
+        daysToMaturity,
+        varieties,
+        notes,
+      ]
+  - id: uaex-fsa6083
+    fields: [frostTolerance, sun, feeding, varieties, notes]
+  - id: illinois-fennel
+    fields: [windows, varieties, notes]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
+  - id: osu-pnw548
+    fields: [varieties]
