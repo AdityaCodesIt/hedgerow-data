@@ -14,25 +14,99 @@ feeding: moderate
 spacingCm:
   inRow: 30
   betweenRows: 90
-sowingDepthCm: 1.5
-germinationDays: { min: 5, max: 12 }
+sowingDepthCm: 2.5
 temperatureC: { min: 18, optimal: 29, max: 35 }
-minSoilTemperatureC: 21
+minSoilTemperatureC: 17
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.5
   mid: 0.95
   end: 0.8
 windows:
-  indoorStart: { frost: last, weeksEarliest: -4, weeksLatest: -3 }
-  directSow: { frost: last, weeksEarliest: 2, weeksLatest: 4 }
-  transplant: { frost: last, weeksEarliest: 2, weeksLatest: 4 }
-daysToMaturity: { min: 50, max: 65 }
+  indoorStart: { frost: last, weeksEarliest: -4, weeksLatest: -1 }
+  directSow: { frost: last, weeksEarliest: 2, weeksLatest: 3 }
+  transplant: { frost: last, weeksEarliest: 2, weeksLatest: 3 }
+daysToMaturity: { min: 48, max: 90 }
 varieties:
   - id: okra-clemson-spineless
     name: Clemson Spineless
-    daysToMaturity: { min: 55, max: 60 }
-notes: A hot-weather crop. Soak seed overnight before sowing. Pick pods small and every day or two; they toughen quickly. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+    daysToMaturity: { min: 55, max: 55 }
+    notes: Bright green pods and high yields; less sensitive to day length than most (Arkansas).
+  - id: okra-annie-oakley-ii
+    name: Annie Oakley II
+    daysToMaturity: { min: 48, max: 48 }
+    notes: A compact, spineless hybrid; Utah State suggests it for cool, short seasons.
+  - id: okra-emerald
+    name: Emerald
+    daysToMaturity: { min: 55, max: 55 }
+    notes: Dark green, round pods that stay tender when large (Arkansas).
+  - id: okra-lee
+    name: Lee
+    daysToMaturity: { min: 58, max: 58 }
+    notes: Bred by the Arkansas Agricultural Experiment Station.
+  - id: okra-jade
+    name: Jade
+    daysToMaturity: { min: 56, max: 56 }
+    notes: Early, tender, dark green pods on plants with few branches (Arkansas).
+  - id: okra-cajun-delight
+    name: Cajun Delight
+    daysToMaturity: { min: 55, max: 55 }
+    notes: Vigorous, high yielding, and less fibrous (Arkansas).
+  - id: okra-jambalaya
+    name: Jambalaya
+    daysToMaturity: { min: 50, max: 50 }
+    notes: A very early dwarf hybrid, good for containers (Arkansas).
+  - id: okra-red-burgundy
+    name: Red Burgundy
+    daysToMaturity: { min: 55, max: 55 }
+    notes: Red pods 15 to 20 cm long on plants 120 to 150 cm tall (Arkansas).
+  - id: okra-cows-horn
+    name: Cow's Horn
+    daysToMaturity: { min: 55, max: 55 }
+    notes: An heirloom from the 1800s with plants to 240 cm; best picked at about 15 cm (Arkansas).
+notes: A hot-weather crop that yields best when temperatures stay above about 18 °C. Its hard seed coat germinates slowly, so soak seed overnight and discard any that float. Too much nitrogen gives leafy plants with few pods. Pick pods at 8 to 13 cm, every day or two, as older ones turn fibrous and stop further flowering. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: uaex-fsa6013
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        minSoilTemperatureC,
+        soilPh,
+        windows,
+        daysToMaturity,
+        varieties,
+        notes,
+      ]
+  - id: usu-okra
+    fields:
+      [
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        soilPh,
+        windows,
+        daysToMaturity,
+        varieties,
+        notes,
+      ]
+  - id: ncsu-okra
+    fields: [lifeCycle, sun]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]

@@ -12,36 +12,75 @@ sun: full
 water: high
 feeding: heavy
 spacingCm:
-  inRow: 20
-  betweenRows: 45
-sowingDepthCm: 0.3
-germinationDays: { min: 9, max: 21 }
-soilPh: { min: 6.0, max: 7.0 }
+  inRow: 15
+  betweenRows: 60
+sowingDepthCm: 0.6
+germinationDays: { min: 21, max: 21 }
+soilPh: { min: 5.8, max: 6.5 }
 cropCoefficients:
   initial: 0.6
   mid: 1.05
   end: 1.0
 windows:
   indoorStart: { frost: last, weeksEarliest: -12, weeksLatest: -10 }
-  transplant: { frost: last, weeksEarliest: -1, weeksLatest: 4 }
-daysToMaturity: { min: 90, max: 120 }
+  transplant: { frost: last, weeksEarliest: -1, weeksLatest: 1 }
+daysToMaturity: { min: 100, max: 115 }
 varieties:
   - id: celeriac-brilliant
     name: Brilliant
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    daysToMaturity: { min: 110, max: 110 }
+    notes: A winter variety for west of the Cascades, from Oregon State's list. Roots 8 to 13 cm across that store well (Arkansas); SARE lists it too.
   - id: celeriac-mars
     name: Mars
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: celeriac-monarch
     name: Monarch
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    daysToMaturity: { min: 100, max: 100 }
+    notes: A winter variety for west of the Cascades, from Oregon State's list. Smooth, cream-colored roots (Arkansas).
   - id: celeriac-president
     name: President
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: celeriac-tellus
     name: Tellus
     notes: A winter variety for west of the Cascades, from Oregon State's list.
-notes: Celery grown for its swollen base. Seed is tiny and slow, so start it indoors about ten weeks ahead. It needs steady moisture and a long cool season; dig the roots in fall at about 8 to 10 cm across. Values from Washington State and Penn State extension guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+  - id: celeriac-giant-prague
+    name: Giant Prague
+    daysToMaturity: { min: 115, max: 115 }
+    notes: A large, nearly round, smooth root that stores well; best dug at 8 to 10 cm across (Arkansas).
+  - id: celeriac-diamant
+    name: Diamant
+    notes: From SARE's Northeast list.
+notes: Celery grown for its swollen base. Start the tiny seed indoors 10 to 12 weeks ahead; it can take three weeks or more to come up. More than about 10 days below 7 °C makes young plants bolt, so set them out with celery, around the last frost. Keep moisture even, as checks in growth shrink the roots. Flavor is best after the first fall frost. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: uaex-fsa6080
+    fields:
+      [
+        names,
+        habit,
+        use,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        germinationDays,
+        soilPh,
+        daysToMaturity,
+        varieties,
+        notes,
+      ]
+  - id: psu-celery
+    fields: [lifeCycle]
+  - id: sare-celeriac
+    fields: [feeding, windows, varieties, notes]
+  - id: usu-planting-dates
+    fields: [windows, notes]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]
+  - id: osu-pnw548
+    fields: [varieties]

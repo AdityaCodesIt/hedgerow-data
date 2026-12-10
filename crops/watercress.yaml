@@ -6,8 +6,9 @@ wikidataId: Q150452
 family: brassicaceae
 habit: herbaceous
 use: vegetable
-lifeCycle: annual
+lifeCycle: perennial
 frostTolerance: hardy
+hardinessZones: { min: 6, max: 9 }
 sun: full
 water: high
 feeding: light
@@ -15,6 +16,8 @@ spacingCm:
   inRow: 20
   betweenRows: 20
 sowingDepthCm: 0.6
+germinationDays: { min: 5, max: 5 }
+minSoilTemperatureC: 10
 soilPh: { min: 6.5, max: 7.5 }
 cropCoefficients:
   initial: 0.7
@@ -23,7 +26,33 @@ cropCoefficients:
 windows:
   directSow: { frost: last, weeksEarliest: -4, weeksLatest: -2 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
-notes: A perennial of stream banks, usually grown as an annual in gardens. Its soil must stay wet, so grow it at a water's edge or in a container standing in water that is changed often. Seed germinates best in cool, wet conditions; stem cuttings root quickly. Values from Utah State extension. Crop coefficients are FAO-56's small-vegetable values, a general guideline.
+notes: A perennial of clean running water, hardy enough to pick through the winter; flavor is best in cool weather and fades once it blooms. Keep the soil saturated, at a stream's edge or in a lined basin, and start it from seed or cuttings. The first cutting comes about three weeks after seedlings appear (Florida). Zones run from zone 6 (KPU) to zone 9, where Florida grows it commercially. Crop coefficients are FAO-56's small-vegetable values, a general guideline.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: usu-watercress
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        minSoilTemperatureC,
+        soilPh,
+        windows,
+        notes,
+      ]
+  - id: uf-hs684
+    fields: [lifeCycle, hardinessZones, sun, germinationDays, notes]
+  - id: kpu-watercress
+    fields: [hardinessZones, notes]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

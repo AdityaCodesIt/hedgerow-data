@@ -1995,3 +1995,265 @@
   year: 2023
   kind: extension
   url: https://blogs.ifas.ufl.edu/leonco/2023/11/09/arugula-planting-and-care/
+- id: tamu-chinese-cabbage
+  title: Chinese cabbage (vegetable crop guide)
+  publisher: Texas AgriLife Extension Service
+  authors: J. Masabni
+  kind: extension
+  url: https://aggiehorticulture.tamu.edu/vegetable/wp-content/uploads/sites/10/2011/10/chinesecabbage.pdf
+- id: mu-chinese-cabbage-sow
+  title: Time to head out and sow some Chinese cabbage
+  publisher: University of Missouri Extension
+  authors: D. Trinklein
+  kind: extension
+  url: https://extension.missouri.edu/news/time-to-head-out-and-sow-some-chinese-cabbage
+- id: msstate-chinese-cabbage
+  title: Cabbage, Chinese (Vegetable gardens)
+  publisher: Mississippi State University Extension
+  kind: extension
+  url: https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/cabbage-chinese
+- id: ncsu-napa
+  title: Brassica rapa (Pekinensis Group) (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/brassica-rapa-pekinensis-group/
+- id: usu-watercress
+  title: How to grow watercress in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/watercress-in-the-garden
+- id: uf-hs684
+  title: 'Watercress (HS684), archived copy'
+  publisher: UF/IFAS Extension
+  authors: J. M. Stephens
+  year: 2015
+  kind: extension
+  url: https://web.archive.org/web/20210417175756/https://edis.ifas.ufl.edu/pdffiles/MV/MV15100.pdf
+- id: kpu-watercress
+  title: Nasturtium officinale (Plant Database)
+  publisher: Kwantlen Polytechnic University, School of Horticulture
+  kind: database
+  url: https://plantdatabase.kpu.ca/PlantPrint/naof
+- id: ksu-mf2613
+  title: 'Farming a few acres of herbs: dandelion (MF-2613), archived copy'
+  publisher: K-State Research and Extension
+  authors: R. Janke, J. DeArmond
+  year: 2004
+  kind: extension
+  url: https://web.archive.org/web/20231119143609/https://bookstore.ksre.ksu.edu/pubs/MF2613.pdf
+- id: sare-weeds-dandelion
+  title: 'Dandelion (Manage weeds on your farm)'
+  publisher: SARE
+  authors: C. L. Mohler, J. R. Teasdale, A. DiTommaso
+  year: 2021
+  kind: extension
+  url: https://www.sare.org/publications/manage-weeds-on-your-farm/dandelion/
+- id: ncsu-dandelion
+  title: Taraxacum officinale (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/taraxacum-officinale/
+- id: uaex-fsa6091
+  title: 'Home gardening series: parsley (FSA6091)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6091.pdf
+- id: uaex-fsa6080
+  title: 'Home gardening series: celeriac (FSA6080)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6080.pdf
+- id: uaex-fsa6083
+  title: 'Home gardening series: fennel (FSA6083)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6083.pdf
+- id: uaex-fsa6094
+  title: 'Home gardening series: salsify (FSA6094)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6094.pdf
+- id: umn-parsley
+  title: Growing parsley in home gardens
+  publisher: University of Minnesota Extension
+  kind: extension
+  url: https://extension.umn.edu/vegetables/growing-parsley
+- id: wisc-parsley
+  title: Parsley, Petroselinum crispum
+  publisher: University of Wisconsin–Madison Division of Extension
+  authors: S. Mahr
+  kind: extension
+  url: https://hort.extension.wisc.edu/articles/parsley/
+- id: ncsu-parsley
+  title: Petroselinum crispum (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/petroselinum-crispum/
+- id: illinois-parsley
+  title: Parsley (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/parsley
+- id: usu-cilantro
+  title: Cilantro/coriander in the garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden
+- id: illinois-cilantro
+  title: Cilantro (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/cilantro
+- id: ncsu-cilantro
+  title: Coriandrum sativum (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/coriandrum-sativum/
+- id: sare-cilantro
+  title: 'Cilantro (Northeast crop production and harvest manual)'
+  publisher: SARE
+  kind: extension
+  url: https://www.sare.org/publications/northeast-crop-production-harvest-manual/cilantro/
+- id: usu-fennel
+  title: How to grow fennel in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/fennel-in-the-garden
+- id: illinois-fennel
+  title: Fennel (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/fennel
+- id: sare-celeriac
+  title: 'Celeriac (Northeast crop production and harvest manual)'
+  publisher: SARE
+  kind: extension
+  url: https://www.sare.org/publications/northeast-crop-production-harvest-manual/celeriac/
+- id: usu-black-salsify
+  title: How to grow black salsify in your garden
+  publisher: Utah State University Extension
+  authors: J. M. H. Moser, D. Drost
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/black-salsify-in-the-garden
+- id: ncsu-salsify
+  title: Tragopogon porrifolius (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/tragopogon-porrifolius/
+- id: illinois-lovage
+  title: Lovage (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/lovage
+- id: umd-lovage
+  title: Lovage
+  publisher: University of Maryland Extension
+  kind: extension
+  url: https://extension.umd.edu/resource/lovage
+- id: ncsu-lovage
+  title: Levisticum officinale (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/levisticum-officinale/
+- id: uaex-fsa6013
+  title: 'Home gardening series: okra (FSA6013)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6013.pdf
+- id: uaex-fsa6018
+  title: 'Home gardening series: sweet potatoes (FSA6018)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6018.pdf
+- id: uaex-fsa6093
+  title: 'Home gardening series: peanuts (FSA6093)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6093.pdf
+- id: uaex-fsa6003
+  title: 'Home gardening series: beans (FSA6003)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6003.pdf
+- id: usu-okra
+  title: Okra in the garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/okra-in-the-garden
+- id: usu-sweet-potatoes
+  title: How to grow sweet potatoes in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/sweet-potatoes-in-the-garden
+- id: usu-peanuts
+  title: Peanuts in the garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/peanuts-in-the-garden
+- id: ncsu-okra
+  title: Abelmoschus esculentus (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/abelmoschus-esculentus/
+- id: ncsu-sweetpotato
+  title: Ipomoea batatas (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/ipomoea-batatas/
+- id: ncsu-peanut
+  title: Arachis hypogaea (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/arachis-hypogaea/
+- id: ncsu-soybean
+  title: Glycine max (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/glycine-max/
+- id: ncsu-lima-bean
+  title: Phaseolus lunatus (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/phaseolus-lunatus/
+- id: vt-426-402
+  title: Beans (426-402)
+  publisher: Virginia Cooperative Extension
+  authors: D. Relf, A. McDaniel, E. Olsen
+  kind: extension
+  url: https://pubs.ext.vt.edu/426/426-402/426-402.html
+- id: purdue-ho-175
+  title: Growing beans in the home vegetable garden (HO-175)
+  publisher: Purdue University Extension
+  kind: extension
+  url: https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-175-w.html
+- id: msstate-beans
+  title: Beans (Vegetable gardens)
+  publisher: Mississippi State University Extension
+  kind: extension
+  url: https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/beans
+- id: wsu-pnw525
+  title: Edamame (PNW525)
+  publisher: Washington State University Extension
+  authors: C. A. Miles, J. O’Dea, C. H. Daniels
+  kind: extension
+  url: https://wpcdn.web.wsu.edu/extension/uploads/sites/25/pnw525.pdf
+- id: mu-edamame-soy
+  title: The soy of gardening includes edamame
+  publisher: University of Missouri Extension
+  authors: T. Higgins
+  kind: extension
+  url: https://extension.missouri.edu/news/the-soy-of-gardening-includes-edamame
+- id: mu-edamame-easy
+  title: Edamame, an easy crop to introduce to your vegetable garden
+  publisher: University of Missouri Extension
+  authors: C. Wohleber
+  kind: extension
+  url: https://extension.missouri.edu/news/edamame-an-easy-crop-to-introduce-to-your-vegetable-garden
