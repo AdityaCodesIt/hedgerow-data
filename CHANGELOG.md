@@ -142,6 +142,12 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - salsify: 5 cm apart, germination in 8 to 10 days, soil pH 5.8 to 7.5, sowing 3 to 1 weeks before the last frost, and 120 days to harvest. Mammoth Sandwich Island gains its days;
   - black salsify: 90 to 120 days to harvest, and Belstar Super is added. Its minimum soil temperature came from a gardening site and is removed;
   - lovage: zones 4 to 9. Its soil pH and spring transplanting are removed, as no source gives them.
+- Okra, sweet potato, peanut, edamame, and lima bean cite a reference for every value (#78). Checking them corrected:
+  - okra: sowing 2.5 cm deep, soil from 17 °C, an indoor start 4 to 1 weeks before the last frost, sowing or transplanting 2 to 3 weeks after it, and 48 to 90 days to harvest. Its germination days are removed, as no source gives them. Annie Oakley II, Emerald, Lee, Jade, Cajun Delight, Jambalaya, Red Burgundy, and Cow's Horn are added, and Clemson Spineless's days are corrected;
+  - sweet potato: an air temperature range, soil from 16 °C, soil pH 5.7 to 6.7, sprouting slips 6 to 4 weeks before the last frost, planting them in the 2 weeks after it, and 90 to 150 days to harvest. Seven Arkansas varieties are added and Beauregard's days are corrected;
+  - peanut: soil pH 5.7 to 7.0, sowing in the 2 weeks after the last frost, and 95 to 150 days to harvest. Eight Arkansas varieties are added;
+  - edamame: rows 75 cm apart, germination in 7 to 14 days, soil pH 6.0 to 6.5, and sowing 2 to 4 weeks after the last frost;
+  - lima bean: moderate feeding, an air temperature range, soil pH 5.8 to 7.0, sowing 2 to 4 weeks after the last frost, and 65 to 110 days to harvest. Fordhook 242, Dixie Butterpea, Jackson Wonder, Sieva, Henderson Bush, Florida Speckled Butter Bean, and Willowleaf are added.
 
 ### Documentation
 

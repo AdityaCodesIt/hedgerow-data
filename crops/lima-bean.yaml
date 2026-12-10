@@ -10,21 +10,83 @@ lifeCycle: annual
 frostTolerance: tender
 sun: full
 water: moderate
-feeding: light
+feeding: moderate
 spacingCm:
   inRow: 10
   betweenRows: 60
 sowingDepthCm: 2.5
+temperatureC: { min: 10, optimal: 21, max: 27 }
 minSoilTemperatureC: 18
-soilPh: { min: 5.8, max: 6.8 }
+soilPh: { min: 5.8, max: 7.0 }
 cropCoefficients:
   initial: 0.4
   mid: 1.0
   end: 0.4
 windows:
-  directSow: { frost: last, weeksEarliest: 2, weeksLatest: 6 }
-daysToMaturity: { min: 75, max: 90 }
-notes: Needs warmer soil and a longer, hotter season than snap beans, and prefers sandier soil; in cool summers it yields poorly. Bush types mature first; pole types take longer and need support. Cook before eating, as raw beans can carry small amounts of toxic glucosides. Values from Minnesota, Colorado State, Penn State, and Maine extension guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+  directSow: { frost: last, weeksEarliest: 2, weeksLatest: 4 }
+daysToMaturity: { min: 65, max: 110 }
+varieties:
+  - id: lima-bean-fordhook-242
+    name: Fordhook 242
+    daysToMaturity: { min: 75, max: 75 }
+    notes: A vigorous bush lima (Arkansas).
+  - id: lima-bean-dixie-butterpea
+    name: Dixie Butterpea
+    daysToMaturity: { min: 76, max: 76 }
+    notes: A bush lima with small, round seeds that sets pods in hot, dry weather (Arkansas, Mississippi State).
+  - id: lima-bean-jackson-wonder
+    name: Jackson Wonder
+    daysToMaturity: { min: 65, max: 65 }
+    notes: A bush butter bean with buff seed mottled purple; tolerates heat and drought (Arkansas, Mississippi State).
+  - id: lima-bean-sieva
+    name: Sieva
+    daysToMaturity: { min: 77, max: 80 }
+    notes: A popular old pole lima with small, flat white seed, also sold as Carolina (Arkansas, Mississippi State).
+  - id: lima-bean-henderson-bush
+    name: Henderson Bush
+    notes: The most popular older bush variety, with small, flat beans (Mississippi State).
+  - id: lima-bean-florida-speckled-butter-bean
+    name: Florida Speckled Butter Bean
+    daysToMaturity: { min: 78, max: 78 }
+    notes: A pole lima that bears well in hot weather (Mississippi State).
+  - id: lima-bean-willowleaf
+    name: Willowleaf
+    daysToMaturity: { min: 90, max: 90 }
+    notes: A pole lima like Carolina, with narrow leaves (Mississippi State).
+notes: More sensitive to frost and cold soil than snap beans, so sow it a week or two after them, once the soil has held about 18 °C. The large seeds rot easily; do not soak them, and keep the soil from crusting. Cold, wet spells or hot, dry ones make flowers drop. Bush types mature 10 to 15 days ahead of pole types, which yield more. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: vt-426-402
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        feeding,
+        spacingCm,
+        minSoilTemperatureC,
+        soilPh,
+        daysToMaturity,
+        notes,
+      ]
+  - id: uaex-fsa6003
+    fields: [feeding, sowingDepthCm, soilPh, varieties, notes]
+  - id: ncsu-lima-bean
+    fields: [lifeCycle, sun, water]
+  - id: purdue-ho-175
+    fields: [sowingDepthCm, windows, notes]
+  - id: msstate-beans
+    fields: [minSoilTemperatureC, varieties]
+  - id: usu-planting-dates
+    fields: [windows]
+  - id: csu-vegetable-planting-guide
+    fields: [windows]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]

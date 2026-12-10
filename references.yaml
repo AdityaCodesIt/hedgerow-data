@@ -2159,3 +2159,101 @@
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/levisticum-officinale/
+- id: uaex-fsa6013
+  title: 'Home gardening series: okra (FSA6013)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6013.pdf
+- id: uaex-fsa6018
+  title: 'Home gardening series: sweet potatoes (FSA6018)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6018.pdf
+- id: uaex-fsa6093
+  title: 'Home gardening series: peanuts (FSA6093)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6093.pdf
+- id: uaex-fsa6003
+  title: 'Home gardening series: beans (FSA6003)'
+  publisher: University of Arkansas Cooperative Extension Service
+  authors: C. R. Andersen
+  kind: extension
+  url: https://www.uaex.uada.edu/publications/PDF/FSA-6003.pdf
+- id: usu-okra
+  title: Okra in the garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/okra-in-the-garden
+- id: usu-sweet-potatoes
+  title: How to grow sweet potatoes in your garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/sweet-potatoes-in-the-garden
+- id: usu-peanuts
+  title: Peanuts in the garden
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/peanuts-in-the-garden
+- id: ncsu-okra
+  title: Abelmoschus esculentus (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/abelmoschus-esculentus/
+- id: ncsu-sweetpotato
+  title: Ipomoea batatas (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/ipomoea-batatas/
+- id: ncsu-peanut
+  title: Arachis hypogaea (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/arachis-hypogaea/
+- id: ncsu-soybean
+  title: Glycine max (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/glycine-max/
+- id: ncsu-lima-bean
+  title: Phaseolus lunatus (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/phaseolus-lunatus/
+- id: vt-426-402
+  title: Beans (426-402)
+  publisher: Virginia Cooperative Extension
+  authors: D. Relf, A. McDaniel, E. Olsen
+  kind: extension
+  url: https://pubs.ext.vt.edu/426/426-402/426-402.html
+- id: purdue-ho-175
+  title: Growing beans in the home vegetable garden (HO-175)
+  publisher: Purdue University Extension
+  kind: extension
+  url: https://ag.purdue.edu/department/hla/extension/extension-publications-library/ext-pubs/ho-175-w.html
+- id: msstate-beans
+  title: Beans (Vegetable gardens)
+  publisher: Mississippi State University Extension
+  kind: extension
+  url: https://extension.msstate.edu/lawn-and-garden/vegetable-gardens/beans
+- id: wsu-pnw525
+  title: Edamame (PNW525)
+  publisher: Washington State University Extension
+  authors: C. A. Miles, J. O’Dea, C. H. Daniels
+  kind: extension
+  url: https://wpcdn.web.wsu.edu/extension/uploads/sites/25/pnw525.pdf
+- id: mu-edamame-soy
+  title: The soy of gardening includes edamame
+  publisher: University of Missouri Extension
+  authors: T. Higgins
+  kind: extension
+  url: https://extension.missouri.edu/news/the-soy-of-gardening-includes-edamame
+- id: mu-edamame-easy
+  title: Edamame, an easy crop to introduce to your vegetable garden
+  publisher: University of Missouri Extension
+  authors: C. Wohleber
+  kind: extension
+  url: https://extension.missouri.edu/news/edamame-an-easy-crop-to-introduce-to-your-vegetable-garden
