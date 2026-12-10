@@ -9,32 +9,132 @@ use: herb
 lifeCycle: annual
 frostTolerance: tender
 sun: full
-water: moderate
+water: high
 feeding: moderate
 spacingCm:
-  inRow: 25
-  betweenRows: 45
+  inRow: 30
+  betweenRows: 30
 sowingDepthCm: 0.6
-germinationDays: { min: 5, max: 10 }
-temperatureC: { min: 10, optimal: 24, max: 32 }
-minSoilTemperatureC: 18
+germinationDays: { min: 5, max: 14 }
+minSoilTemperatureC: 16
 soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
   initial: 0.6
   mid: 1.05
   end: 1.0
 windows:
-  indoorStart: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
-  directSow: { frost: last, weeksEarliest: 1, weeksLatest: 3 }
-  transplant: { frost: last, weeksEarliest: 1, weeksLatest: 3 }
-daysToMaturity: { min: 30, max: 60 }
+  indoorStart: { frost: last, weeksEarliest: -5, weeksLatest: -1 }
+  directSow: { frost: last, weeksEarliest: 1, weeksLatest: 4 }
+  transplant: { frost: last, weeksEarliest: 1, weeksLatest: 4 }
+daysToMaturity: { min: 60, max: 70 }
 varieties:
   - id: basil-genovese
     name: Genovese
+    notes: The classic large-leaved pesto basil; give it about 60 cm (Clemson).
   - id: basil-spicy-globe
     name: Spicy Globe
-    notes: A compact bush basil, one of the best for pots on a sunny windowsill.
-notes: Leaves are ready to pick a few weeks after planting out. Pinch off flower buds to keep it leafy. Blackens at the first frost and sulks below about 10 °C. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+    notes: A dwarf bush basil for pots and edging (Illinois, NC State).
+  - id: basil-napoletano
+    name: Napoletano
+    notes: A sweet basil with large, lettuce-like leaves (Illinois).
+  - id: basil-lettuce-leaf
+    name: Lettuce Leaf
+    notes: Very large leaves (Utah State).
+  - id: basil-genoa-green
+    name: Genoa Green
+    notes: A top leaf producer in Utah State trials.
+  - id: basil-medinette
+    name: Medinette
+    notes: A compact sweet basil with large leaves (Illinois).
+  - id: basil-romanesco
+    name: Romanesco
+    notes: Large leaves with a strong aroma (Illinois).
+  - id: basil-emily
+    name: Emily
+    notes: A compact Genovese type (Illinois).
+  - id: basil-dolly
+    name: Dolly
+    notes: A Genovese type with heavy yields of large leaves, and more cold-tolerant (Illinois).
+  - id: basil-green-globe
+    name: Green Globe
+    notes: A dense, tight bush basil (Illinois).
+  - id: basil-dark-opal
+    name: Dark Opal
+    notes: Dark purple leaves; an All-America Selections winner in 1962 (Clemson, NC State).
+  - id: basil-rubin
+    name: Rubin
+    notes: Like Dark Opal, but more evenly purple (Clemson, Illinois).
+  - id: basil-purple-ruffles
+    name: Purple Ruffles
+    notes: Ruffled dark purple leaves; ornamental and a low leaf producer (Clemson, Utah State).
+  - id: basil-cinnamon
+    name: Cinnamon
+    notes: Cinnamon scent, with purple stems and flowers (Illinois, NC State).
+  - id: basil-thai
+    name: Thai
+    notes: Licorice-like aroma (Illinois).
+  - id: basil-siam-queen
+    name: Siam Queen
+    notes: A Thai basil with a licorice flavor and purple flower spikes (Clemson, NC State).
+  - id: basil-queenette
+    name: Queenette
+    notes: A Thai basil resistant to downy mildew (NC State).
+  - id: basil-sweet-dani
+    name: Sweet Dani
+    notes: Lemon-scented and good dried (Clemson, NC State).
+  - id: basil-serata
+    name: Serata
+    notes: Large, ruffled green leaves and few flower spikes (Clemson).
+  - id: basil-green-ruffles
+    name: Green Ruffles
+    notes: Ruffled, quilted green leaves, much like Serata (Clemson).
+  - id: basil-newton
+    name: Newton
+    notes: An Italian type with some resistance to fusarium wilt (Clemson, NC State).
+  - id: basil-prospera
+    name: Prospera
+    notes: Strongly resistant to downy mildew and to fusarium wilt; the favorite in NC State garden trials (Clemson, NC State).
+  - id: basil-rutgers-obsession-dmr
+    name: Rutgers Obsession DMR
+    notes: Compact and resistant to downy mildew; rated best for taste in NC State garden trials.
+  - id: basil-rutgers-passion-dmr
+    name: Rutgers Passion DMR
+    notes: Resistant to downy mildew, with good vigor and branching (NC State).
+  - id: basil-rutgers-devotion-dmr
+    name: Rutgers Devotion DMR
+    notes: Resistant to downy mildew (NC State).
+notes: Start it indoors 4 to 6 weeks ahead, and plant out once days are warm and nights stay above about 10 °C; cold stunts it and blackens the leaves. Water it well. Pinch the stem tips for bushier plants, and pick off flower buds to keep the leaves flavorful. Too much feeding costs flavor. Basil downy mildew is the main disease, and some varieties resist it. Days to maturity are from seed to the first harvest. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: usu-basil
+    fields:
+      [sun, water, feeding, spacingCm, sowingDepthCm, germinationDays, windows, varieties, notes]
+  - id: clemson-hgic-1327
+    fields:
+      [
+        names,
+        habit,
+        use,
+        sun,
+        feeding,
+        sowingDepthCm,
+        germinationDays,
+        soilPh,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: umass-basil
+    fields: [germinationDays, soilPh, daysToMaturity, varieties]
+  - id: illinois-basil
+    fields:
+      [lifeCycle, frostTolerance, germinationDays, minSoilTemperatureC, windows, varieties, notes]
+  - id: ncsu-basil
+    fields: [sun, varieties, notes]
+  - id: umn-herbs
+    fields: [minSoilTemperatureC, soilPh]
+  - id: okstate-hla6037
+    fields: [water, spacingCm, windows]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]

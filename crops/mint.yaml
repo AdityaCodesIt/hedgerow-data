@@ -13,19 +13,32 @@ sun: full
 water: high
 feeding: light
 spacingCm:
-  inRow: 45
-  betweenRows: 60
-soilPh: { min: 6.0, max: 7.0 }
+  inRow: 20
+  betweenRows: 20
+soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
   initial: 0.5
   mid: 1.0
   end: 0.95
 windows:
-  transplant: { frost: last, weeksEarliest: -2, weeksLatest: 1 }
+  transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
 varieties:
   - id: mint-spearmint
     name: Spearmint
-notes: Spreads fast by underground runners; grow it in a container, or sink a barrier 25 to 30 cm deep around it. Usually planted from divisions or nursery plants, since it does not come true from seed. Tolerates part shade. Mulch it over cold winters, and replace the bed when plants turn woody after several years. Prone to mint rust and verticillium wilt. Values from New Hampshire and Virginia Tech guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, spearmint.
+    notes: The common garden form of the species, and one of the best-flavored mints (NC State).
+notes: Spreads fast by underground runners and by stems that root where they touch soil; grow it in a container above ground, as it can escape even sunken ones. Plant divisions or cuttings, since it does not come true from seed. Tolerates part shade and likes moist soil. Remove flower spikes for better-flavored leaves, and divide it every 3 to 4 years. Rust can infect it. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: ncsu-mint
+    fields: [habit, lifeCycle, hardinessZones, sun, water, varieties, notes]
+  - id: illinois-mint
+    fields: [names, use, frostTolerance, sun, notes]
+  - id: mu-g6470
+    fields: [water, notes]
+  - id: okstate-hla6037
+    fields: [spacingCm, windows]
+  - id: umn-herbs
+    fields: [feeding, soilPh]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]

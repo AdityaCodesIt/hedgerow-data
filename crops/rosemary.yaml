@@ -11,18 +11,44 @@ frostTolerance: half-hardy
 hardinessZones: { min: 8, max: 10 }
 sun: full
 water: low
-feeding: light
+feeding: moderate
 spacingCm:
   inRow: 60
   betweenRows: 60
-soilPh: { min: 6.5, max: 7.0 }
+soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
   initial: 0.3
   mid: 1.0
   end: 0.85
 windows:
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
-notes: An evergreen shrub, grown from cuttings because seed is slow and unreliable. Outside zones 8 to 10 grow it in a pot and bring it in before frost; a few varieties such as Arp take zone 7 with shelter. Wet soil and overwatering cause root rot. Values from Penn State, Illinois, and Texas A&M extension guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+varieties:
+  - id: rosemary-arp
+    name: Arp
+    notes: Gray-green leaves; one of the most cold-tolerant, perhaps to zone 6 (Illinois, Oklahoma State).
+  - id: rosemary-gorizia
+    name: Gorizia
+    notes: Tall and upright, with large leaves and light blue flowers (Illinois).
+  - id: rosemary-tuscan-blue
+    name: Tuscan Blue
+    notes: Upright, with a mild flavor (Illinois).
+  - id: rosemary-blue-rain
+    name: Blue Rain
+    notes: Trailing, with light blue flowers (Illinois).
+  - id: rosemary-huntington-carpet
+    name: Huntington Carpet
+    notes: A trailing form (Illinois).
+notes: An evergreen shrub, grown from cuttings because seed is slow and plants from it take years to be useful. Outside zones 8 to 10 grow it in a pot and bring it in before frost; indoors keep it cool and bright, raise the humidity, and keep the soil on the dry side. Overwatering is the most common cause of death. Regular feeding gives the best leaves. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: ncsu-rosemary
+    fields: [habit, lifeCycle, hardinessZones, sun, water, notes]
+  - id: illinois-rosemary
+    fields: [names, use, frostTolerance, hardinessZones, sun, feeding, varieties, notes]
+  - id: okstate-hla6037
+    fields: [spacingCm, windows, varieties]
+  - id: umn-herbs
+    fields: [soilPh]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]
