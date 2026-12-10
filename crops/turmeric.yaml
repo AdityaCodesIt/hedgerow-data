@@ -13,8 +13,9 @@ sun: part
 water: high
 feeding: heavy
 spacingCm:
-  inRow: 90
-  betweenRows: 90
+  inRow: 38
+  betweenRows: 38
+sowingDepthCm: 2.5
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.4
@@ -23,7 +24,17 @@ cropCoefficients:
 windows:
   indoorStart: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
-notes: Grown like ginger, from rhizome pieces sprouted indoors in warm, moist mix. Frost kills the tops, so outdoors it grows only between frosts and gives tender baby rhizomes; dig them before the first frost, or grow it in a pot and bring it in. NC State's zone 8 is too cold for it. Morning sun with afternoon shade, soil kept moist. Spacing is the plant's mature width. Values from NC State extension guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228.
+notes: Grown like ginger, from rhizome pieces sprouted indoors in warm, moist mix for 4 to 6 weeks. Frost kills the tops, so where it is not hardy it grows only between frosts; dig the rhizomes before the first frost, or grow it in a pot and bring it in. Morning sun with afternoon shade, in rich soil kept moist. A heavy feeder. NC State lists zones 8 to 11; frost kills the plant, so zone 9 is the minimum here. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: ncsu-turmeric
+    fields: [names, habit, use, lifeCycle, hardinessZones, sun, water, soilPh, notes]
+  - id: uf-turmeric
+    fields: [sun, spacingCm, sowingDepthCm]
+  - id: ncsu-caldwell-ginger-turmeric
+    fields: [frostTolerance, sun, soilPh, windows, notes]
+  - id: uky-ccd-cp-138
+    fields: [feeding, notes]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]

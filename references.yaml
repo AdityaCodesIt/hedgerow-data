@@ -2257,3 +2257,109 @@
   authors: C. Wohleber
   kind: extension
   url: https://extension.missouri.edu/news/edamame-an-easy-crop-to-introduce-to-your-vegetable-garden
+- id: sare-fava
+  title: Vegetable fava bean growing guide for western United States
+  publisher: Sustainable Agriculture Research and Education (SARE)
+  authors: K. Brasier, H. Zakeri
+  kind: extension
+  url: https://projects.sare.org/media/pdf/F/a/v/Fava-Bean-Growing-Guide.pdf
+- id: ncsu-fava
+  title: Vicia faba (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/vicia-faba/
+- id: umn-sunflower
+  title: Growing sunflowers
+  publisher: University of Minnesota Extension
+  authors: R. Trott
+  kind: extension
+  url: https://extension.umn.edu/flowers/sunflowers
+- id: uga-c1121
+  title: Growing sunflowers in the home garden (C1121)
+  publisher: University of Georgia Cooperative Extension
+  authors: B. Westerfield
+  year: 2022
+  kind: extension
+  url: https://fieldreport.caes.uga.edu/publications/C1121/growing-sunflowers-in-the-home-garden/
+- id: ncsu-sunflower
+  title: Helianthus annuus (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/helianthus-annuus/
+- id: usu-artichoke
+  title: Artichoke in the garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/artichoke-in-the-garden
+- id: cornell-artichoke
+  title: Globe artichokes growing guide
+  publisher: Cornell Cooperative Extension
+  kind: extension
+  url: https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide
+- id: az-artichoke
+  title: 'Backyard gardener #143: growing artichokes'
+  publisher: University of Arizona Cooperative Extension, Yavapai County
+  authors: J. Schalau
+  kind: extension
+  url: https://extension.arizona.edu/publication/growing-artichokes
+- id: umaine-2075
+  title: Growing globe artichokes in Maine (Bulletin 2075)
+  publisher: University of Maine Cooperative Extension
+  authors: M. Hutton, P. Ginakes
+  kind: extension
+  url: https://extension.umaine.edu/publications/2075e/
+- id: ncsu-cynara
+  title: Cynara cardunculus (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/cynara-cardunculus/
+- id: ncsu-ginger
+  title: Zingiber officinale (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/zingiber-officinale/
+- id: wisc-ginger
+  title: Ginger, Zingiber officinale
+  publisher: University of Wisconsin–Madison Division of Extension
+  authors: S. Mahr
+  kind: extension
+  url: https://hort.extension.wisc.edu/articles/ginger-zingiber-officinale/
+- id: illinois-ginger
+  title: How to grow tropical ginger for at-home spice
+  publisher: University of Illinois Extension
+  authors: B. Haag
+  year: 2023
+  kind: extension
+  url: https://extension.illinois.edu/news-releases/how-grow-tropical-ginger-home-spice
+- id: tamu-ginger
+  title: Ginger
+  publisher: Texas A&M AgriLife Extension
+  authors: J. Masabni, S. King
+  kind: extension
+  url: https://agrilifeextension.tamu.edu/library/gardening/ginger/
+- id: ncsu-caldwell-ginger-turmeric
+  title: 'Ginger and turmeric: tropical superfoods for the garden'
+  publisher: NC State Extension, Caldwell County Center
+  authors: E. Snyder
+  year: 2018
+  kind: extension
+  url: https://caldwell.ces.ncsu.edu/news/ginger-and-turmeric-tropical-superfoods-for-the-garden/
+- id: uky-ccd-cp-138
+  title: Ginger and turmeric (CCD-CP-138)
+  publisher: University of Kentucky Center for Crop Diversification
+  authors: M. Ernst, K. Durbin
+  year: 2019
+  kind: extension
+  url: https://ccd.uky.edu/sites/default/files/2024-11/ccd-cp-138_ginger-and-turmeric_0.pdf
+- id: ncsu-turmeric
+  title: Curcuma longa (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/curcuma-longa/
+- id: uf-turmeric
+  title: Turmeric
+  publisher: UF/IFAS Gardening Solutions
+  kind: extension
+  url: https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/turmeric/
