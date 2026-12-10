@@ -8,24 +8,49 @@ habit: herbaceous
 use: vegetable
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 3, max: 10 }
+hardinessZones: { min: 3, max: 8 }
 sun: full
 water: moderate
 feeding: moderate
 spacingCm:
-  inRow: 12
-  betweenRows: 38
-sowingDepthCm: 0.3
-germinationDays: { min: 7, max: 21 }
-soilPh: { min: 6.0, max: 6.4 }
+  inRow: 30
+  betweenRows: 45
+sowingDepthCm: 0
+minSoilTemperatureC: 5
+soilPh: { min: 5.2, max: 8.0 }
 cropCoefficients:
   initial: 0.4
   mid: 0.9
   end: 0.85
 windows:
-  directSow: { frost: last, weeksEarliest: 0, weeksLatest: 4 }
-  fallSow: { frost: first, weeksEarliest: -6, weeksLatest: -6 }
-notes: Cultivated kinds grown for greens, picked young before the plant flowers; covering plants for a week first makes leaves paler and less bitter. Seed needs light, so barely cover it. Sow every week or two for a steady supply, and cut flowers before they seed. Values from SARE's Northeast crop production manual (soil pH from Cornell's nutrient guidelines); sowing times, spacing, and zones from a seed-company guide (Johnny's Seeds). Crop coefficients are endive's, a relative (Pereira et al. 2024).
+  directSow: { frost: last, weeksEarliest: 1, weeksLatest: 6 }
+  transplant: { frost: last, weeksEarliest: 1, weeksLatest: 6 }
+notes: Grown for greens and roots. Seed needs light to germinate, so sow it on the surface; a week of cold, moist stratification raises germination to about 90 percent. Sow or transplant in mid to late spring (Kansas). Young leaves are best raw, older ones cooked; dig roots in fall or early spring. Growth is poor below pH 5.2. Zones run from zone 3 (Kansas) to zone 8 (North Carolina). Crop coefficients are endive's, a relative (Pereira et al. 2024).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: ksu-mf2613
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        hardinessZones,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        windows,
+        notes,
+      ]
+  - id: ncsu-dandelion
+    fields: [lifeCycle, hardinessZones, sun, notes]
+  - id: sare-weeds-dandelion
+    fields: [sowingDepthCm, minSoilTemperatureC, soilPh, notes]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]

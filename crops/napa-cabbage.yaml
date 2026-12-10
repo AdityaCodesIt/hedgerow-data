@@ -12,20 +12,65 @@ sun: full
 water: moderate
 feeding: moderate
 spacingCm:
-  inRow: 30
+  inRow: 45
   betweenRows: 60
 sowingDepthCm: 1
-germinationDays: { min: 4, max: 10 }
+temperatureC: { min: 7, optimal: 18, max: 24 }
+minSoilTemperatureC: 10
 soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
   initial: 0.7
   mid: 1.0
   end: 1.0
 windows:
-  directSow: { frost: last, weeksEarliest: -4, weeksLatest: 2 }
-  fallSow: { frost: first, weeksEarliest: -16, weeksLatest: -10 }
-daysToMaturity: { min: 70, max: 90 }
-notes: Chinese cabbage with tall, tight heads. A late frost or a week of nights below about 10 °C makes spring plants bolt, and heat as heads form loosens them, so a crop sown in midsummer to head in cool fall weather is the more reliable one. Values from Minnesota, Maryland, Penn State, and Washington State extension guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+  fallSow: { frost: first, weeksEarliest: -13, weeksLatest: -8 }
+daysToMaturity: { min: 60, max: 70 }
+varieties:
+  - id: napa-cabbage-china-express
+    name: China Express
+    notes: An early, slow-bolting napa hybrid for spring planting (Mississippi State); Texas A&M lists it too.
+  - id: napa-cabbage-china-pride
+    name: China Pride
+    notes: A napa hybrid with large heads, best for fall; tolerates downy mildew, soft rot, and tip burn (Clemson, Mississippi State).
+  - id: napa-cabbage-blues
+    name: Blues
+    notes: An early, slow-bolting barrel-shaped napa, a good choice for fall planting (Missouri).
+  - id: napa-cabbage-china-gold
+    name: China Gold
+    notes: An early, slow-bolting barrel-shaped napa, a good choice for fall planting (Missouri).
+notes: A late frost or a week of nights below about 10 °C makes spring plants bolt, so the reliable crop is sown in midsummer to head in cool fall weather. Sow from about two months before a hard freeze (Minnesota) to late summer (Missouri); mature heads take light frost but not hard freezes. Keep moisture steady. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: umn-chinese-cabbage-bok-choy
+    fields:
+      [
+        names,
+        habit,
+        use,
+        frostTolerance,
+        water,
+        spacingCm,
+        sowingDepthCm,
+        soilPh,
+        windows,
+        daysToMaturity,
+        notes,
+      ]
+  - id: ncsu-napa
+    fields: [lifeCycle, sun]
+  - id: tamu-chinese-cabbage
+    fields:
+      [frostTolerance, water, feeding, spacingCm, sowingDepthCm, minSoilTemperatureC, varieties]
+  - id: clemson-hgic-1306
+    fields: [spacingCm, varieties]
+  - id: mu-chinese-cabbage-sow
+    fields: [frostTolerance, windows, daysToMaturity, varieties, notes]
+  - id: msstate-chinese-cabbage
+    fields: [varieties]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]
