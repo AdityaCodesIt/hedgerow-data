@@ -653,8 +653,8 @@ function citableFields(schema) {
 }
 
 /**
- * Every crop cites its taxonomy. A crop that cites any other value cites every
- * value field it has, and no field it lacks.
+ * Every crop cites its taxonomy, and lists each reference once. A crop that
+ * cites any other value cites every value field it has, and no field it lacks.
  * ponytail: crops not yet cited (#78) are checked only for taxonomy and are
  * listed by the report; once #78 is done, drop citesValues and check them all.
  */
@@ -663,6 +663,9 @@ function checkCited(at, crop, citable) {
   const errors = [];
   const uncited = TAXONOMY.filter((f) => !cited.includes(f));
   if (uncited.length) errors.push(`${at}: no reference cites ${uncited.join(', ')}`);
+  const ids = crop.references.map((r) => r.id);
+  const twice = [...new Set(ids.filter((id, i) => ids.indexOf(id) !== i))];
+  if (twice.length) errors.push(`${at}: references list ${twice.join(', ')} more than once`);
   if (!citesValues(crop)) return errors;
   const missing = citable.filter(
     (f) => crop[f] !== undefined && !TAXONOMY.includes(f) && !cited.includes(f),

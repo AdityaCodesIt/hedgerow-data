@@ -42,8 +42,6 @@ notes: A late frost or a week of nights below about 10 °C makes spring plants b
 references:
   - id: wikidata
     fields: [scientificName, family]
-  - id: wikidata
-    fields: [scientificName, family]
   - id: umn-chinese-cabbage-bok-choy
     fields:
       [

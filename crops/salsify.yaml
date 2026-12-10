@@ -36,8 +36,6 @@ notes: A long, slender root with an oyster-like flavor, grown much like parsnip.
 references:
   - id: wikidata
     fields: [scientificName, family]
-  - id: wikidata
-    fields: [scientificName, family]
   - id: uaex-fsa6094
     fields:
       [

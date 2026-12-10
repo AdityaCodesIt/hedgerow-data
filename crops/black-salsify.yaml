@@ -32,8 +32,6 @@ notes: Scorzonera, a long black-skinned root grown like salsify but hardier, wit
 references:
   - id: wikidata
     fields: [scientificName, family]
-  - id: wikidata
-    fields: [scientificName, family]
   - id: usu-black-salsify
     fields:
       [

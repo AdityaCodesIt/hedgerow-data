@@ -68,8 +68,6 @@ notes: A hot-weather crop that yields best when temperatures stay above about 18
 references:
   - id: wikidata
     fields: [scientificName, family]
-  - id: wikidata
-    fields: [scientificName, family]
   - id: uaex-fsa6013
     fields:
       [

@@ -29,8 +29,6 @@ notes: Vegetable soybean, picked when the pods are plump and still green; the pi
 references:
   - id: wikidata
     fields: [scientificName, family]
-  - id: wikidata
-    fields: [scientificName, family]
   - id: ncsu-soybean
     fields: [names, habit, use, lifeCycle, sun, water, feeding, notes]
   - id: vt-426-402

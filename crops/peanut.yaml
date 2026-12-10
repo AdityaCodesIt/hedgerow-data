@@ -61,8 +61,6 @@ notes: Needs at least 110 to 120 frost-free days; the quick Valencia types suit 
 references:
   - id: wikidata
     fields: [scientificName, family]
-  - id: wikidata
-    fields: [scientificName, family]
   - id: uaex-fsa6093
     fields:
       [
