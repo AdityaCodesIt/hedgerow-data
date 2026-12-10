@@ -130,6 +130,10 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - arugula: 15 cm apart each way, germination in 2 to 5 days, soil from 4 °C, an air temperature range, soil pH 6.0 to 7.0, sowing 4 to 2 weeks before the last frost, fall sowings 13 to 4 weeks before the first, and 21 to 50 days to harvest. Roquette, Rocket, Rocket Wild Roma, and Red Dragon are added;
   - endive: an annual, hardy, an air temperature range, soil pH 5.5 to 7.0, sowing 3 to 1 weeks before the last frost, a fall sowing about 13 weeks before the first, and 85 to 98 days to harvest. Green Curled, Salad King, and Broad Leaved Batavian are added and Full Heart Batavian gains its days. Its germination days are removed, as no source gives them;
   - radicchio: a biennial, an air temperature range, an indoor start 7 to 4 weeks before the last frost, a fall sowing 9 to 7 weeks before the first frost, and 60 to 92 days to harvest. Indigo, Rossa di Verona, Giulio, and Firebird are added and Rossa di Treviso gains its days. Its germination days are removed, as no source gives them.
+- Napa cabbage, watercress, and dandelion cite a reference for every value (#78). Checking them corrected:
+  - napa cabbage: 45 cm apart, soil from 10 °C, an air temperature range, a fall sowing 13 to 8 weeks before the first frost, and 60 to 70 days to harvest. Its spring sowing is removed, as spring plants bolt, and so are its germination days, as no source gives them. China Express, China Pride, Blues, and China Gold are added;
+  - watercress: a perennial for zones 6 to 9, germination in about 5 days, and soil from 10 °C;
+  - dandelion: zones 3 to 8, 30 cm apart in rows 45 cm apart, sown on the surface, soil from 5 °C, soil pH 5.2 to 8.0, and sowing or transplanting 1 to 6 weeks after the last frost. Its fall sowing and germination days came from a seed catalog and are removed.
 
 ### Documentation
 
