@@ -10,33 +10,35 @@ lifeCycle: biennial
 frostTolerance: hardy
 sun: full
 water: moderate
-feeding: light
+feeding: moderate
 spacingCm:
-  inRow: 20
-  betweenRows: 40
+  inRow: 15
+  betweenRows: 45
 sowingDepthCm: 0.6
-germinationDays: { min: 14, max: 28 }
-temperatureC: { min: 4, optimal: 18, max: 27 }
-minSoilTemperatureC: 10
-soilPh: { min: 6.0, max: 7.0 }
+germinationDays: { min: 14, max: 35 }
+temperatureC: { min: 7, optimal: 18, max: 24 }
+soilPh: { min: 5.8, max: 7.2 }
 cropCoefficients:
   initial: 0.6
   mid: 1.0
   end: 0.9
 windows:
-  indoorStart: { frost: last, weeksEarliest: -10, weeksLatest: -8 }
+  indoorStart: { frost: last, weeksEarliest: -10, weeksLatest: -6 }
   directSow: { frost: last, weeksEarliest: -3, weeksLatest: 0 }
-  transplant: { frost: last, weeksEarliest: -2, weeksLatest: 1 }
+  transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
 daysToMaturity: { min: 60, max: 90 }
 varieties:
   - id: parsley-giant-of-italy
     name: Giant of Italy
+    daysToMaturity: { min: 75, max: 75 }
+    notes: A flat-leaved type with huge, dark green leaves on strong stems (Arkansas).
   - id: parsley-deep-green
     name: Deep Green
     notes: A winter variety for west of the Cascades, from Oregon State's list. Curly.
   - id: parsley-forest-green
     name: Forest Green
-    notes: A winter variety for west of the Cascades, from Oregon State's list. Curly.
+    daysToMaturity: { min: 75, max: 75 }
+    notes: A winter variety for west of the Cascades, from Oregon State's list. Curly. Arkansas says it holds its color and is very productive.
   - id: parsley-moss-curled
     name: Moss Curled
     notes: A winter variety for west of the Cascades, from Oregon State's list. Curly.
@@ -45,8 +47,67 @@ varieties:
     notes: A winter variety for west of the Cascades, from Oregon State's list. Flat-leaved.
   - id: parsley-plain-italian-dark-green
     name: Plain Italian Dark Green
-    notes: A winter variety for west of the Cascades, from Oregon State's list. Flat-leaved.
-notes: Very slow to germinate; soaking seed overnight helps. Grows in part shade. It flowers and turns bitter in its second year, so most gardeners sow it fresh each year. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+    notes: A winter variety for west of the Cascades, from Oregon State's list. Flat-leaved. Illinois calls it the standard flat-leaved variety for flavoring.
+  - id: parsley-extra-curled-dwarf
+    name: Extra Curled Dwarf
+    daysToMaturity: { min: 60, max: 60 }
+    notes: Dark green, deeply cut, curled leaves (Arkansas).
+  - id: parsley-green-river
+    name: Green River
+    daysToMaturity: { min: 75, max: 75 }
+    notes: Double-curled leaves that stay curly in heat (Arkansas).
+  - id: parsley-dark-green-italian
+    name: Dark Green Italian
+    daysToMaturity: { min: 75, max: 75 }
+    notes: A strong-tasting flat-leaved type with stiff, upright stems (Arkansas).
+  - id: parsley-hamburg
+    name: Hamburg
+    daysToMaturity: { min: 85, max: 85 }
+    notes: A root parsley, grown for its smooth white roots; slow to germinate (Arkansas).
+  - id: parsley-banquet
+    name: Banquet
+    notes: Illinois calls it the standard finely curled parsley.
+  - id: parsley-argon
+    name: Argon
+    notes: An improved flat-leaved type with upright growth (Illinois).
+notes: Slow and erratic to germinate; soak seed overnight and keep it moist. Move seedlings gently, as the taproot resents disturbance. It takes light shade and light frost. In its second year it flowers and the leaves turn tough and bitter, so most gardeners sow it fresh each year. Long spells above about 32 °C slow or kill it. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: uaex-fsa6091
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        soilPh,
+        daysToMaturity,
+        varieties,
+        notes,
+      ]
+  - id: umn-parsley
+    fields: [lifeCycle, sun, water, germinationDays, windows, notes]
+  - id: wisc-parsley
+    fields: [frostTolerance, feeding, windows, notes]
+  - id: ncsu-parsley
+    fields: [lifeCycle, sun, windows]
+  - id: illinois-parsley
+    fields: [frostTolerance, varieties, notes]
+  - id: usu-planting-dates
+    fields: [windows]
+  - id: csu-vegetable-planting-guide
+    fields: [windows]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]
+  - id: osu-pnw548
+    fields: [varieties]

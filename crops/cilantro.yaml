@@ -12,24 +12,77 @@ sun: full
 water: moderate
 feeding: light
 spacingCm:
-  inRow: 15
-  betweenRows: 30
-sowingDepthCm: 1
-germinationDays: { min: 7, max: 14 }
+  inRow: 5
+  betweenRows: 38
+sowingDepthCm: 1.3
+germinationDays: { min: 21, max: 21 }
 temperatureC: { min: 7, optimal: 18, max: 24 }
-minSoilTemperatureC: 10
-soilPh: { min: 6.0, max: 7.0 }
+minSoilTemperatureC: 13
+soilPh: { min: 6.0, max: 6.4 }
 cropCoefficients:
   initial: 0.6
   mid: 1.1
   end: 1.05
 windows:
-  directSow: { frost: last, weeksEarliest: -2, weeksLatest: 2 }
-daysToMaturity: { min: 45, max: 70 }
+  indoorStart: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
+  directSow: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
+  transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
 varieties:
   - id: cilantro-santo
     name: Santo
-notes: Bolts quickly in heat, so sow small batches every few weeks in spring and again in fall. The seeds are coriander. Does not like being transplanted. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+    notes: Slow to bolt, dark, and well flavored (Illinois).
+  - id: cilantro-leisure
+    name: Leisure
+    daysToMaturity: { min: 28, max: 40 }
+    notes: High yielding, heat tolerant, and slow to bolt (Illinois); Utah State recommends it for leaves.
+  - id: cilantro-slow-bolting
+    name: Slow Bolting
+    notes: Utah State recommends it for leaves.
+  - id: cilantro-costa-rica
+    name: Costa Rica
+    notes: Utah State recommends it.
+  - id: cilantro-california-long-standing
+    name: California Long Standing
+    notes: Utah State recommends it.
+  - id: cilantro-lemon
+    name: Lemon
+    notes: Utah State recommends it.
+  - id: cilantro-delfino
+    name: Delfino
+    notes: Utah State recommends it.
+  - id: cilantro-moroccan
+    name: Moroccan
+    notes: Utah State recommends it.
+notes: A cool-season herb that bolts in heat, above about 29 °C, so sow small batches every three to four weeks from spring to late summer, or in fall where winters are mild. Its taproot resents transplanting. Water it while it establishes, then sparingly; too much water or nitrogen weakens the flavor. The seeds are coriander. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: usu-cilantro
+    fields:
+      [
+        names,
+        habit,
+        use,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        germinationDays,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: illinois-cilantro
+    fields: [sun, windows, varieties, notes]
+  - id: ncsu-cilantro
+    fields: [lifeCycle, sun]
+  - id: sare-cilantro
+    fields: [water, minSoilTemperatureC, soilPh, notes]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]
