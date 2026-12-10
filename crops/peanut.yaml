@@ -16,15 +16,71 @@ spacingCm:
   betweenRows: 60
 sowingDepthCm: 4
 minSoilTemperatureC: 18
-soilPh: { min: 5.0, max: 6.0 }
+soilPh: { min: 5.7, max: 7.0 }
 cropCoefficients:
   initial: 0.4
   mid: 1.15
   end: 0.6
 windows:
-  directSow: { frost: last, weeksEarliest: 0, weeksLatest: 3 }
-daysToMaturity: { min: 110, max: 130 }
-notes: Needs a frost-free season of at least 110 to 130 days. After flowering the pegs push into the soil, so hill soil around plants once they are about 30 cm tall and keep it loose and evenly moist. Dig before frost and dry the plants for a week or two before picking the pods. Values from Utah State and Penn State extension guides; crop coefficients from FAO-56 Table 12 (groundnut).
+  directSow: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
+daysToMaturity: { min: 95, max: 150 }
+varieties:
+  - id: peanut-spanish
+    name: Spanish
+    daysToMaturity: { min: 110, max: 110 }
+    notes: Small kernels, two or three to a pod, on compact, upright plants (Arkansas).
+  - id: peanut-early-spanish
+    name: Early Spanish
+    daysToMaturity: { min: 105, max: 105 }
+    notes: Small kernels on upright, heavy-yielding plants (Arkansas).
+  - id: peanut-improved-spanish
+    name: Improved Spanish
+    daysToMaturity: { min: 115, max: 115 }
+    notes: An early bunch type with larger kernels (Arkansas).
+  - id: peanut-improved-virginia
+    name: Improved Virginia
+    daysToMaturity: { min: 135, max: 135 }
+    notes: Large pods with one or two kernels, on 45 cm bushes (Arkansas).
+  - id: peanut-virginia-jumbo
+    name: Virginia Jumbo
+    daysToMaturity: { min: 135, max: 135 }
+    notes: A runner type with large kernels and spreading vines (Arkansas).
+  - id: peanut-valencia-tennessee-red
+    name: Valencia Tennessee Red
+    daysToMaturity: { min: 110, max: 110 }
+    notes: Long pods with two to five kernels; easy to grow (Arkansas).
+  - id: peanut-carolina-black
+    name: Carolina Black
+    daysToMaturity: { min: 110, max: 110 }
+    notes: A rare sweet heirloom with black-skinned kernels (Arkansas).
+  - id: peanut-jumbo
+    name: Jumbo
+    daysToMaturity: { min: 135, max: 135 }
+    notes: Large pods that shell easily; also sold as Mammoth Jumbo (Arkansas).
+notes: Needs at least 110 to 120 frost-free days; the quick Valencia types suit short seasons best. Inoculated seed fixes its own nitrogen, and calcium in the topsoil helps the pods fill. After flowering the pegs push into the soil, so hill plants once they are about 30 cm tall, mulch, and keep the soil loose and evenly moist. Dig when the leaves yellow or after the first frost, and dry the plants for a week or two before picking the pods. Crop coefficients from FAO-56 Table 12 (groundnut).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: uaex-fsa6093
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        feeding,
+        soilPh,
+        daysToMaturity,
+        varieties,
+        notes,
+      ]
+  - id: usu-peanuts
+    fields: [water, feeding, spacingCm, sowingDepthCm, minSoilTemperatureC, windows, notes]
+  - id: ncsu-peanut
+    fields: [lifeCycle, frostTolerance, sun, daysToMaturity]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

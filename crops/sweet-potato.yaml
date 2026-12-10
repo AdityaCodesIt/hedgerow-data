@@ -14,23 +14,81 @@ feeding: light
 spacingCm:
   inRow: 30
   betweenRows: 90
-temperatureC: { min: 18, optimal: 27, max: 35 }
-minSoilTemperatureC: 18
-soilPh: { min: 5.5, max: 6.5 }
+temperatureC: { min: 18, optimal: 29, max: 35 }
+minSoilTemperatureC: 16
+soilPh: { min: 5.7, max: 6.7 }
 cropCoefficients:
   initial: 0.5
   mid: 1.1
   end: 0.6
   stageDays: { initial: 20, development: 30, mid: 60, late: 40 }
 windows:
-  indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
-  transplant: { frost: last, weeksEarliest: 2, weeksLatest: 4 }
-daysToMaturity: { min: 90, max: 120 }
+  indoorStart: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
+  transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
+daysToMaturity: { min: 90, max: 150 }
 varieties:
   - id: sweet-potato-beauregard
     name: Beauregard
-    daysToMaturity: { min: 90, max: 100 }
-notes: Grown from slips (rooted sprouts) rather than seed; indoor start here means sprouting slips from a stored root. Needs warm soil and a long season. Too much nitrogen gives leaves instead of roots. Cure the roots somewhere warm for a week or two before storing. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
+    daysToMaturity: { min: 90, max: 90 }
+    notes: High yielding with deep orange flesh, and stores well (Arkansas).
+  - id: sweet-potato-vardaman
+    name: Vardaman
+    daysToMaturity: { min: 95, max: 95 }
+    notes: Arkansas lists it.
+  - id: sweet-potato-jewel
+    name: Jewel
+    daysToMaturity: { min: 105, max: 105 }
+    notes: Arkansas lists it.
+  - id: sweet-potato-porto-rico
+    name: Porto Rico
+    daysToMaturity: { min: 110, max: 110 }
+    notes: Arkansas lists it.
+  - id: sweet-potato-covington
+    name: Covington
+    daysToMaturity: { min: 100, max: 100 }
+    notes: Arkansas lists it.
+  - id: sweet-potato-georgia-jet
+    name: Georgia Jet
+    daysToMaturity: { min: 90, max: 90 }
+    notes: Arkansas lists it.
+  - id: sweet-potato-nancy-hall
+    name: Nancy Hall
+    daysToMaturity: { min: 110, max: 110 }
+    notes: Arkansas lists it.
+  - id: sweet-potato-centennial
+    name: Centennial
+    daysToMaturity: { min: 95, max: 95 }
+    notes: An old orange-fleshed variety (Arkansas); Utah State says it tolerates clay.
+notes: Grown from slips, the rooted sprouts of a stored root; indoor start here means sprouting them, which takes about six weeks in sand kept at 21 to 27 °C. It cannot take frost, and cool spells below about 13 °C set it back. Plant early, as early planting does most for yield. Water well while vines grow, then ease off, as late heavy watering splits roots. Cure the roots for a week or two at about 27 °C before storing. Crop coefficients from FAO-56, updated by Pereira et al. (2021).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: uaex-fsa6018
+    fields:
+      [
+        names,
+        habit,
+        use,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        minSoilTemperatureC,
+        soilPh,
+        daysToMaturity,
+        varieties,
+        notes,
+      ]
+  - id: usu-sweet-potatoes
+    fields: [sun, water, feeding, spacingCm, windows, daysToMaturity, varieties, notes]
+  - id: ncsu-sweetpotato
+    fields: [lifeCycle, habit, sun]
+  - id: uc-vegetable-characteristics
+    fields: [temperatureC]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
+  - id: pereira-2021
+    fields: [cropCoefficients, notes]

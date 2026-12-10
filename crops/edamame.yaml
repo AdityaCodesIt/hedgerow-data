@@ -13,18 +13,33 @@ water: moderate
 feeding: light
 spacingCm:
   inRow: 10
-  betweenRows: 40
+  betweenRows: 75
 sowingDepthCm: 2.5
+germinationDays: { min: 7, max: 14 }
 minSoilTemperatureC: 16
-soilPh: { min: 5.8, max: 6.8 }
+soilPh: { min: 6.0, max: 6.5 }
 cropCoefficients:
   initial: 0.5
   mid: 1.05
   end: 0.9
 windows:
-  directSow: { frost: last, weeksEarliest: 3, weeksLatest: 7 }
+  directSow: { frost: last, weeksEarliest: 2, weeksLatest: 4 }
 daysToMaturity: { min: 70, max: 90 }
-notes: Vegetable soybean, picked while the pods are plump and still green. Bushes stand 35 to 60 cm and need no support. Plants flower as days shorten, so sowing one variety again later does not spread the harvest; sow early and late varieties together instead. Values from Utah State and Penn State extension guides. Crop coefficients are FAO-56's green bean values, as both are picked green.
+notes: Vegetable soybean, picked when the pods are plump and still green; the picking window lasts only four to six days. Inoculate the seed with soybean inoculant, as bean and pea inoculants do not work. Plants flower as nights lengthen, so a variety sown again later does not spread the harvest. Early varieties listed at 70 to 90 days can take 100 to 120 in cool Pacific Northwest summers. Crop coefficients are FAO-56's green bean values, as both are picked green.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wikidata
+    fields: [scientificName, family]
+  - id: ncsu-soybean
+    fields: [names, habit, use, lifeCycle, sun, water, feeding, notes]
+  - id: vt-426-402
+    fields: [frostTolerance]
+  - id: mu-edamame-soy
+    fields: [spacingCm, sowingDepthCm, minSoilTemperatureC, windows, notes]
+  - id: mu-edamame-easy
+    fields: [spacingCm, windows, notes]
+  - id: wsu-pnw525
+    fields: [feeding, spacingCm, germinationDays, soilPh, daysToMaturity, notes]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
