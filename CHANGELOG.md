@@ -154,6 +154,13 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - globe artichoke: Imperial Star, Imperial Star Purple, Colorado Star, Green Globe, Green Globe Improved, Tavor, Wonder, Romanesco, and Violetto are added;
   - ginger: planting 2.5 cm deep. Its minimum soil temperature is removed, as no source gives it;
   - turmeric: 38 cm apart in rows 38 cm apart, planting 2.5 cm deep.
+- Basil, oregano, thyme, sage, rosemary, and mint cite a reference for every value (#78). Checking them corrected:
+  - basil: high water, 30 cm apart each way, germination in 5 to 14 days, soil from 16 °C, an indoor start 5 to 1 weeks before the last frost, sowing or planting out 1 to 4 weeks after it, and 60 to 70 days from seed to first harvest. Its air temperature range is removed, as no source gives it. Twenty-three varieties are added;
+  - oregano: zones 4 to 8, 20 cm apart each way, seed pressed onto the surface, soil from 16 °C, and soil pH 6.0 to 7.5. Its germination days, air temperature range, and days to harvest are removed, as no source gives them;
+  - thyme: 30 cm apart each way and soil from 10 °C. Its sowing depth, germination days, air temperature range, and days to harvest are removed, as no source gives them. French and English are added;
+  - sage: 45 cm apart in rows 60 cm apart and soil pH 6.0 to 7.5. Eight Wisconsin varieties are added;
+  - rosemary: moderate feeding and soil pH 6.0 to 7.5. Arp, Gorizia, Tuscan Blue, Blue Rain, and Huntington Carpet are added;
+  - mint: 20 cm apart each way, soil pH 6.0 to 7.5, and planting out in the 2 weeks after the last frost.
 - A crop that lists the same reference twice now fails validation; twenty crops listed Wikidata twice and now list it once.
 
 ### Documentation
