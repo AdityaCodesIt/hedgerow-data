@@ -23,7 +23,63 @@ cropCoefficients:
 windows:
   indoorStart: { frost: last, weeksEarliest: -12, weeksLatest: -8 }
   transplant: { frost: last, weeksEarliest: -4, weeksLatest: 0 }
-notes: Grown for its flower buds; cut them full-size, before the bracts open. Plants need about ten days below 10 °C to send up flower stalks, so set them out while spring is still cool. A perennial from zone 6 if cut back and mulched deeply over winter; in colder places store the roots indoors or grow it as an annual. Shallow roots, so keep the soil moist. Values from Cornell, Utah State, and Arizona guides; Cornell gives the zone 6 limit. Crop coefficients from FAO-56 and Pereira et al. (2021).
+varieties:
+  - id: artichoke-imperial-star
+    name: Imperial Star
+    notes: Bred for growing as an annual; vigorous and high-yielding, with fairly spiny bracts (Maine). Adapts to many climates (Arizona, Utah State).
+  - id: artichoke-imperial-star-purple
+    name: Imperial Star Purple
+    notes: Lower-yielding than Imperial Star, with a faint purple tint (Maine).
+  - id: artichoke-colorado-star
+    name: Colorado Star
+    notes: Purple-tinted spiny bracts and a low chill need, so it vernalizes quickly; fair yield (Maine).
+  - id: artichoke-green-globe
+    name: Green Globe
+    notes: The standard California variety, best kept for several years (Utah State); may not suit Arizona summer heat.
+  - id: artichoke-green-globe-improved
+    name: Green Globe Improved
+    notes: An older standard, spiny, with excellent but variable yields (Maine).
+  - id: artichoke-tavor
+    name: Tavor
+    notes: Uniform, round, nearly spineless buds and yields like Green Globe Improved, but it loses its chilling easily (Maine).
+  - id: artichoke-wonder
+    name: Wonder
+    notes: A hybrid with smaller, elongated buds; loses its chilling easily, so chill seedlings well (Maine).
+  - id: artichoke-romanesco
+    name: Romanesco
+    notes: An heirloom with small buds, sometimes rosy-tipped in cool weather (Maine).
+  - id: artichoke-violetto
+    name: Violetto
+    notes: Deep purple, very spiny bracts; needs more chilling and yields less (Maine).
+notes: Grown for its flower buds; cut them full-size, before the bracts open. Plants need about three weeks below 10 °C to send up flower stalks, so set them out while spring is still cool or chill the seedlings; heat over about 27 °C undoes it. A perennial from zone 6 if cut back and mulched deeply over winter; elsewhere grow an annual variety. Keep the soil moist, about 2.5 to 5 cm of water a week. Crop coefficients from FAO-56 and Pereira et al. (2021).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: cornell-artichoke
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        hardinessZones,
+        water,
+        feeding,
+        spacingCm,
+        soilPh,
+        windows,
+        notes,
+      ]
+  - id: usu-artichoke
+    fields: [sun, water, feeding, spacingCm, windows, varieties, notes]
+  - id: az-artichoke
+    fields: [sun, spacingCm, windows, varieties, notes]
+  - id: umaine-2075
+    fields: [frostTolerance, water, windows, varieties, notes]
+  - id: ncsu-cynara
+    fields: [lifeCycle, hardinessZones, sun]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
+  - id: pereira-2021
+    fields: [cropCoefficients, notes]

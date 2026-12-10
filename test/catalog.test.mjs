@@ -173,6 +173,13 @@ test('every crop cites its scientific name and family', () => {
   );
 });
 
+test('a crop lists each reference once', () => {
+  const data = clone(load());
+  const tomato = tomatoOf(data).crop;
+  tomato.references = [...tomato.references, tomato.references[0]];
+  assert.match(validate(data).join('\n'), /tomato.yaml: references list wikidata more than once/);
+});
+
 test('a crop that cites references must cite every value field it has (#78)', () => {
   const data = clone(load());
   const tomato = tomatoOf(data).crop;

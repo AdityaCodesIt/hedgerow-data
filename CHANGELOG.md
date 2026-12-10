@@ -148,6 +148,13 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - peanut: soil pH 5.7 to 7.0, sowing in the 2 weeks after the last frost, and 95 to 150 days to harvest. Eight Arkansas varieties are added;
   - edamame: rows 75 cm apart, germination in 7 to 14 days, soil pH 6.0 to 6.5, and sowing 2 to 4 weeks after the last frost;
   - lima bean: moderate feeding, an air temperature range, soil pH 5.8 to 7.0, sowing 2 to 4 weeks after the last frost, and 65 to 110 days to harvest. Fordhook 242, Dixie Butterpea, Jackson Wonder, Sieva, Henderson Bush, Florida Speckled Butter Bean, and Willowleaf are added.
+- Fava bean, sunflower, globe artichoke, ginger, and turmeric cite a reference for every value (#78). Checking them corrected:
+  - fava bean: germination in 10 to 21 days, 75 to 150 days to harvest, and a fall sowing 9 to 5 weeks before the first frost. Its minimum soil temperature is removed, as no source gives it. Aguadulce and Masterpiece are added, and Grano Violetto's name is corrected;
+  - sunflower: twenty Minnesota varieties and Black Peredovik are added;
+  - globe artichoke: Imperial Star, Imperial Star Purple, Colorado Star, Green Globe, Green Globe Improved, Tavor, Wonder, Romanesco, and Violetto are added;
+  - ginger: planting 2.5 cm deep. Its minimum soil temperature is removed, as no source gives it;
+  - turmeric: 38 cm apart in rows 38 cm apart, planting 2.5 cm deep.
+- A crop that lists the same reference twice now fails validation; twenty crops listed Wikidata twice and now list it once.
 
 ### Documentation
 

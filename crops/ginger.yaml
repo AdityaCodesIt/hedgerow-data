@@ -15,7 +15,7 @@ feeding: heavy
 spacingCm:
   inRow: 20
   betweenRows: 20
-minSoilTemperatureC: 13
+sowingDepthCm: 2.5
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.6
@@ -25,7 +25,21 @@ windows:
   indoorStart: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
 daysToMaturity: { min: 120, max: 180 }
-notes: Grown from rhizome pieces with two or more buds, sprouted indoors in warm, moist mix first. Frost kills it, so outdoors it grows only between frosts and gives tender baby ginger; for mature rhizomes grow it in a pot and bring it in when nights fall below 10 °C. Wisconsin's zone 8 is too cold for it. Part sun, steady moisture, nitrogen every 6 to 8 weeks. Values from NC State, Virginia Tech, and Wisconsin guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228.
+notes: Sprout rhizome pieces indoors in warm, moist mix for 4 to 6 weeks; it grows only once the soil is above about 20 °C. Frost kills it, so outdoors it gives tender baby ginger after about four months; for mature rhizomes grow it in a pot and bring it in when nights fall below 10 °C. NC State gives zones 9 to 12, Wisconsin 8 to 12. Shade it where summers are hot. Feed nitrogen every 6 to 8 weeks. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: ncsu-ginger
+    fields: [habit, lifeCycle, frostTolerance, hardinessZones, sun, water, notes]
+  - id: wisc-ginger
+    fields: [names, use, frostTolerance, hardinessZones, sowingDepthCm, daysToMaturity, notes]
+  - id: illinois-ginger
+    fields: [sun, daysToMaturity, notes]
+  - id: tamu-ginger
+    fields: [sun, water, spacingCm]
+  - id: ncsu-caldwell-ginger-turmeric
+    fields: [sun, soilPh, windows, notes]
+  - id: uky-ccd-cp-138
+    fields: [feeding, sowingDepthCm, daysToMaturity]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]

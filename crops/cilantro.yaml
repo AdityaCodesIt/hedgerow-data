@@ -57,8 +57,6 @@ notes: A cool-season herb that bolts in heat, above about 29 °C, so sow small b
 references:
   - id: wikidata
     fields: [scientificName, family]
-  - id: wikidata
-    fields: [scientificName, family]
   - id: usu-cilantro
     fields:
       [

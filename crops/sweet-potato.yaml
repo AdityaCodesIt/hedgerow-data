@@ -63,8 +63,6 @@ notes: Grown from slips, the rooted sprouts of a stored root; indoor start here 
 references:
   - id: wikidata
     fields: [scientificName, family]
-  - id: wikidata
-    fields: [scientificName, family]
   - id: uaex-fsa6018
     fields:
       [

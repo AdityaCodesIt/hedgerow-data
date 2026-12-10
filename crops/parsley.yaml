@@ -74,8 +74,6 @@ notes: Slow and erratic to germinate; soak seed overnight and keep it moist. Mov
 references:
   - id: wikidata
     fields: [scientificName, family]
-  - id: wikidata
-    fields: [scientificName, family]
   - id: uaex-fsa6091
     fields:
       [

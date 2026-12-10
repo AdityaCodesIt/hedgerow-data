@@ -54,8 +54,6 @@ notes: Celery grown for its swollen base. Start the tiny seed indoors 10 to 12 w
 references:
   - id: wikidata
     fields: [scientificName, family]
-  - id: wikidata
-    fields: [scientificName, family]
   - id: uaex-fsa6080
     fields:
       [

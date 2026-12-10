@@ -24,7 +24,95 @@ cropCoefficients:
   end: 0.35
 windows:
   directSow: { frost: last, weeksEarliest: 0, weeksLatest: 3 }
-notes: Grown for cut flowers, edible seed, and to feed birds and pollinators. Give dwarf kinds about 15 cm and giants about 60 cm; sow every two weeks or so for flowers all summer. It takes some drought, but water it around flowering. Birds take ripening seed, so protect heads you mean to harvest. Values from Minnesota and Georgia extension guides. Crop coefficients from FAO-56 Table 12.
+varieties:
+  - id: sunflower-american-giant
+    name: American Giant
+    notes: A giant kind, 240 cm or more, that may need staking (Minnesota).
+  - id: sunflower-black-peredovik
+    name: Black Peredovik
+    notes: An oilseed type; Georgia suggests it for feeding birds and wildlife.
+  - id: sunflower-cappuccino
+    name: Cappuccino
+    notes: A semi-dwarf kind, 90 to 240 cm tall, that seldom needs staking (Minnesota).
+  - id: sunflower-chianti
+    name: Chianti
+    notes: A semi-dwarf kind, 90 to 240 cm tall, that seldom needs staking (Minnesota).
+  - id: sunflower-cyclops
+    name: Cyclops
+    notes: A giant kind, 240 cm or more, that may need staking (Minnesota).
+  - id: sunflower-double-quick
+    name: Double Quick
+    notes: A pollenless kind, mainly for cut flowers (Minnesota).
+  - id: sunflower-dwarf-yellow-spray
+    name: Dwarf Yellow Spray
+    notes: A pollenless kind, mainly for cut flowers (Minnesota).
+  - id: sunflower-italian-white
+    name: Italian White
+    notes: A semi-dwarf kind, 90 to 240 cm tall, that seldom needs staking (Minnesota).
+  - id: sunflower-lemon-queen
+    name: Lemon Queen
+    notes: A giant kind, 240 cm or more, that may need staking (Minnesota).
+  - id: sunflower-mammoth-russian
+    name: Mammoth Russian
+    notes: A giant kind, 240 cm or more, that may need staking (Minnesota).
+  - id: sunflower-moulin-rouge
+    name: Moulin Rouge
+    notes: A semi-dwarf kind, 90 to 240 cm tall, that seldom needs staking (Minnesota).
+  - id: sunflower-ms-mars
+    name: Ms. Mars
+    notes: A dwarf kind, 90 cm tall or less (Minnesota).
+  - id: sunflower-music-box
+    name: Music Box
+    notes: A semi-dwarf kind, 90 to 240 cm tall, that seldom needs staking (Minnesota).
+  - id: sunflower-procut
+    name: ProCut
+    notes: A pollenless kind, mainly for cut flowers (Minnesota).
+  - id: sunflower-shock-o-lat
+    name: Shock-O-Lat
+    notes: A branching kind with many blooms over a long season; give it 45 to 60 cm (Minnesota).
+  - id: sunflower-sonja
+    name: Sonja
+    notes: A branching kind with many blooms over a long season; give it 45 to 60 cm (Minnesota).
+  - id: sunflower-sunrich
+    name: Sunrich
+    notes: A pollenless kind, mainly for cut flowers (Minnesota).
+  - id: sunflower-sunspot
+    name: Sunspot
+    notes: A dwarf kind, 90 cm tall or less (Minnesota).
+  - id: sunflower-suntastic
+    name: Suntastic
+    notes: A dwarf kind, 90 cm tall or less (Minnesota).
+  - id: sunflower-teddy-bear
+    name: Teddy Bear
+    notes: A dwarf, branching kind, 90 cm tall or less (Minnesota).
+  - id: sunflower-the-joker
+    name: The Joker
+    notes: A branching kind with many blooms over a long season; give it 45 to 60 cm (Minnesota).
+notes: Grown for cut flowers, edible seed, and to feed birds and pollinators. Give dwarf kinds about 15 cm and giants about 60 cm; sow every one to two weeks for flowers all summer. It takes some drought, but water it regularly for about 20 days either side of flowering. Birds take ripening seed, so cut heads you mean to harvest once they droop and dry them indoors. Crop coefficients from FAO-56 Table 12.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umn-sunflower
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        germinationDays,
+        soilPh,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: uga-c1121
+    fields: [sun, spacingCm, sowingDepthCm, minSoilTemperatureC, soilPh, windows, varieties, notes]
+  - id: ncsu-sunflower
+    fields: [lifeCycle, sun]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
