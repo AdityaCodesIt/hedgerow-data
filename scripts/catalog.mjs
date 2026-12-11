@@ -611,13 +611,9 @@ export function completeness(data, schema = readSchema()) {
   const applies = (field, crop) =>
     (field !== 'rootstocks' || crop.habit === 'tree') &&
     (field !== 'hardinessZones' || crop.lifeCycle === 'perennial');
-  // Until #78 is done, a crop that cites only its taxonomy lacks references.
-  optional.push('references');
   const rows = data.crops.map(({ crop }) => [
     crop.id,
-    optional.filter((f) =>
-      f === 'references' ? !citesValues(crop) : applies(f, crop) && crop[f] === undefined,
-    ),
+    optional.filter((f) => applies(f, crop) && crop[f] === undefined),
   ]);
   const lines = [
     '## Completeness',
@@ -639,37 +635,22 @@ export function completeness(data, schema = readSchema()) {
   return `${lines.join('\n')}\n`;
 }
 
-/** Taxonomy is the one thing every crop cites today (Wikidata); #78 cites the rest. */
-const TAXONOMY = ['scientificName', 'family'];
-
-/** Whether a crop cites any value beyond its taxonomy, so every value it has must be cited. */
-function citesValues(crop) {
-  return crop.references.some((r) => r.fields.some((f) => !TAXONOMY.includes(f)));
-}
-
 /** The crop fields that hold values and so must be cited (crop.schema.json). */
 function citableFields(schema) {
   return schema.properties.references.items.properties.fields.items.enum;
 }
 
 /**
- * Every crop cites its taxonomy, and lists each reference once. A crop that
- * cites any other value cites every value field it has, and no field it lacks.
- * ponytail: crops not yet cited (#78) are checked only for taxonomy and are
- * listed by the report; once #78 is done, drop citesValues and check them all.
+ * Every crop cites every value field it has, cites no field it lacks, and
+ * lists each reference once (#78).
  */
 function checkCited(at, crop, citable) {
   const cited = crop.references.flatMap((r) => r.fields);
   const errors = [];
-  const uncited = TAXONOMY.filter((f) => !cited.includes(f));
-  if (uncited.length) errors.push(`${at}: no reference cites ${uncited.join(', ')}`);
   const ids = crop.references.map((r) => r.id);
   const twice = [...new Set(ids.filter((id, i) => ids.indexOf(id) !== i))];
   if (twice.length) errors.push(`${at}: references list ${twice.join(', ')} more than once`);
-  if (!citesValues(crop)) return errors;
-  const missing = citable.filter(
-    (f) => crop[f] !== undefined && !TAXONOMY.includes(f) && !cited.includes(f),
-  );
+  const missing = citable.filter((f) => crop[f] !== undefined && !cited.includes(f));
   if (missing.length) errors.push(`${at}: no reference cites ${missing.join(', ')}`);
   const absent = [...new Set(cited.filter((f) => crop[f] === undefined))];
   if (absent.length)
