@@ -16,6 +16,7 @@ spacingCm:
   betweenRows: 45
 sowingDepthCm: 0
 germinationDays: { min: 7, max: 14 }
+soilPh: { min: 7.0, max: 7.5 }
 cropCoefficients:
   initial: 0.35
   mid: 0.85
@@ -50,3 +51,5 @@ references:
     fields: [spacingCm, sowingDepthCm, germinationDays]
   - id: pereira-2024-herbs
     fields: [cropCoefficients, notes]
+  - id: vt-426-420
+    fields: [soilPh]

@@ -15,6 +15,7 @@ feeding: moderate
 spacingCm:
   inRow: 75
   betweenRows: 75
+soilPh: { min: 6.5, max: 6.5 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
@@ -33,3 +34,5 @@ references:
     fields: [lifeCycle, hardinessZones, sun, notes]
   - id: fao-56
     fields: [cropCoefficients, notes]
+  - id: unh-herb-garden
+    fields: [soilPh]

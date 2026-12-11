@@ -28,6 +28,7 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Improvements
 
+- Nine crops gain a soil pH from extension guides (#104): tomatillo 6.0 to 7.0, nasturtium 5.5 to 7.5, sweet alyssum and mulberry 6.0 to 7.5, persimmon 6.0 to 6.5, chamomile 7.0 to 7.5, lemongrass 5.0 to 5.8, borage 6.6, and lovage 6.5. Four gain a lowest soil temperature for sowing (#102): fava bean 6 °C, rutabaga and collards 4 °C, and endive 0 °C.
 - Sources are merged into references (#134). The release file no longer has `sources`, and crops, companion pairs, and pests no longer have `source`; `sources.yaml` and `schema/source.schema.json` are gone. Every crop now has `references`, and cites Wikidata there for its scientific name and family. Apps that read `sources` must stop: this is a breaking change.
 
 ### Bug fixes

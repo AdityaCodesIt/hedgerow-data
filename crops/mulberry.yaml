@@ -19,6 +19,7 @@ rootstocks:
   standard:
     spacingCm: { inRow: 460, betweenRows: 460 }
     yearsToFruit: { min: 3, max: 4 }
+soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
   initial: 0.5
   mid: 0.95
@@ -90,3 +91,5 @@ references:
     fields: [spacingCm, rootstocks]
   - id: lopez-urrea-2024
     fields: [cropCoefficients, notes]
+  - id: uconn-plant-ph
+    fields: [soilPh]

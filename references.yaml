@@ -2733,3 +2733,52 @@
   publisher: Baker Creek Heirloom Seeds
   kind: catalog
   url: https://www.rareseeds.com/products/lettuce-miner-s
+- id: ncsu-wilkes-tomatillos
+  title: Growing tomatillos in the home garden
+  publisher: N.C. Cooperative Extension, Wilkes County Center
+  year: 2023
+  kind: extension
+  url: https://wilkes.ces.ncsu.edu/news/growing-tomatillos-in-the-home-garden/
+- id: uconn-plant-ph
+  title: Plant pH preferences, archived copy
+  publisher: UConn Soil Nutrient Analysis Laboratory
+  year: 2023
+  kind: extension
+  url: https://web.archive.org/web/20250330120123/https://soiltesting.cahnr.uconn.edu/wp-content/uploads/sites/3514/2023/05/Plant-pH-Preferences.pdf
+- id: vt-426-420
+  title: Herb culture and use (426-420)
+  publisher: Virginia Cooperative Extension
+  kind: extension
+  url: https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/426/426-420/426-420.pdf
+- id: uog-lemongrass
+  title: Lemongrass (CEO-08-2020-2)
+  publisher: University of Guam Cooperative Extension & Outreach
+  year: 2020
+  kind: extension
+  url: https://www.uog.edu/_resources/files/extension/2025-uog-extension-fact-sheet-lemongrass-2020-2.pdf
+- id: unh-herb-garden
+  title: 'Master Gardener manual, chapter 16: the herb garden'
+  publisher: UNH Cooperative Extension
+  kind: extension
+  url: https://extension.unh.edu/sites/default/files/migrated_unmanaged_files/Resource003548_Rep5083.pdf
+- id: nrcs-fava
+  title: Fava bean, Vicia faba (plant guide)
+  publisher: USDA NRCS
+  kind: report
+  url: https://projects.sare.org/media/pdf/N/R/C/NRCSs-Fava-Plant-Guide.pdf
+- id: usu-root-crops-planting
+  title: 'Root crops: planting, spacing and thinning'
+  publisher: Utah State University Extension
+  kind: extension
+  url: https://extension.usu.edu/vegetableguide/root-crops/planting-spacing
+- id: alberta-soil-temperature
+  title: Soil temperature and field vegetable germination (FAQ)
+  publisher: Alberta Agriculture and Forestry
+  kind: extension
+  url: https://www1.agric.gov.ab.ca/$department/deptdocs.nsf/all/faq8347
+- id: unl-g2090
+  title: Vegetable garden seed storage and germination requirements (G2090)
+  publisher: University of Nebraska–Lincoln Extension
+  year: 2011
+  kind: extension
+  url: https://extensionpubs.unl.edu/publication/g2090/pdf/view/g2090-2011.pdf
