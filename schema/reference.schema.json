@@ -14,7 +14,7 @@
     "year": { "type": "integer", "minimum": 1800, "maximum": 2100 },
     "kind": {
       "enum": ["extension", "journal", "report", "database", "regulation", "catalog"],
-      "description": "catalog: a seed company's page, cited only for variety facts (days to maturity, when to sow a variety) that guides rarely give."
+      "description": "catalog: a seed company's page, cited for variety facts, and for a crop value only when no extension guide or paper gives it."
     },
     "url": {
       "type": "string",

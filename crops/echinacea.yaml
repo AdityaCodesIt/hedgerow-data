@@ -8,24 +8,64 @@ habit: herbaceous
 use: flower
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 3, max: 9 }
+hardinessZones: { min: 3, max: 8 }
 sun: full
 water: low
 feeding: light
 spacingCm:
-  inRow: 50
-  betweenRows: 60
+  inRow: 60
+  betweenRows: 90
 sowingDepthCm: 0.3
-germinationDays: { min: 10, max: 20 }
-soilPh: { min: 6.3, max: 6.8 }
+germinationDays: { min: 10, max: 15 }
+minSoilTemperatureC: 10
+soilPh: { min: 6.5, max: 7.2 }
 cropCoefficients:
   initial: 0.5
   mid: 1.0
   end: 0.8
 windows:
-  indoorStart: { frost: last, weeksEarliest: -4, weeksLatest: -3 }
+  indoorStart: { frost: last, weeksEarliest: -10, weeksLatest: -8 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
-notes: A native prairie flower for pollinators; leave the seed heads standing over winter for goldfinches. It grows in sun or part shade and takes drought once established; space it for airflow against mildew. Barely cover the seed. Germination improves after a month or two cold and moist, so chill seed first or sow it outdoors in fall; seedlings take two years or more to fill out. Values from Clemson, Penn State, and Virginia Tech guides. Crop coefficients are yarrow's (Pereira et al. 2024).
+varieties:
+  - id: echinacea-alba
+    name: Alba
+    notes: White flowers (NC State, USDA).
+  - id: echinacea-bright-star
+    name: Bright Star
+    notes: Rosy-pink flowers (NC State, USDA).
+  - id: echinacea-magnus
+    name: Magnus
+    notes: Very large flowers whose petals do not droop (NC State).
+  - id: echinacea-kims-knee-high
+    name: Kim's Knee High
+    notes: A dwarf form (NC State, USDA).
+  - id: echinacea-ruby-star
+    name: Ruby Star
+    notes: Red-purple petals around a dark brown cone (NC State).
+  - id: echinacea-white-swan
+    name: White Swan
+    notes: Large white flowers with slightly drooping petals (NC State, USDA).
+  - id: echinacea-fragrant-angel
+    name: Fragrant Angel
+    notes: White petals with a good scent (NC State).
+  - id: echinacea-powwow-wildberry
+    name: PowWow Wildberry
+    notes: Rosy-pink flowers; resists phytophthora (NC State).
+  - id: echinacea-ruby-giant
+    name: Ruby Giant
+    notes: Listed by USDA NRCS.
+notes: A native prairie flower for pollinators, in sun or light shade; drought tolerant once established, with low feeding needs. Seed germinates better after about three months cold and moist, so chill it first or sow it outdoors in fall; sow shallowly, as light helps. Native bees nest in the hollow stems, so cut dead stems back to 30 to 60 cm and leave them standing; leave some seed heads for goldfinches. Crop coefficients are yarrow's (Pereira et al. 2024).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: ncsu-echinacea
+    fields: [names, habit, use, lifeCycle, hardinessZones, sun, water, varieties, notes]
+  - id: omafra-echinacea
+    fields:
+      [lifeCycle, frostTolerance, hardinessZones, spacingCm, minSoilTemperatureC, windows, notes]
+  - id: usda-echinacea
+    fields: [sun, feeding, sowingDepthCm, soilPh, varieties, notes]
+  - id: johnnys-echinacea-growing
+    fields: [germinationDays, windows, notes]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]
