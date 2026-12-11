@@ -546,6 +546,20 @@ test('named rootstocks: ids unique per crop, size in order, spacing checked', ()
   assert.match(errors, /rootstock "m9" spacingCm rows cannot be closer than plants in a row/);
 });
 
+test("a named rootstock's minZone is a USDA zone the crop grows in (#112)", () => {
+  const data = clone(load());
+  const apple = data.crops.find((c) => c.crop.id === 'apple').crop;
+  apple.rootstocks.dwarf.named = [
+    { id: 'too-warm', name: 'Too warm', minZone: apple.hardinessZones.max + 1 },
+    { id: 'fine', name: 'Fine', minZone: apple.hardinessZones.min },
+  ];
+  const errors = validate(data).join('\n');
+  assert.match(errors, /rootstock "too-warm" minZone is above the crop's warmest zone \(9\)/);
+  assert.doesNotMatch(errors, /"fine"/);
+  apple.rootstocks.dwarf.named = [{ id: 'no-zone', name: 'No zone', minZone: 0 }];
+  assert.match(validate(data).join('\n'), /named\/0\/minZone must be >= 1/);
+});
+
 test('a pest says what it attacks, when to look, and controls in IPM order', () => {
   const data = clone(load());
   const good = clone(data.pests.find((p) => p.id === 'aphids'));

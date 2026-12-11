@@ -122,10 +122,8 @@ references:
 Every crop cites Wikidata for `scientificName` and `family`. Every other
 value field the crop has must be cited too, `notes` included: the facts in
 them come from somewhere. The validator rejects a field with no citation and
-a citation of a field the crop does not have. Crops written before this rule
-cite only their taxonomy and are listed under `references` in
-`npm run report` until they are cited (#78). A weekly
-workflow checks every url and fails on one that no longer answers.
+a citation of a field the crop does not have. A weekly workflow checks every
+url and fails on one that no longer answers.
 
 A reference is not a data source. Read it, then write the facts in your own
 words; never copy its sentences.
@@ -138,6 +136,12 @@ the class's named rootstocks, rounded to 10 cm. Cite the references for both
 numbers under `rootstocks`, and say in the crop's `notes` that the spacing is
 scaled. (ponytail: this treats spacing as linear in tree size; a guide that
 gives class spacing directly replaces it.)
+
+A named rootstock's `minZone` is the coldest USDA zone a tree on it survives.
+Set it only where a reference gives a zone, never from wording such as "very
+hardy". Where the reference gives two ("zone 4/5", "zone 4, sometimes 3"),
+use the warmer one: the app warns from it, and a false warning costs less than
+a dead tree. Cite the reference under `rootstocks`.
 
 ## Pests and diseases
 

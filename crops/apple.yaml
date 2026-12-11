@@ -25,6 +25,7 @@ rootstocks:
         name: Bud 9 (B.9)
         sizePercent: { min: 25, max: 35 }
         support: always
+        minZone: 4
         notes: More winter hardy than M.9 and very resistant to collar rot; the most common rootstock in Minnesota. Very prone to replant disease, so plant it on well-drained ground where apples have not just grown.
       - id: m9
         name: M.9
@@ -40,6 +41,7 @@ rootstocks:
         name: G.11
         sizePercent: { min: 35, max: 45 }
         support: always
+        minZone: 5
         notes: Between M.9 and M.26 in size and about as productive as M.9; moderately resists fire blight and collar rot.
       - id: g16
         name: G.16
@@ -100,11 +102,13 @@ rootstocks:
         sizePercent: { min: 80, max: 90 }
         spacingCm: { inRow: 550, betweenRows: 730 }
         support: none
+        minZone: 4
         notes: The best semi-dwarf for heavy soil; drought tolerant, well anchored, and resists woolly apple aphid. Moderately hardy and slow to bear.
       - id: bud-118
         name: Bud 118 (B.118)
         sizePercent: { min: 90, max: 90 }
         support: none
+        minZone: 3
         notes: Very winter hardy, well anchored, and productive; grows well in most soils.
   standard:
     spacingCm: { inRow: 610, betweenRows: 760 }
@@ -114,6 +118,7 @@ rootstocks:
       - id: apple-seedling
         name: Seedling
         sizePercent: { min: 100, max: 100 }
+        minZone: 3
         notes: Grown from seed of a hardy variety such as McIntosh, so trees vary, but they are usually very hardy, well anchored, and suited to many soils.
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
@@ -194,3 +199,13 @@ references:
     fields: [cropCoefficients, notes]
   - id: fao-56
     fields: [cropCoefficients]
+  - id: fedco-trees-apple-seedling
+    fields: [rootstocks]
+  - id: fedco-trees-bud-118
+    fields: [rootstocks]
+  - id: fedco-trees-bud-9
+    fields: [rootstocks]
+  - id: fedco-trees-g11
+    fields: [rootstocks]
+  - id: fedco-trees-m111
+    fields: [rootstocks]

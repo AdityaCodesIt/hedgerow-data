@@ -21,13 +21,40 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### New features
 
-- A reference can be a seed company's catalog page (`kind: catalog`), cited only for variety facts that guides and papers do not give (#78).
+### Improvements
+
+### Bug fixes
+
+### Documentation
+
+### Security
+
+### Known issues
+
+### Deprecated features
+
+## v0.5.0 (2026-12-11)
+
+### Summary
+
+Every crop now cites a reference for each value it has, and checking them
+corrected values across the catalog. Sources are merged into references: the
+release file no longer has `sources`, and crops, companion pairs, and pests no
+longer have `source`, so apps that read them must change. A seed catalog can
+back a value that no guide gives, a crop or variety can be deprecated, a named
+rootstock can give the coldest zone it survives, and nine crops gain a soil pH.
+
+### New features
+
+- A named rootstock can say the coldest USDA zone a tree on it survives (`minZone`), so an app can warn when a property is colder than the tree and its rootstock can take. Twelve rootstocks have one: Gisela 3, Krymsk 5, and Krymsk 6 (zone 5) and Krymsk 86 (zone 4) from UC Davis Foundation Plant Services; B.9, G.11, MM.111, B.118, apple seedling, OHxF 97, Myrobalan, and Mazzard from the Fedco Trees catalog, as no extension guide gives their zones (#112).
+- A reference can be a seed company's catalog page (`kind: catalog`), cited for a variety's own facts, and for a crop value only when no extension guide or paper gives it (#78).
 - A crop can cite the guides, papers, and databases behind each of its values: `references` lists ids from `references.yaml` and the fields each supports. A crop that cites references must cite every value it has, soil pH and crop coefficients included; the completeness report lists the crops that do not cite them yet (#78).
 - A crop or variety can be retired without deleting it: `deprecated` says why, and `replacedBy` names what to offer instead. Release notes list what each release deprecates (#57).
 - `references.yaml` has a JSON Schema (`schema/reference.schema.json`), attached to each release with the others; the release-file schema uses it, and the validator checks the file against it (#78).
 
 ### Improvements
 
+- Nine crops gain a soil pH from extension guides (#104): tomatillo 6.0 to 7.0, nasturtium 5.5 to 7.5, sweet alyssum and mulberry 6.0 to 7.5, persimmon 6.0 to 6.5, chamomile 7.0 to 7.5, lemongrass 5.0 to 5.8, borage 6.6, and lovage 6.5. Four gain a lowest soil temperature for sowing (#102): fava bean 6 °C, rutabaga and collards 4 °C, and endive 0 °C.
 - Sources are merged into references (#134). The release file no longer has `sources`, and crops, companion pairs, and pests no longer have `source`; `sources.yaml` and `schema/source.schema.json` are gone. Every crop now has `references`, and cites Wikidata there for its scientific name and family. Apps that read `sources` must stop: this is a breaking change.
 
 ### Bug fixes
@@ -177,6 +204,7 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 - Stevia's zones are 10 to 11 and its indoor start 8 to 7 weeks before the last frost, from NC State and Kentucky; they came from a seed catalog, which an extension guide now overrides.
 - Miner's lettuce cites a reference for every value (#78, #149), so every crop now does. Checking it corrected: an annual, not a perennial; moderate feeding; 15 cm apart in rows 30 cm apart; germination in 14 to 28 days; an indoor start 4 to 3 weeks before the last frost and planting out in the 2 weeks after it; and 40 days to harvest. Its hardiness zones and soil pH are removed, as no source gives them.
 - Validation now requires every crop to cite every value it has; a crop citing only its scientific name and family no longer passes (#78).
+- Kale's Red Russian and White Russian varieties say they are Siberian kale, a different species (Brassica napus var. pabularia), from Minnesota Extension (#142).
 - A crop that lists the same reference twice now fails validation; twenty crops listed Wikidata twice and now list it once.
 
 ### Documentation

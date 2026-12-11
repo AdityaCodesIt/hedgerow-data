@@ -17,6 +17,7 @@ spacingCm:
 sowingDepthCm: 1.25
 germinationDays: { min: 7, max: 14 }
 minSoilTemperatureC: 10
+soilPh: { min: 6.6, max: 6.6 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
@@ -44,3 +45,5 @@ references:
     fields: [cropCoefficients, notes]
   - id: pereira-2024-herbs
     fields: [cropCoefficients, notes]
+  - id: unh-herb-garden
+    fields: [soilPh]

@@ -76,3 +76,5 @@ references:
     fields: [feeding, varieties, notes]
   - id: fao-56
     fields: [cropCoefficients, notes]
+  - id: ncsu-wilkes-tomatillos
+    fields: [soilPh]

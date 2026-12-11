@@ -16,6 +16,7 @@ spacingCm:
   betweenRows: 45
 sowingDepthCm: 1
 germinationDays: { min: 7, max: 10 }
+minSoilTemperatureC: 4
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
   initial: 0.5
@@ -63,3 +64,5 @@ references:
     fields: [cropCoefficients]
   - id: osu-pnw548
     fields: [varieties]
+  - id: usu-root-crops-planting
+    fields: [minSoilTemperatureC]

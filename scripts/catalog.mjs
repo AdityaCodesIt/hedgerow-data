@@ -174,6 +174,10 @@ export function validate(data, schema = readSchema()) {
         namedIds.add(named.id);
         if (named.sizePercent && named.sizePercent.min > named.sizePercent.max)
           errors.push(`${at}: rootstock "${named.id}" sizePercent.min is above max`);
+        if (crop.hardinessZones && named.minZone > crop.hardinessZones.max)
+          errors.push(
+            `${at}: rootstock "${named.id}" minZone is above the crop's warmest zone (${crop.hardinessZones.max})`,
+          );
       }
     }
     const t = crop.temperatureC;

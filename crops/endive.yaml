@@ -16,6 +16,7 @@ spacingCm:
   betweenRows: 45
 sowingDepthCm: 1
 temperatureC: { min: 7, optimal: 18, max: 24 }
+minSoilTemperatureC: 0
 soilPh: { min: 5.5, max: 7.0 }
 cropCoefficients:
   initial: 0.4
@@ -84,3 +85,5 @@ references:
     fields: [cropCoefficients, notes]
   - id: osu-pnw548
     fields: [varieties, notes]
+  - id: unl-g2090
+    fields: [minSoilTemperatureC]

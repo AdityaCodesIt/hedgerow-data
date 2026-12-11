@@ -38,6 +38,7 @@ varieties:
   - id: kale-red-russian
     name: Red Russian
     daysToMaturity: { min: 50, max: 60 }
+    notes: Siberian kale (Brassica napus var. pabularia), not the same species as other kale, though it grows much the same way (Minnesota). Swede midge favors red Russian kales.
   - id: kale-scarlet
     name: Scarlet
     daysToMaturity: { min: 55, max: 55 }
@@ -65,7 +66,7 @@ varieties:
   - id: kale-white-russian
     name: White Russian
     daysToMaturity: { min: 60, max: 60 }
-    notes: A winter variety for west of the Cascades, from Oregon State's list.
+    notes: A winter variety for west of the Cascades, from Oregon State's list. Siberian kale (Brassica napus var. pabularia), not the same species as other kale, though it grows much the same way (Minnesota).
   - id: kale-wild-garden-lacinato
     name: Wild Garden Lacinato
     notes: A winter variety for west of the Cascades, from Oregon State's list.
@@ -80,7 +81,7 @@ references:
   - id: umd-leafy-greens
     fields: [names, habit, use, lifeCycle, frostTolerance, feeding, spacingCm, daysToMaturity]
   - id: umn-collards-kale
-    fields: [soilPh]
+    fields: [soilPh, varieties]
   - id: usu-kale
     fields: [sun, water, spacingCm, sowingDepthCm, windows, varieties, notes]
   - id: isu-germination

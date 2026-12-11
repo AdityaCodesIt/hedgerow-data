@@ -16,6 +16,7 @@ spacingCm:
   betweenRows: 60
 sowingDepthCm: 2.5
 germinationDays: { min: 10, max: 21 }
+minSoilTemperatureC: 6
 soilPh: { min: 5.8, max: 7.0 }
 cropCoefficients:
   initial: 0.5
@@ -64,3 +65,5 @@ references:
     fields: [windows, notes]
   - id: fao-56
     fields: [cropCoefficients, notes]
+  - id: nrcs-fava
+    fields: [minSoilTemperatureC]
