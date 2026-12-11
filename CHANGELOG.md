@@ -37,10 +37,17 @@ later release removes; see "Ids never change" in CONTRIBUTING).
 
 ### Summary
 
+Every crop now cites a reference for each value it has, and checking them
+corrected values across the catalog. Sources are merged into references: the
+release file no longer has `sources`, and crops, companion pairs, and pests no
+longer have `source`, so apps that read them must change. A seed catalog can
+back a value that no guide gives, a crop or variety can be deprecated, a named
+rootstock can give the coldest zone it survives, and nine crops gain a soil pH.
+
 ### New features
 
 - A named rootstock can say the coldest USDA zone a tree on it survives (`minZone`), so an app can warn when a property is colder than the tree and its rootstock can take. Twelve rootstocks have one: Gisela 3, Krymsk 5, and Krymsk 6 (zone 5) and Krymsk 86 (zone 4) from UC Davis Foundation Plant Services; B.9, G.11, MM.111, B.118, apple seedling, OHxF 97, Myrobalan, and Mazzard from the Fedco Trees catalog, as no extension guide gives their zones (#112).
-- A reference can be a seed company's catalog page (`kind: catalog`), cited only for variety facts that guides and papers do not give (#78).
+- A reference can be a seed company's catalog page (`kind: catalog`), cited for a variety's own facts, and for a crop value only when no extension guide or paper gives it (#78).
 - A crop can cite the guides, papers, and databases behind each of its values: `references` lists ids from `references.yaml` and the fields each supports. A crop that cites references must cite every value it has, soil pH and crop coefficients included; the completeness report lists the crops that do not cite them yet (#78).
 - A crop or variety can be retired without deleting it: `deprecated` says why, and `replacedBy` names what to offer instead. Release notes list what each release deprecates (#57).
 - `references.yaml` has a JSON Schema (`schema/reference.schema.json`), attached to each release with the others; the release-file schema uses it, and the validator checks the file against it (#78).
