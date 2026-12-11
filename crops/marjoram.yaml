@@ -9,19 +9,42 @@ use: herb
 lifeCycle: annual
 frostTolerance: half-hardy
 sun: full
-water: moderate
+water: low
 feeding: light
 spacingCm:
-  inRow: 25
+  inRow: 30
   betweenRows: 30
+soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
   initial: 0.4
   mid: 0.9
   end: 0.8
 windows:
   indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
+  directSow: { frost: last, weeksEarliest: -2, weeksLatest: -2 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
-notes: Milder than oregano. A tender perennial grown as an annual outside mild winters; it grows 15 to 30 cm tall and does well in pots. Values from Clemson, Missouri, and Texas A&M extension guides. Crop coefficients are oregano's, the same genus (Pereira et al. 2024).
+varieties:
+  - id: marjoram-compactum
+    name: Compactum
+    notes: A compact form (NC State).
+  - id: marjoram-variegated
+    name: Variegated
+    notes: Low and spreading, with yellow-green variegated leaves; grown as an ornamental (Illinois).
+notes: Sweeter and milder than oregano. A tender perennial, hardy only in zone 9 and warmer, so it is grown as an annual elsewhere. Soak the seed overnight to help it germinate; many gardeners buy transplants instead, since the seed is tiny. Needs full sun and well-drained soil, and rots in wet ground. Cut it back when 15 to 20 cm tall for a bushier plant, and again at flowering for a second flush. Crop coefficients are oregano's, the same genus (Pereira et al. 2024).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: ncsu-marjoram
+    fields: [habit, frostTolerance, sun, water, windows, varieties, notes]
+  - id: illinois-marjoram
+    fields: [names, use, lifeCycle, sun, varieties, notes]
+  - id: mu-g6470
+    fields: [lifeCycle, frostTolerance]
+  - id: uwyo-b1144
+    fields: [lifeCycle, notes]
+  - id: okstate-hla6037
+    fields: [water, feeding, spacingCm, windows]
+  - id: umn-herbs
+    fields: [feeding, soilPh, windows]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]

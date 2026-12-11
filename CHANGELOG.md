@@ -161,6 +161,13 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - sage: 45 cm apart in rows 60 cm apart and soil pH 6.0 to 7.5. Eight Wisconsin varieties are added;
   - rosemary: moderate feeding and soil pH 6.0 to 7.5. Arp, Gorizia, Tuscan Blue, Blue Rain, and Huntington Carpet are added;
   - mint: 20 cm apart each way, soil pH 6.0 to 7.5, and planting out in the 2 weeks after the last frost.
+- Sweet marjoram, lavender, lemon balm, lemon verbena, lemongrass, and stevia cite a reference for every value (#78). Checking them corrected:
+  - sweet marjoram: low water, 30 cm apart each way, soil pH 6.0 to 7.5, an indoor start 8 to 6 weeks before the last frost, and sowing outdoors 2 weeks before it. Compactum and Variegated are added;
+  - lavender: zones 5 to 10, 60 cm apart each way, and planting out in the 2 weeks after the last frost. Nine English lavender varieties are added;
+  - lemon balm: zones 3 to 7, 30 cm apart each way, soil pH 5.0 to 7.5, and an indoor start 8 to 6 weeks before the last frost. Six varieties are added;
+  - lemon verbena: zones 8 to 10. Its soil pH is removed, as no source gives it;
+  - lemongrass: zones 9 to 11 and heavy feeding;
+  - stevia: 30 cm apart each way, germination in 7 to 21 days, an indoor start 8 to 6 weeks before the last frost, planting out in the 2 weeks after it, and about 90 days from planting out to harvest.
 - A crop that lists the same reference twice now fails validation; twenty crops listed Wikidata twice and now list it once.
 
 ### Documentation
