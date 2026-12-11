@@ -519,6 +519,12 @@
           "enum": ["none", "young", "always"],
           "description": "Whether a tree on it needs a stake or trellis: not at all, while young, or for life."
         },
+        "minZone": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 13,
+          "description": "The coldest USDA hardiness zone a tree on this rootstock survives, where a source gives one. A tree is only as hardy as the less hardy of the crop and its rootstock."
+        },
         "notes": {
           "type": "string",
           "maxLength": 300

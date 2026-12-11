@@ -25,6 +25,7 @@ rootstocks:
         notes: Alabama's preferred rootstock for European plums.
       - id: myrobalan
         name: Myrobalan
+        minZone: 3
         notes: A plum seedling rootstock that Alabama also accepts for European plums, though it prefers Lovell.
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
@@ -77,3 +78,5 @@ references:
     fields: [rootstocks]
   - id: lopez-urrea-2024
     fields: [cropCoefficients, notes]
+  - id: fedco-trees-myrobalan
+    fields: [rootstocks]

@@ -25,6 +25,7 @@ rootstocks:
         name: Gisela 3
         sizePercent: { min: 35, max: 35 }
         support: always
+        minZone: 5
         notes: The most dwarfing Gisela. Needs support and close care with pruning, water, and feeding, or it overcrops and the fruit stays small and less sweet.
   semiDwarf:
     spacingCm: { inRow: 660, betweenRows: 820 }
@@ -49,10 +50,12 @@ rootstocks:
       - id: krymsk-6
         name: Krymsk 6
         sizePercent: { min: 70, max: 90 }
+        minZone: 5
         notes: Bears young, tolerates water stress, and adapts to many soils; may sucker. Trees collapse if budded with wood carrying prune dwarf or necrotic ringspot virus, so use virus-free wood.
       - id: krymsk-5
         name: Krymsk 5
         sizePercent: { min: 50, max: 90 }
+        minZone: 5
         notes: Tolerates water stress and adapts to many soils, but bears later than the Giselas; may sucker. Collapses with wood carrying prune dwarf or necrotic ringspot virus, so use virus-free wood.
   standard:
     spacingCm: { inRow: 730, betweenRows: 910 }
@@ -63,6 +66,7 @@ rootstocks:
       - id: mazzard
         name: Mazzard
         sizePercent: { min: 100, max: 100 }
+        minZone: 4
         notes: The standard sweet cherry rootstock, a seedling of the same species, so compatible with every variety. Winter hardy, but slow to bear, often not before the fifth year.
       - id: mahaleb
         name: Mahaleb
@@ -121,3 +125,11 @@ references:
     fields: [cropCoefficients, rootstocks, notes]
   - id: fao-56
     fields: [cropCoefficients]
+  - id: fedco-trees-mazzard
+    fields: [rootstocks]
+  - id: fps-gisela-3
+    fields: [rootstocks]
+  - id: fps-krymsk-5
+    fields: [rootstocks]
+  - id: fps-krymsk-6
+    fields: [rootstocks]

@@ -42,6 +42,7 @@ rootstocks:
         notes: The southeastern standard and Alabama's first choice. More resistant than Nemaguard to ring nematode, so less prone to bacterial canker and peach tree short life.
       - id: krymsk-86
         name: Krymsk 86
+        minZone: 4
         notes: A peach-plum hybrid about the size of Lovell, but with lower yields in a Kentucky trial. Less prone than Lovell to Phytophthora and Verticillium; susceptible to nematodes.
       - id: halford
         name: Halford
@@ -108,3 +109,5 @@ references:
     fields: [cropCoefficients, rootstocks, notes]
   - id: fao-56
     fields: [cropCoefficients]
+  - id: fps-krymsk-86
+    fields: [rootstocks]
