@@ -2782,3 +2782,63 @@
   year: 2011
   kind: extension
   url: https://extensionpubs.unl.edu/publication/g2090/pdf/view/g2090-2011.pdf
+- id: fedco-trees-bud-9
+  title: Budagovsky 9 apple rootstock
+  publisher: Fedco Trees
+  kind: catalog
+  url: https://fedcoseeds.com/trees/budagovsky-9-apple-7333
+- id: fedco-trees-bud-118
+  title: Budagovsky 118 apple rootstock
+  publisher: Fedco Trees
+  kind: catalog
+  url: https://fedcoseeds.com/trees/budagovsky-118-apple-7330
+- id: fedco-trees-g11
+  title: Geneva 11 apple rootstock
+  publisher: Fedco Trees
+  kind: catalog
+  url: https://fedcoseeds.com/trees/geneva-11-apple-7332
+- id: fedco-trees-m111
+  title: M111 apple rootstock
+  publisher: Fedco Trees
+  kind: catalog
+  url: https://fedcoseeds.com/trees/m111-apple-7331
+- id: fedco-trees-apple-seedling
+  title: Malus domestica apple rootstock
+  publisher: Fedco Trees
+  kind: catalog
+  url: https://fedcoseeds.com/trees/malus-domestica-apple-7329
+- id: fedco-trees-ohxf-97
+  title: OHxF 97 pear rootstock
+  publisher: Fedco Trees
+  kind: catalog
+  url: https://fedcoseeds.com/trees/ohxf97-pear-7338
+- id: fedco-trees-myrobalan
+  title: Myrobalan stone fruit rootstock
+  publisher: Fedco Trees
+  kind: catalog
+  url: https://fedcoseeds.com/trees/myrobalan-stone-fruit-7336
+- id: fedco-trees-mazzard
+  title: Mazzard stone fruit rootstock
+  publisher: Fedco Trees
+  kind: catalog
+  url: https://fedcoseeds.com/trees/mazzard-stone-fruit-7335
+- id: fps-gisela-3
+  title: Gisela 3 cherry rootstock
+  publisher: UC Davis Foundation Plant Services
+  kind: database
+  url: https://fps.ucdavis.edu/treedetails.cfm?v=4809
+- id: fps-krymsk-5
+  title: Krymsk 5 cherry rootstock
+  publisher: UC Davis Foundation Plant Services
+  kind: database
+  url: https://fps.ucdavis.edu/treedetails.cfm?v=3300
+- id: fps-krymsk-6
+  title: Krymsk 6 cherry rootstock
+  publisher: UC Davis Foundation Plant Services
+  kind: database
+  url: https://fps.ucdavis.edu/treedetails.cfm?v=3299
+- id: fps-krymsk-86
+  title: Krymsk 86 rootstock
+  publisher: UC Davis Foundation Plant Services
+  kind: database
+  url: https://fps.ucdavis.edu/treedetails.cfm?v=3301

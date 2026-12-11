@@ -52,6 +52,7 @@ rootstocks:
       - id: ohxf-97
         name: OHxF 97
         sizePercent: { min: 100, max: 100 }
+        minZone: 4
         notes: Vigorous and nearly standard size, but bears much sooner than a seedling; winter hardy, resists fire blight, and suits Asian pears.
       - id: calleryana
         name: Calleryana (Pyrus calleryana)
@@ -102,3 +103,5 @@ references:
     fields: [cropCoefficients, notes]
   - id: fao-56
     fields: [cropCoefficients]
+  - id: fedco-trees-ohxf-97
+    fields: [rootstocks]
