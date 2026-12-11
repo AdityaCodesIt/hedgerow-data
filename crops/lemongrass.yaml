@@ -8,10 +8,10 @@ habit: herbaceous
 use: herb
 lifeCycle: perennial
 frostTolerance: tender
-hardinessZones: { min: 9, max: 10 }
+hardinessZones: { min: 9, max: 11 }
 sun: full
 water: high
-feeding: moderate
+feeding: heavy
 spacingCm:
   inRow: 90
   betweenRows: 90
@@ -21,7 +21,17 @@ cropCoefficients:
   end: 0.95
 windows:
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
-notes: A tender grass grown from divisions or rooted stalks, planted out once frost has passed; it grows slowly until summer heat, then up to 1 to 2 m tall and about 1 m wide with plenty of water. Outside zones 9 and 10, grow it in a pot or keep a rooted piece of the stalk base indoors over winter. Values from Utah State and Clemson extension guides. Crop coefficients are FAO-56's small-vegetable values, a general guideline.
+notes: A tender grass grown from divisions or rooted stalks from the grocery store, planted out once frost has passed. It grows slowly until summer heat, then up to 1 to 2 m tall and about 1 m wide with plenty of water and nitrogen. Outside the tropics grow it in a pot, or keep a rooted piece of the stalk base indoors over winter. NC State lists zone 8b, but a frost-tender perennial is kept to zone 9 here. Crop coefficients are FAO-56's small-vegetable values, a general guideline.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: usu-lemongrass
+    fields: [lifeCycle, frostTolerance, sun, water, feeding, spacingCm, windows, notes]
+  - id: ncsu-lemongrass
+    fields: [habit, lifeCycle, hardinessZones, sun, notes]
+  - id: illinois-lemongrass
+    fields: [names, use, frostTolerance, sun, feeding, notes]
+  - id: okstate-hla6037
+    fields: [water, feeding, spacingCm]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

@@ -14,14 +14,25 @@ water: moderate
 feeding: light
 spacingCm:
   inRow: 30
-  betweenRows: 45
+  betweenRows: 30
+germinationDays: { min: 7, max: 21 }
 cropCoefficients:
   initial: 0.45
   mid: 0.95
   end: 0.7
 windows:
-  transplant: { frost: last, weeksEarliest: 0, weeksLatest: 3 }
-notes: The sweetleaf herb. It does not take frost and barely grows below about 15 °C, so set plants out after the last frost once nights stay above about 10 °C, and pinch the tips for bushier plants. Outside zones 9 to 11 grow it as an annual or bring it indoors. Zones and spacing from seed-company guides (Johnny's Seeds), as extension guides give none. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+  indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
+  transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
+daysToMaturity: { min: 90, max: 90 }
+notes: The sweetleaf herb. It does not survive below about 7 °C, so set plants out after the last frost; outside zones 9 to 11 grow it as an annual or in a pot brought indoors. Sow seed shallowly; it germinates poorly, and only dark seeds are viable. Pinch the tips for bushier plants. Rich nitrogen feeding gives big leaves with less flavor. Harvest about 90 days after planting out, as it starts to flower. Crop coefficients from Pereira et al. (2024).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: johnnys-stevia
+    fields: [frostTolerance, hardinessZones, spacingCm, germinationDays, windows, notes]
+  - id: ncsu-stevia
+    fields: [habit, lifeCycle, hardinessZones, sun, daysToMaturity, notes]
+  - id: uky-ccd-cp-55
+    fields: [names, use, water, feeding, windows, notes]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]

@@ -8,21 +8,30 @@ habit: shrub
 use: herb
 lifeCycle: perennial
 frostTolerance: half-hardy
-hardinessZones: { min: 8, max: 11 }
+hardinessZones: { min: 8, max: 10 }
 sun: full
 water: moderate
 feeding: heavy
 spacingCm:
   inRow: 90
   betweenRows: 90
-soilPh: { min: 6.3, max: 6.8 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
   end: 0.95
 windows:
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
-notes: A lemon-scented shrub, 2 m or more in the ground in zone 8 and warmer, about 1 m in a pot. It takes only light frost; elsewhere grow it in a pot and bring it in before frost, where it drops its leaves. Feed every two weeks while it grows, and pick often to keep it bushy. Grow it from cuttings; seed is unreliable. Values from Illinois, NC State, and Virginia Tech guides; soil pH is Virginia Tech's range for most herbs. Crop coefficients are FAO-56's small-vegetable values, a general guideline.
+notes: A lemon-scented shrub, 2 m or more in the ground in zone 8 and warmer, about 1 m in a pot. Elsewhere grow it in a pot and bring it into bright light before frost, where it drops its leaves. Keep the soil evenly moist but not wet, and feed every two weeks while it grows. Pick often or prune in early spring to keep it bushy. Grow it from cuttings, which root easily; replace old woody plants with them. Crop coefficients are FAO-56's small-vegetable values, a general guideline.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: ncsu-lemon-verbena
+    fields: [habit, lifeCycle, hardinessZones, sun, spacingCm, notes]
+  - id: illinois-lemon-verbena
+    fields: [names, use, sun, water, feeding, notes]
+  - id: psu-lemon-herbs
+    fields: [hardinessZones, windows, notes]
+  - id: mu-g6470
+    fields: [frostTolerance]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

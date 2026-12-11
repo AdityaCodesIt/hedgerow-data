@@ -2465,3 +2465,90 @@
   publisher: NC State Extension
   kind: extension
   url: https://plants.ces.ncsu.edu/plants/mentha-spicata/
+- id: illinois-lavender
+  title: Lavender (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/lavender
+- id: illinois-lemon-balm
+  title: Lemon balm (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/lemon-balm
+- id: illinois-lemongrass
+  title: Lemon grass (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/lemon-grass
+- id: illinois-lemon-verbena
+  title: Lemon verbena (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/lemon-verbena
+- id: illinois-marjoram
+  title: Marjoram, sweet (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/marjoram-sweet
+- id: ncsu-lavender
+  title: Lavandula angustifolia (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/lavandula-angustifolia/
+- id: ncsu-lemon-balm
+  title: Melissa officinalis (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/melissa-officinalis/
+- id: ncsu-lemongrass
+  title: Cymbopogon citratus (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/cymbopogon-citratus/
+- id: ncsu-lemon-verbena
+  title: Aloysia citriodora (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/aloysia-citriodora/
+- id: ncsu-marjoram
+  title: Origanum majorana (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/origanum-majorana/
+- id: ncsu-stevia
+  title: Stevia rebaudiana (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/stevia-rebaudiana/
+- id: usu-lavender
+  title: How to grow English lavender in your garden
+  publisher: Utah State University Extension
+  authors: K. Crummitt, D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/english-lavender-in-the-garden
+- id: usu-lemongrass
+  title: How to grow lemongrass in your garden
+  publisher: Utah State University Extension
+  authors: T. Linse, D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/lemongrass-in-the-garden
+- id: uky-ccd-cp-55
+  title: Stevia (CCD-CP-55)
+  publisher: University of Kentucky Center for Crop Diversification
+  authors: C. Kaiser, M. Ernst
+  kind: extension
+  url: https://ccd.uky.edu/sites/default/files/2024-11/ccd-cp-055_stevia.pdf
+- id: johnnys-stevia
+  title: Stevia key growing information
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/growers-library/herbs/stevia/stevia-key-growing-information.html
+- id: psu-lemon-herbs
+  title: Lemon-scented herbs in the garden and the kitchen
+  publisher: Penn State Extension
+  authors: M. L. Smith, S. Marquesen
+  year: 2025
+  kind: extension
+  url: https://extension.psu.edu/lemon-scented-herbs-in-the-garden-and-the-kitchen
