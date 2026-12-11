@@ -168,12 +168,22 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - lemon verbena: zones 8 to 10. Its soil pH is removed, as no source gives it;
   - lemongrass: zones 9 to 11 and heavy feeding;
   - stevia: 30 cm apart each way, germination in 7 to 21 days, an indoor start 8 to 6 weeks before the last frost, planting out in the 2 weeks after it, and about 90 days from planting out to harvest.
+- Chamomile, borage, calendula, French marigold, and purple coneflower cite a reference for every value (#78). Checking them corrected:
+  - chamomile: 20 cm apart in rows 45 cm apart, germination in 7 to 14 days, and sowing outdoors in the 2 weeks before the last frost. Its minimum soil temperature and soil pH are removed, as no source gives them;
+  - borage: frost hardy, 30 cm apart each way, sowing 1.25 cm deep, germination in 7 to 14 days, and sowing in the 2 weeks after the last frost. Its air temperature range and soil pH are removed, as no source gives them;
+  - calendula: 30 cm apart each way, planting out in the 2 weeks after the last frost, and 50 to 55 days to bloom. Its air temperature range is removed, as no source gives it. Twenty-one varieties are added;
+  - French marigold: 30 cm apart each way, germination in 5 to 8 days, and an indoor start 10 to 8 weeks before the last frost. Its air temperature range and days to bloom are removed, as no source gives them. Eleven varieties are added;
+  - purple coneflower: zones 3 to 8, 60 cm apart in rows 90 cm apart, germination in 10 to 15 days, soil from 10 °C, soil pH 6.5 to 7.2, and an indoor start 10 to 8 weeks before the last frost. Nine varieties are added.
+- Stevia's zones are 10 to 11 and its indoor start 8 to 7 weeks before the last frost, from NC State and Kentucky; they came from a seed catalog, which an extension guide now overrides.
+- Miner's lettuce cites a reference for every value (#78, #149), so every crop now does. Checking it corrected: an annual, not a perennial; moderate feeding; 15 cm apart in rows 30 cm apart; germination in 14 to 28 days; an indoor start 4 to 3 weeks before the last frost and planting out in the 2 weeks after it; and 40 days to harvest. Its hardiness zones and soil pH are removed, as no source gives them.
+- Validation now requires every crop to cite every value it has; a crop citing only its scientific name and family no longer passes (#78).
 - A crop that lists the same reference twice now fails validation; twenty crops listed Wikidata twice and now list it once.
 
 ### Documentation
 
 - CONTRIBUTING explains how dwarf and semi-dwarf tree spacing is derived when no guide gives it: standard spacing scaled by the rootstock's size (#78).
 - CONTRIBUTING's steps for a change now include citing each value, the wording check, and the changelog line, and the pull request checklist asks for them (#78).
+- CONTRIBUTING and the reference schema say a seed catalog may back a crop value that no extension guide or paper gives, as well as a variety's own facts (#78).
 
 ### Security
 

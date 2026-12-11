@@ -2552,3 +2552,184 @@
   year: 2025
   kind: extension
   url: https://extension.psu.edu/lemon-scented-herbs-in-the-garden-and-the-kitchen
+- id: wisc-chamomile
+  title: Chamomile, Matricaria chamomilla
+  publisher: University of Wisconsin–Madison Extension
+  authors: S. Mahr
+  year: 2026
+  kind: extension
+  url: https://hort.extension.wisc.edu/articles/chamomile-matricaria-chamomilla/
+- id: wisc-calendula
+  title: Calendula, Calendula officinalis
+  publisher: University of Wisconsin–Madison Extension
+  authors: S. Mahr
+  year: 2025
+  kind: extension
+  url: https://hort.extension.wisc.edu/articles/calendula-calendula-officinalis/
+- id: wisc-marigolds
+  title: Marigolds
+  publisher: University of Wisconsin–Madison Extension
+  authors: L. Mortensen
+  kind: extension
+  url: https://hort.extension.wisc.edu/articles/marigolds/
+- id: umn-marigolds
+  title: Growing marigolds
+  publisher: University of Minnesota Extension
+  authors: N. Dalman
+  kind: extension
+  url: https://extension.umn.edu/flowers/marigolds
+- id: unh-calendula
+  title: How to grow calendula (Calendula officinalis)
+  publisher: UNH Extension
+  kind: extension
+  url: https://extension.unh.edu/resource/how-grow-calendula-calendula-officinalis
+- id: usu-calendula
+  title: How to grow calendula in your garden
+  publisher: Utah State University Extension
+  authors: L. Braithwaite, D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/calendula-in-the-garden
+- id: omafra-borage
+  title: Borage (Specialty Cropportunities), archived copy
+  publisher: Ontario Ministry of Agriculture, Food and Rural Affairs
+  kind: extension
+  url: https://web.archive.org/web/20260604100745/https://www.omafra.gov.on.ca/CropOp/en/indus_misc/oil_crops/borage.html
+- id: omafra-echinacea
+  title: Echinacea (Specialty Cropportunities), archived copy
+  publisher: Ontario Ministry of Agriculture, Food and Rural Affairs
+  kind: extension
+  url: https://web.archive.org/web/20250819171200/https://www.omafra.gov.on.ca/CropOp/en/herbs/medicinal/echin.html
+- id: usda-echinacea
+  title: Eastern purple coneflower, Echinacea purpurea (plant fact sheet)
+  publisher: USDA NRCS
+  kind: report
+  url: https://plants.usda.gov/DocumentLibrary/factsheet/pdf/fs_ecpu.pdf
+- id: ncsu-chamomile
+  title: Matricaria chamomilla (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/matricaria-chamomilla/
+- id: ncsu-borage
+  title: Borago officinalis (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/borago-officinalis/
+- id: ncsu-calendula
+  title: Calendula officinalis (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/calendula-officinalis/
+- id: ncsu-french-marigold
+  title: Tagetes patula (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/tagetes-patula/
+- id: ncsu-echinacea
+  title: Echinacea purpurea (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/echinacea-purpurea/
+- id: boueri-2005
+  title: Medidas da evapotranspiração (ETc) e coeficiente de cultura (Kc) do cravo-de-defunto dentro e fora de ambiente protegido
+  publisher: Irriga 10(2):155-165
+  authors: M. A. Boueri, R. A. Martinez, D. M. C. Lunardi
+  year: 2005
+  kind: journal
+  url: https://doi.org/10.15809/irriga.2005v10n2p155-165
+- id: johnnys-chamomile-growing
+  title: Chamomile key growing information
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/growers-library/herbs/chamomile/chamomile-key-growing-information.html
+- id: johnnys-borage
+  title: Borage seed
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/herbs/borage/borage-borage-seed-912.html
+- id: johnnys-borage-growing
+  title: Borage key growing information
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/growers-library/herbs/borage/borage-key-growing-information.html
+- id: johnnys-marigold-growing
+  title: Marigold key growing information
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/growers-library/flowers/marigold/marigold-key-growing-information.html
+- id: johnnys-echinacea-growing
+  title: Echinacea key growing information
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/growers-library/flowers/echinacea/echinacea-key-growing-information.html
+- id: johnnys-calendula-alpha
+  title: Alpha organic calendula seed
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/herbs/calendula/alpha-organic-calendula-seed-2935.html
+- id: johnnys-calendula-flashback-mix
+  title: Flashback Mix organic calendula seed
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/herbs/calendula/flashback-mix-organic-calendula-seed-1496.html
+- id: johnnys-calendula-ivory-princess
+  title: Ivory Princess calendula seed
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/flowers/calendula/ivory-princess-calendula-seed-4244.html
+- id: johnnys-calendula-orange-button
+  title: Orange Button calendula seed
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/flowers/calendula/orange-button-calendula-seed-3547.html
+- id: johnnys-calendula-orange-flash
+  title: Orange Flash calendula seed
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/flowers/calendula/orange-flash-calendula-seed-4252.html
+- id: johnnys-calendula-pacific-apricot-beauty
+  title: Pacific Apricot Beauty calendula seed
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/flowers/calendula/pacific-apricot-beauty-calendula-seed-4648.html
+- id: johnnys-marigold-bonanza-harmony
+  title: Bonanza Harmony marigold seed
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/flowers/marigold/french-marigolds/bonanza-harmony-marigold-seed-5209.html
+- id: johnnys-marigold-durango-red
+  title: Durango Red marigold seed
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/flowers/marigold/french-marigolds/durango-red-marigold-seed-5204.html
+- id: johnnys-marigold-durango-outback-mix
+  title: Durango Outback Mix marigold seed
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/flowers/marigold/durango-outback-mix-marigold-seed-1821.html
+- id: uw-claytonia
+  title: Plant propagation protocol for Claytonia perfoliata (ESRM 412, native plant production)
+  publisher: University of Washington School of Environmental and Forest Sciences
+  year: 2022
+  kind: report
+  url: https://courses.washington.edu/esrm412/protocols/2022/CLPE.pdf
+- id: az-yavapai-claytonia
+  title: Claytonia perfoliata, miner's lettuce (Yavapai County native and naturalized plants)
+  publisher: University of Arizona Cooperative Extension, Yavapai County
+  kind: extension
+  url: https://yavapaiplants.extension.arizona.edu/claytonia-perfoliata
+- id: johnnys-claytonia
+  title: Claytonia specialty green seed
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/vegetables/greens/specialty-greens/claytonia-specialty-green-seed-388.html
+- id: johnnys-claytonia-growing
+  title: Claytonia key growing information
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/growers-library/vegetables/greens/claytonia-key-growing-information.html
+- id: baker-creek-miners-lettuce
+  title: Miner's lettuce seeds
+  publisher: Baker Creek Heirloom Seeds
+  kind: catalog
+  url: https://www.rareseeds.com/products/lettuce-miner-s

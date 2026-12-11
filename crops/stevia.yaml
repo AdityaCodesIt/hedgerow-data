@@ -8,7 +8,7 @@ habit: herbaceous
 use: herb
 lifeCycle: perennial
 frostTolerance: tender
-hardinessZones: { min: 9, max: 11 }
+hardinessZones: { min: 10, max: 11 }
 sun: full
 water: moderate
 feeding: light
@@ -21,18 +21,19 @@ cropCoefficients:
   mid: 0.95
   end: 0.7
 windows:
-  indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
+  indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -7 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
 daysToMaturity: { min: 90, max: 90 }
-notes: The sweetleaf herb. It does not survive below about 7 °C, so set plants out after the last frost; outside zones 9 to 11 grow it as an annual or in a pot brought indoors. Sow seed shallowly; it germinates poorly, and only dark seeds are viable. Pinch the tips for bushier plants. Rich nitrogen feeding gives big leaves with less flavor. Harvest about 90 days after planting out, as it starts to flower. Crop coefficients from Pereira et al. (2024).
+notes: The sweetleaf herb, a tender perennial hardy only in zones 10 and 11; elsewhere grow it as an annual, or in a pot brought indoors before frost. Set plants out once frost has passed, in moist, well-drained soil. Seed germinates poorly, and only the dark seeds are viable. Too much nitrogen gives big leaves with poor flavor. Harvest about 90 days after planting out, as it starts to flower; pinching off flower buds improves the leaves. Crop coefficients from Pereira et al. (2024).
 references:
   - id: wikidata
     fields: [scientificName, family]
-  - id: johnnys-stevia
-    fields: [frostTolerance, hardinessZones, spacingCm, germinationDays, windows, notes]
   - id: ncsu-stevia
-    fields: [habit, lifeCycle, hardinessZones, sun, daysToMaturity, notes]
+    fields:
+      [habit, lifeCycle, frostTolerance, hardinessZones, sun, spacingCm, daysToMaturity, notes]
   - id: uky-ccd-cp-55
     fields: [names, use, water, feeding, windows, notes]
+  - id: johnnys-stevia
+    fields: [germinationDays]
   - id: pereira-2024-herbs
     fields: [cropCoefficients, notes]

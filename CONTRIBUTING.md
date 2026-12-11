@@ -93,8 +93,9 @@ Every guide, paper, database, or regulation behind a value is listed once in
 `references.yaml`, and `schema/reference.schema.json` says what an entry
 needs: an `id`, its `title`, `publisher`, `authors` and `year` where known,
 its `kind` (extension, journal, report, database, regulation, or catalog),
-and its `url`. A `catalog` is a seed company's page: cite one only for a
-variety fact that extension guides and papers do not give. The
+and its `url`. A `catalog` is a seed company's page: cite one for a
+variety's own facts, or for a crop value that no extension guide or paper
+gives (say which in the pull request). The
 validator checks the file against that schema. Prefer a DOI (`https://doi.org/...`) for a paper.
 Leave the url out only when no checkable address exists, and say why in
 `note`; record a publisher's reuse terms in `terms` when it states them, or
@@ -266,8 +267,8 @@ fork the repository, branch from `main`, then:
      when ours differs;
    - add the reference to `references.yaml` if it is not there yet, then list
      it under the crop's `references` with the fields it supports;
-   - prefer extension guides and papers; a seed catalog backs only a
-     variety's own facts;
+   - prefer extension guides and papers; a seed catalog backs a variety's
+     own facts, or a crop value only when no guide or paper gives it;
    - if no source you can read gives a value, leave it out rather than guess.
 4. Run `npm ci`, then `npm run validate`, `npm test`, and
    `npm run check:wording` (it flags wording copied from a cited page).
