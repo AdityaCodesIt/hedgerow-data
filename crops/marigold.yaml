@@ -12,11 +12,10 @@ sun: full
 water: moderate
 feeding: light
 spacingCm:
-  inRow: 20
+  inRow: 30
   betweenRows: 30
 sowingDepthCm: 0.6
-germinationDays: { min: 5, max: 7 }
-temperatureC: { min: 10, optimal: 21, max: 32 }
+germinationDays: { min: 5, max: 8 }
 minSoilTemperatureC: 18
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
@@ -25,11 +24,73 @@ cropCoefficients:
   end: 0.7
   stageDays: { initial: 21, development: 28, mid: 28, late: 7 }
 windows:
-  indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
+  indoorStart: { frost: last, weeksEarliest: -10, weeksLatest: -8 }
   directSow: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
-daysToMaturity: { min: 50, max: 60 }
-notes: French marigold, the kind used in the companion trials. Days to maturity are days to first bloom. Frost kills it. Crop coefficients from one field trial of French marigold in Brazil (Boueri et al. 2005, Irriga 10(2)); mid-season is flowering.
+varieties:
+  - id: marigold-alumia-vanilla-cream
+    name: Alumia Vanilla Cream
+    notes: Listed by NC State.
+  - id: marigold-aurora-orange
+    name: Aurora Orange
+    notes: Listed by NC State.
+  - id: marigold-bolero
+    name: Bolero
+    notes: Listed by NC State.
+  - id: marigold-bonanza-deep-orange
+    name: Bonanza Deep Orange
+    notes: Listed by NC State.
+  - id: marigold-bonita-mixed
+    name: Bonita Mixed
+    notes: Listed by NC State.
+  - id: marigold-brocade-mix
+    name: Brocade Mix
+    notes: Listed by NC State.
+  - id: marigold-janie-deep-orange
+    name: Janie Deep Orange
+    notes: Resists heat and other weather stress (NC State).
+  - id: marigold-janie-spry
+    name: Janie Spry
+    notes: Resists heat and other weather stress (NC State).
+  - id: marigold-bonanza-harmony
+    name: Bonanza Harmony
+    notes: Johnny's Seeds.
+  - id: marigold-durango-red
+    name: Durango Red
+    notes: Johnny's Seeds.
+  - id: marigold-durango-outback-mix
+    name: Durango Outback Mix
+    notes: Johnny's Seeds.
+notes: French marigold, the compact kind used in the companion trials. Sow outdoors once the soil is 18 °C, or set out transplants after the last frost; frost kills it. Needs full sun and well-drained soil, and takes drought better than wet. Too much fertilizer gives leaves over flowers. Pinch young plants and deadhead for more bloom. Grown as a cover crop, it cuts root-knot nematodes. Crop coefficients from one field trial in Brazil (Boueri et al. 2005); mid-season is flowering.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: umn-marigolds
+    fields:
+      [
+        names,
+        use,
+        frostTolerance,
+        sun,
+        feeding,
+        sowingDepthCm,
+        germinationDays,
+        minSoilTemperatureC,
+        soilPh,
+        windows,
+        notes,
+      ]
+  - id: wisc-marigolds
+    fields: [use, lifeCycle, sun, water, feeding, minSoilTemperatureC, soilPh, windows, notes]
+  - id: ncsu-french-marigold
+    fields: [habit, lifeCycle, frostTolerance, sun, water, varieties, notes]
+  - id: johnnys-marigold-growing
+    fields: [spacingCm]
+  - id: johnnys-marigold-bonanza-harmony
+    fields: [varieties]
+  - id: johnnys-marigold-durango-red
+    fields: [varieties]
+  - id: johnnys-marigold-durango-outback-mix
+    fields: [varieties]
+  - id: boueri-2005
+    fields: [cropCoefficients, notes]

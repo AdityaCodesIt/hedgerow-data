@@ -12,20 +12,41 @@ sun: full
 water: moderate
 feeding: light
 spacingCm:
-  inRow: 10
-  betweenRows: 30
+  inRow: 20
+  betweenRows: 45
 sowingDepthCm: 0
-minSoilTemperatureC: 13
+germinationDays: { min: 7, max: 14 }
 cropCoefficients:
   initial: 0.35
   mid: 0.85
   end: 0.5
-soilPh: { min: 7.0, max: 7.5 }
 windows:
   indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
-  directSow: { frost: last, weeksEarliest: -5, weeksLatest: 0 }
+  directSow: { frost: last, weeksEarliest: -2, weeksLatest: 0 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
-notes: German (annual) chamomile, picked for tea as the flowers open fully. Seed needs light to germinate, so press it onto the surface. Thrives in sandy, well-drained soil that is neutral to slightly alkaline, and self-sows freely. Values from Wisconsin, University of California, Texas A&M, and Virginia Tech guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+notes: German (annual) chamomile, for tea; pick the flowers near full bloom. Seed needs light to germinate, so press it onto the surface without covering it. Sow in place in fall or just before the last frost, or start it indoors; move seedlings while small, as larger plants transplant badly. Grows in poor, well-drained soil without much feeding; keep the shallow roots moist but not wet. Self-sows unless every flower is picked. Crop coefficients from Pereira et al. (2024).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wisc-chamomile
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        sowingDepthCm,
+        germinationDays,
+        windows,
+        notes,
+      ]
+  - id: ncsu-chamomile
+    fields: [lifeCycle, sun, windows, notes]
+  - id: johnnys-chamomile-growing
+    fields: [spacingCm, sowingDepthCm, germinationDays]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]

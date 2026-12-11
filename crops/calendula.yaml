@@ -12,11 +12,10 @@ sun: full
 water: moderate
 feeding: light
 spacingCm:
-  inRow: 25
-  betweenRows: 40
+  inRow: 30
+  betweenRows: 30
 sowingDepthCm: 0.6
 germinationDays: { min: 5, max: 15 }
-temperatureC: { min: 5, optimal: 18, max: 27 }
 minSoilTemperatureC: 16
 soilPh: { min: 6.0, max: 7.0 }
 cropCoefficients:
@@ -26,9 +25,131 @@ cropCoefficients:
 windows:
   indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
   directSow: { frost: last, weeksEarliest: -2, weeksLatest: 0 }
-  transplant: { frost: last, weeksEarliest: -2, weeksLatest: 0 }
-daysToMaturity: { min: 45, max: 60 }
-notes: Pot marigold. Flowers best in cool weather and may stall in midsummer heat; cut back and it blooms again in fall. Days to maturity are days to first bloom. Soil temperature for sowing from UNH Extension, "How to grow calendula". Crop coefficients are FAO-56's small-vegetable group values, a general guideline, as no study measures calendula; Pereira et al. (2024) found herbs fall in the vegetables' range.
+  transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
+daysToMaturity: { min: 50, max: 55 }
+varieties:
+  - id: calendula-alpha
+    name: Alpha
+    daysToMaturity: { min: 50, max: 55 }
+    notes: Johnny's Seeds.
+  - id: calendula-flashback-mix
+    name: Flashback Mix
+    daysToMaturity: { min: 50, max: 55 }
+    notes: Pastel and bright flowers, mostly double, with burgundy petal backs; good for cutting (Wisconsin).
+  - id: calendula-ivory-princess
+    name: Ivory Princess
+    daysToMaturity: { min: 50, max: 55 }
+    notes: Johnny's Seeds.
+  - id: calendula-orange-button
+    name: Orange Button
+    daysToMaturity: { min: 50, max: 55 }
+    notes: Johnny's Seeds.
+  - id: calendula-orange-flash
+    name: Orange Flash
+    daysToMaturity: { min: 50, max: 55 }
+    notes: Johnny's Seeds.
+  - id: calendula-pacific-apricot-beauty
+    name: Pacific Apricot Beauty
+    daysToMaturity: { min: 50, max: 55 }
+    notes: Johnny's Seeds.
+  - id: calendula-bon-bon
+    name: Bon Bon
+    notes: Compact, about 30 cm, in apricot, yellow, and orange (Wisconsin).
+  - id: calendula-citrus-cocktail
+    name: Citrus Cocktail
+    notes: Orange and yellow flowers on dwarf plants (Wisconsin).
+  - id: calendula-greenheart-orange
+    name: Greenheart Orange
+    notes: Orange petals around a green center (Wisconsin).
+  - id: calendula-indian-prince
+    name: Indian Prince
+    notes: Dark orange petals edged mahogany, on plants 35 to 60 cm tall (Wisconsin).
+  - id: calendula-kablouna-mix
+    name: Kablouna Mix
+    notes: Short petals around a quilled center, about 50 cm tall (Wisconsin, Utah State).
+  - id: calendula-orange-porcupine
+    name: Orange Porcupine
+    notes: Double, quilled bright orange flowers, about 60 cm tall (Wisconsin).
+  - id: calendula-orange-salad
+    name: Orange Salad
+    notes: Orange flowers used in place of saffron (Wisconsin).
+  - id: calendula-pacific-beauty
+    name: Pacific Beauty
+    notes: A tall series in yellow, orange, and apricot, with more heat tolerance (Wisconsin, Utah State).
+  - id: calendula-pink-surprise
+    name: Pink Surprise
+    notes: Light orange to apricot flowers tinged pink, 50 to 60 cm tall (Wisconsin).
+  - id: calendula-radio
+    name: Radio
+    notes: An old variety from 1931 with semi-double, quilled orange flowers (Wisconsin).
+  - id: calendula-sherbet-fizz
+    name: Sherbet Fizz
+    notes: Buff flowers tipped red (Wisconsin).
+  - id: calendula-touch-of-red
+    name: Touch of Red
+    notes: Double flowers with red-edged petals, about 35 cm tall; good for cutting (Wisconsin, Utah State).
+  - id: calendula-coronet
+    name: Coronet
+    notes: More heat tolerant (Utah State).
+  - id: calendula-resina
+    name: Resina
+    notes: High resin content in the flowers (Utah State).
+  - id: calendula-erfurter-orangefarbige
+    name: Erfurter Orangefarbige
+    notes: High resin content in the flowers (Utah State).
+notes: Pot marigold, not a true marigold. Light stops the seed germinating, so cover it, and use fresh seed. Sow again every few weeks for flowers all season. It blooms best in cool weather, stalling above about 29 °C and recovering when it cools; it takes frost down to about −4 °C. Heavy feeding cuts flowering. Deadhead to keep it blooming. Days to maturity are to first bloom. Crop coefficients are FAO-56's small-vegetable values, a general guideline.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wisc-calendula
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        sun,
+        water,
+        feeding,
+        sowingDepthCm,
+        germinationDays,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: usu-calendula
+    fields:
+      [
+        frostTolerance,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        germinationDays,
+        minSoilTemperatureC,
+        soilPh,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: unh-calendula
+    fields: [sowingDepthCm, germinationDays, minSoilTemperatureC, windows]
+  - id: ncsu-calendula
+    fields: [lifeCycle, sun, windows]
+  - id: johnnys-calendula-alpha
+    fields: [daysToMaturity, varieties]
+  - id: johnnys-calendula-flashback-mix
+    fields: [varieties]
+  - id: johnnys-calendula-ivory-princess
+    fields: [varieties]
+  - id: johnnys-calendula-orange-button
+    fields: [varieties]
+  - id: johnnys-calendula-orange-flash
+    fields: [varieties]
+  - id: johnnys-calendula-pacific-apricot-beauty
+    fields: [varieties]
+  - id: fao-56
+    fields: [cropCoefficients, notes]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]
