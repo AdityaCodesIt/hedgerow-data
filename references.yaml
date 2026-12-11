@@ -2707,3 +2707,29 @@
   publisher: Johnny's Selected Seeds
   kind: catalog
   url: https://www.johnnyseeds.com/flowers/marigold/durango-outback-mix-marigold-seed-1821.html
+- id: uw-claytonia
+  title: Plant propagation protocol for Claytonia perfoliata (ESRM 412, native plant production)
+  publisher: University of Washington School of Environmental and Forest Sciences
+  year: 2022
+  kind: report
+  url: https://courses.washington.edu/esrm412/protocols/2022/CLPE.pdf
+- id: az-yavapai-claytonia
+  title: Claytonia perfoliata, miner's lettuce (Yavapai County native and naturalized plants)
+  publisher: University of Arizona Cooperative Extension, Yavapai County
+  kind: extension
+  url: https://yavapaiplants.extension.arizona.edu/claytonia-perfoliata
+- id: johnnys-claytonia
+  title: Claytonia specialty green seed
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/vegetables/greens/specialty-greens/claytonia-specialty-green-seed-388.html
+- id: johnnys-claytonia-growing
+  title: Claytonia key growing information
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/growers-library/vegetables/greens/claytonia-key-growing-information.html
+- id: baker-creek-miners-lettuce
+  title: Miner's lettuce seeds
+  publisher: Baker Creek Heirloom Seeds
+  kind: catalog
+  url: https://www.rareseeds.com/products/lettuce-miner-s

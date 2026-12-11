@@ -155,17 +155,14 @@ test('trees need rootstocks, and only trees may have them', () => {
   assert.match(errors, /tomato.yaml: rootstocks apply only to trees/);
 });
 
-test('every crop cites its scientific name and family', () => {
+test('every crop cites every value, taxonomy included (#78)', () => {
   const data = clone(load());
   const tomato = tomatoOf(data).crop;
   tomato.references = [{ id: 'wikidata', fields: ['family'] }];
-  const errors = validate(data).join('\n');
-  assert.match(errors, /tomato.yaml: no reference cites scientificName/);
-  assert.doesNotMatch(
-    errors,
-    /cites family|soilPh/,
-    'an uncited crop is checked for taxonomy only',
-  );
+  const missing = validate(data).find((e) => e.includes('tomato.yaml: no reference cites')) ?? '';
+  assert.match(missing, /scientificName/);
+  assert.match(missing, /soilPh/, 'a crop citing only taxonomy is no longer exempt');
+  assert.doesNotMatch(missing, /\bfamily/);
   delete tomato.references;
   assert.match(
     validate(data).join('\n'),
@@ -347,11 +344,6 @@ test('the completeness report lists optional fields each crop leaves out', () =>
   const withTemperature = load().crops.filter((c) => c.crop.temperatureC).length;
   assert.match(report, new RegExp(`\\| \`temperatureC\` \\| ${withTemperature} \\|`));
   assert.match(report, /\| apple \| [^|]*temperatureC/);
-  // A crop that cites only its taxonomy still lacks references (#78); apple cites them.
-  assert.doesNotMatch(report, /\| apple \| [^|]*references/);
-  const data = clone(load());
-  tomatoOf(data).crop.references = [{ id: 'wikidata', fields: ['scientificName', 'family'] }];
-  assert.match(completeness(data), /\| tomato \| references \|/);
 });
 
 test('a built release matches the release-file schema', () => {
