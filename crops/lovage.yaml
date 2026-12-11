@@ -25,8 +25,6 @@ notes: A tall, celery-flavored perennial, 90 to 180 cm, for rich, fairly moist s
 references:
   - id: wikidata
     fields: [scientificName, family]
-  - id: wikidata
-    fields: [scientificName, family]
   - id: illinois-lovage
     fields: [names, habit, use, lifeCycle, frostTolerance, water, feeding, notes]
   - id: umd-lovage

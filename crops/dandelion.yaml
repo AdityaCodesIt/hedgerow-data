@@ -29,8 +29,6 @@ notes: Grown for greens and roots. Seed needs light to germinate, so sow it on t
 references:
   - id: wikidata
     fields: [scientificName, family]
-  - id: wikidata
-    fields: [scientificName, family]
   - id: ksu-mf2613
     fields:
       [

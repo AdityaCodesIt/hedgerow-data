@@ -8,22 +8,55 @@ habit: herbaceous
 use: herb
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 3, max: 9 }
+hardinessZones: { min: 3, max: 7 }
 sun: full
 water: moderate
 feeding: light
 spacingCm:
-  inRow: 45
-  betweenRows: 45
+  inRow: 30
+  betweenRows: 30
+soilPh: { min: 5.0, max: 7.5 }
 cropCoefficients:
   initial: 0.6
   mid: 1.05
   end: 1.0
-soilPh: { min: 6.3, max: 6.8 }
 windows:
-  indoorStart: { frost: last, weeksEarliest: -6, weeksLatest: -4 }
+  indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
-notes: A lemon-scented mint relative that forms large clumps and grows in sun or part shade. It self-sows freely, so cut off the flowers; cutting hard after flowering also brings fresh leaves. Divide clumps every 2 to 4 years. Seed is slow to germinate. Values from Wisconsin, Clemson, New Hampshire, and Virginia Tech guides; soil pH is Virginia Tech's range for most herbs. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+varieties:
+  - id: lemon-balm-compacta
+    name: Compacta
+    notes: Compact and sterile, so it does not self-sow (Illinois, NC State).
+  - id: lemon-balm-aurea
+    name: Aurea
+    notes: Green leaves variegated yellow, brightest in spring and fall (Illinois, NC State).
+  - id: lemon-balm-all-gold
+    name: All Gold
+    notes: Yellow leaves; also sold as Gold Leaf (NC State).
+  - id: lemon-balm-lemona
+    name: Lemona
+    notes: Grown for its essential oil (NC State).
+  - id: lemon-balm-lime
+    name: Lime
+    notes: Lime-scented (NC State).
+  - id: lemon-balm-mandarina
+    name: Mandarina
+    notes: Mandarin-orange-scented (NC State).
+notes: A lemon-scented mint relative for sun or part shade, in moist but well-drained soil. Unlike mint it spreads mostly by seed, so cut off flower stalks before they set seed. Thin the stems in midsummer for air flow, or cut the plant back by half and water it for fresh growth. Pick leaves before it flowers. Grow from seed, division, or cuttings. Crop coefficients from Pereira et al. (2024).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: ncsu-lemon-balm
+    fields: [habit, lifeCycle, hardinessZones, sun, varieties, notes]
+  - id: illinois-lemon-balm
+    fields: [names, use, lifeCycle, sun, water, varieties, notes]
+  - id: mu-g6470
+    fields: [frostTolerance, water]
+  - id: psu-lemon-herbs
+    fields: [soilPh, notes]
+  - id: okstate-hla6037
+    fields: [water, feeding, spacingCm, windows]
+  - id: umn-herbs
+    fields: [feeding, windows]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]

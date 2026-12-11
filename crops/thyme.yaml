@@ -13,12 +13,9 @@ sun: full
 water: low
 feeding: light
 spacingCm:
-  inRow: 25
-  betweenRows: 45
-sowingDepthCm: 0.3
-germinationDays: { min: 7, max: 21 }
-temperatureC: { min: 7, optimal: 21, max: 29 }
-minSoilTemperatureC: 13
+  inRow: 30
+  betweenRows: 30
+minSoilTemperatureC: 10
 soilPh: { min: 6.0, max: 8.0 }
 cropCoefficients:
   initial: 0.3
@@ -27,8 +24,28 @@ cropCoefficients:
 windows:
   indoorStart: { frost: last, weeksEarliest: -8, weeksLatest: -6 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
-daysToMaturity: { min: 60, max: 90 }
-notes: A small woody subshrub. Needs sharp drainage and dislikes wet winters more than cold ones. Trim after flowering to keep it bushy; replace plants every 2 or 3 years as they turn woody. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+varieties:
+  - id: thyme-french
+    name: French
+    notes: One of the two most popular culinary thymes (Illinois).
+  - id: thyme-english
+    name: English
+    notes: One of the two most popular culinary thymes (Illinois).
+notes: A small woody subshrub. Needs sharp drainage; wet winter soil shortens its life more than cold does. Seed germinates unevenly, so start from divisions or cuttings. Cut it back in early spring and again in summer to keep it bushy, leaving about 12 cm of growth; replace plants every few years as they turn woody. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: ncsu-thyme
+    fields: [habit, lifeCycle, frostTolerance, hardinessZones, sun, water, soilPh, notes]
+  - id: illinois-thyme
+    fields: [names, use, sun, varieties, notes]
+  - id: okstate-hla6037
+    fields: [water, spacingCm, windows]
+  - id: umn-herbs
+    fields: [feeding, minSoilTemperatureC, windows]
+  - id: uwyo-b1144
+    fields: [water]
+  - id: mu-g6470
+    fields: [notes]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]

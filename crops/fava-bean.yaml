@@ -15,7 +15,7 @@ spacingCm:
   inRow: 15
   betweenRows: 60
 sowingDepthCm: 2.5
-minSoilTemperatureC: 6
+germinationDays: { min: 10, max: 21 }
 soilPh: { min: 5.8, max: 7.0 }
 cropCoefficients:
   initial: 0.5
@@ -23,24 +23,44 @@ cropCoefficients:
   end: 1.1
 windows:
   directSow: { frost: last, weeksEarliest: -6, weeksLatest: -2 }
-  fallSow: { frost: first, weeksEarliest: -7, weeksLatest: -3, minZone: 8 }
+  fallSow: { frost: first, weeksEarliest: -9, weeksLatest: -5, minZone: 8 }
+daysToMaturity: { min: 75, max: 150 }
 varieties:
   - id: fava-bean-broad-windsor
     name: Broad Windsor
-    notes: A winter variety for west of the Cascades, from Oregon State's list. Grew the most in UC fall-sowing trials in California.
+    notes: A winter variety for west of the Cascades (Oregon State). SARE lists Windsor as large-seeded, mid-season, and sold in bulk.
   - id: fava-bean-sweet-lorane
     name: Sweet Lorane
     notes: A winter variety for west of the Cascades, from Oregon State's list.
   - id: fava-bean-vroma
     name: Vroma
-    notes: A large-seeded variety for fresh pods that matures early; one early pod harvest, then turn the plants in as a cover crop.
+    notes: Large-seeded and early; one of two varieties SARE found sold in bulk.
   - id: fava-bean-grano-violetta
-    name: Grano Violetta
-    notes: An early variety, suited to a single early pod harvest.
+    name: Grano Violetto
+    notes: Large-seeded and very early; in SARE trials it gave most of its pods at the first picking.
+  - id: fava-bean-aguadulce
+    name: Aguadulce
+    notes: Large-seeded and late; in SARE trials its pods came evenly over three pickings.
+  - id: fava-bean-masterpiece
+    name: Masterpiece
+    notes: Large-seeded and early (SARE).
   - id: fava-bean-bell-bean
     name: Bell bean
-    notes: A small-seeded type grown as a cover crop for nitrogen, not for pods.
-notes: Broad bean, a cool-season crop grown like peas, 60 to 120 cm tall; it takes frost to about -7 to -10 °C, the hardiest varieties to -15 °C. Spring sowing is pea's window. Where winters are mild, sow in fall; October sowings grew most in UC trials, 7 to 3 weeks before the median first frost there (NOAA). Inoculate the seed. Some people with G6PD deficiency fall seriously ill from eating the beans (favism). Values from Oregon State, UC, and USDA NRCS guides; crop coefficients from FAO-56.
+    notes: A medium-seeded, late type grown as a cover crop for nitrogen, not for pods (SARE).
+notes: Broad bean, a cool-season crop sown like peas; it does poorly in hot weather. It takes frost to about -7 to -9 °C, and small plants overwinter better than large ones. Where winters are mild, sow in fall; Oregon State sows in September or early October west of the Cascades, about 9 to 5 weeks before the first frost there. Inoculate the seed; it needs no nitrogen. Some people with G6PD deficiency fall seriously ill from eating the beans (favism). Crop coefficients from FAO-56.
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: osu-pnw548
+    fields:
+      [names, habit, use, frostTolerance, feeding, spacingCm, soilPh, windows, varieties, notes]
+  - id: sare-fava
+    fields: [water, feeding, sowingDepthCm, germinationDays, varieties, notes]
+  - id: ncsu-fava
+    fields: [lifeCycle, sun, water, daysToMaturity, notes]
+  - id: vt-426-402
+    fields: [daysToMaturity, notes]
+  - id: purdue-ho-175
+    fields: [windows, notes]
+  - id: fao-56
+    fields: [cropCoefficients, notes]

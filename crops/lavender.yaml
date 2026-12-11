@@ -8,12 +8,12 @@ habit: shrub
 use: herb
 lifeCycle: perennial
 frostTolerance: hardy
-hardinessZones: { min: 5, max: 8 }
+hardinessZones: { min: 5, max: 10 }
 sun: full
 water: low
 feeding: light
 spacingCm:
-  inRow: 45
+  inRow: 60
   betweenRows: 60
 sowingDepthCm: 0.3
 germinationDays: { min: 14, max: 21 }
@@ -23,8 +23,62 @@ cropCoefficients:
   mid: 0.95
   end: 0.8
 windows:
-  transplant: { frost: last, weeksEarliest: 0, weeksLatest: 4 }
-notes: English lavender. Usually started from cuttings, since seed is slow and takes months to reach planting size. Needs sharp drainage and little water or fertilizer; wet soil rots the roots, and rich feeding gives leaves over flowers. Fall planting works only with about two months of mild weather before winter. Values from Utah State and Florida extension guides. Crop coefficients from Pereira et al. (2024), Irrigation Science 42:1199–1228, doi:10.1007/s00271-024-00960-4 (CC BY 4.0).
+  transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
+varieties:
+  - id: lavender-munstead
+    name: Munstead
+    notes: Compact, with green leaves and lavender-blue flowers that open early; recommended for Utah (Illinois, NC State, Utah State).
+  - id: lavender-hidcote
+    name: Hidcote
+    notes: Compact, with silver-gray leaves and deep purple flowers, to about 50 cm; recommended for Utah (Illinois, NC State, Utah State).
+  - id: lavender-twickel-purple
+    name: Twickel Purple
+    notes: Long, deep purple flower spikes with a heavy scent (Illinois).
+  - id: lavender-mini-blue
+    name: Mini Blue
+    notes: A compact lavender for pots and edging that comes true from seed (Illinois).
+  - id: lavender-lady
+    name: Lady
+    notes: Recommended from seed, especially for herbal use (Utah State).
+  - id: lavender-hidcote-pink
+    name: Hidcote Pink
+    notes: Listed by Utah State.
+  - id: lavender-jean-davis
+    name: Jean Davis
+    notes: Listed by Utah State.
+  - id: lavender-sarah
+    name: Sarah
+    notes: Listed by Utah State.
+  - id: lavender-vera
+    name: Vera
+    notes: Listed by Utah State.
+notes: English lavender. Needs full sun and sharp drainage; wet winter soil kills it more often than cold does. Seed is slow, so it is usually grown from cuttings. Water new plants through the first year; once established it is drought tolerant. Rich feeding gives leaves over flowers. Plant in fall only with about two months of mild weather left. Shear it by half after flowering. Crop coefficients from Pereira et al. (2024).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: usu-lavender
+    fields:
+      [
+        frostTolerance,
+        hardinessZones,
+        sun,
+        water,
+        feeding,
+        spacingCm,
+        sowingDepthCm,
+        germinationDays,
+        soilPh,
+        windows,
+        varieties,
+        notes,
+      ]
+  - id: ncsu-lavender
+    fields: [habit, lifeCycle, hardinessZones, sun, varieties, notes]
+  - id: illinois-lavender
+    fields: [names, use, sun, varieties, notes]
+  - id: mu-g6470
+    fields: [frostTolerance, water]
+  - id: okstate-hla6037
+    fields: [water, feeding, spacingCm, windows]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]

@@ -2257,3 +2257,298 @@
   authors: C. Wohleber
   kind: extension
   url: https://extension.missouri.edu/news/edamame-an-easy-crop-to-introduce-to-your-vegetable-garden
+- id: sare-fava
+  title: Vegetable fava bean growing guide for western United States
+  publisher: Sustainable Agriculture Research and Education (SARE)
+  authors: K. Brasier, H. Zakeri
+  kind: extension
+  url: https://projects.sare.org/media/pdf/F/a/v/Fava-Bean-Growing-Guide.pdf
+- id: ncsu-fava
+  title: Vicia faba (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/vicia-faba/
+- id: umn-sunflower
+  title: Growing sunflowers
+  publisher: University of Minnesota Extension
+  authors: R. Trott
+  kind: extension
+  url: https://extension.umn.edu/flowers/sunflowers
+- id: uga-c1121
+  title: Growing sunflowers in the home garden (C1121)
+  publisher: University of Georgia Cooperative Extension
+  authors: B. Westerfield
+  year: 2022
+  kind: extension
+  url: https://fieldreport.caes.uga.edu/publications/C1121/growing-sunflowers-in-the-home-garden/
+- id: ncsu-sunflower
+  title: Helianthus annuus (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/helianthus-annuus/
+- id: usu-artichoke
+  title: Artichoke in the garden
+  publisher: Utah State University Extension
+  authors: D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/artichoke-in-the-garden
+- id: cornell-artichoke
+  title: Globe artichokes growing guide
+  publisher: Cornell Cooperative Extension
+  kind: extension
+  url: https://gardening.cals.cornell.edu/garden-guidance/foodgarden/vegetable-growing-guides/globe-artichokes-growing-guide
+- id: az-artichoke
+  title: 'Backyard gardener #143: growing artichokes'
+  publisher: University of Arizona Cooperative Extension, Yavapai County
+  authors: J. Schalau
+  kind: extension
+  url: https://extension.arizona.edu/publication/growing-artichokes
+- id: umaine-2075
+  title: Growing globe artichokes in Maine (Bulletin 2075)
+  publisher: University of Maine Cooperative Extension
+  authors: M. Hutton, P. Ginakes
+  kind: extension
+  url: https://extension.umaine.edu/publications/2075e/
+- id: ncsu-cynara
+  title: Cynara cardunculus (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/cynara-cardunculus/
+- id: ncsu-ginger
+  title: Zingiber officinale (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/zingiber-officinale/
+- id: wisc-ginger
+  title: Ginger, Zingiber officinale
+  publisher: University of Wisconsin–Madison Division of Extension
+  authors: S. Mahr
+  kind: extension
+  url: https://hort.extension.wisc.edu/articles/ginger-zingiber-officinale/
+- id: illinois-ginger
+  title: How to grow tropical ginger for at-home spice
+  publisher: University of Illinois Extension
+  authors: B. Haag
+  year: 2023
+  kind: extension
+  url: https://extension.illinois.edu/news-releases/how-grow-tropical-ginger-home-spice
+- id: tamu-ginger
+  title: Ginger
+  publisher: Texas A&M AgriLife Extension
+  authors: J. Masabni, S. King
+  kind: extension
+  url: https://agrilifeextension.tamu.edu/library/gardening/ginger/
+- id: ncsu-caldwell-ginger-turmeric
+  title: 'Ginger and turmeric: tropical superfoods for the garden'
+  publisher: NC State Extension, Caldwell County Center
+  authors: E. Snyder
+  year: 2018
+  kind: extension
+  url: https://caldwell.ces.ncsu.edu/news/ginger-and-turmeric-tropical-superfoods-for-the-garden/
+- id: uky-ccd-cp-138
+  title: Ginger and turmeric (CCD-CP-138)
+  publisher: University of Kentucky Center for Crop Diversification
+  authors: M. Ernst, K. Durbin
+  year: 2019
+  kind: extension
+  url: https://ccd.uky.edu/sites/default/files/2024-11/ccd-cp-138_ginger-and-turmeric_0.pdf
+- id: ncsu-turmeric
+  title: Curcuma longa (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/curcuma-longa/
+- id: uf-turmeric
+  title: Turmeric
+  publisher: UF/IFAS Gardening Solutions
+  kind: extension
+  url: https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/turmeric/
+- id: okstate-hla6037
+  title: Culinary herbs for Oklahoma (HLA-6037)
+  publisher: Oklahoma Cooperative Extension Service
+  authors: C. Hentges, B. Dunn, D. Hillock
+  kind: extension
+  url: https://pods.okstate.edu/fact-sheets/HLA-6037pod.pdf
+- id: mu-g6470
+  title: Growing herbs at home (G6470)
+  publisher: University of Missouri Extension
+  kind: extension
+  url: https://extension.missouri.edu/publications/g6470
+- id: uwyo-b1144
+  title: Growing herbs (B-1144R)
+  publisher: University of Wyoming Extension
+  authors: K. Panter
+  year: 2020
+  kind: extension
+  url: https://wyoextension.org/publications/html/B1144R
+- id: usu-basil
+  title: How to grow basil in your garden
+  publisher: Utah State University Extension
+  authors: L. Pearson, D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/basil-in-the-garden
+- id: clemson-hgic-1327
+  title: Basil (HGIC 1327)
+  publisher: Clemson Cooperative Extension Home & Garden Information Center
+  year: 2019
+  kind: extension
+  url: https://hgic.clemson.edu/factsheet/basil/
+- id: umass-basil
+  title: Basil (vegetable fact sheet)
+  publisher: UMass Extension Vegetable Program
+  kind: extension
+  url: https://www.umass.edu/agriculture-food-environment/vegetable/fact-sheets/basil
+- id: illinois-basil
+  title: Basil (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/basil
+- id: illinois-oregano
+  title: Oregano (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/oregano
+- id: illinois-thyme
+  title: Thyme (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/thyme
+- id: illinois-sage
+  title: Sage (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/sage
+- id: illinois-rosemary
+  title: Rosemary (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/rosemary
+- id: illinois-mint
+  title: Mint (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/mint
+- id: wisc-sage
+  title: Sage, Salvia officinalis
+  publisher: University of Wisconsin–Madison Division of Extension
+  authors: S. Mahr
+  kind: extension
+  url: https://hort.extension.wisc.edu/articles/sage-salvia-officinalis/
+- id: ncsu-basil
+  title: Ocimum basilicum (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/ocimum-basilicum/
+- id: ncsu-oregano
+  title: Origanum vulgare (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/origanum-vulgare/
+- id: ncsu-thyme
+  title: Thymus vulgaris (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/thymus-vulgaris/
+- id: ncsu-sage
+  title: Salvia officinalis (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/salvia-officinalis/
+- id: ncsu-rosemary
+  title: Salvia rosmarinus (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/salvia-rosmarinus/
+- id: ncsu-mint
+  title: Mentha spicata (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/mentha-spicata/
+- id: illinois-lavender
+  title: Lavender (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/lavender
+- id: illinois-lemon-balm
+  title: Lemon balm (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/lemon-balm
+- id: illinois-lemongrass
+  title: Lemon grass (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/lemon-grass
+- id: illinois-lemon-verbena
+  title: Lemon verbena (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/lemon-verbena
+- id: illinois-marjoram
+  title: Marjoram, sweet (Herb gardening)
+  publisher: University of Illinois Extension
+  kind: extension
+  url: https://extension.illinois.edu/herbs/marjoram-sweet
+- id: ncsu-lavender
+  title: Lavandula angustifolia (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/lavandula-angustifolia/
+- id: ncsu-lemon-balm
+  title: Melissa officinalis (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/melissa-officinalis/
+- id: ncsu-lemongrass
+  title: Cymbopogon citratus (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/cymbopogon-citratus/
+- id: ncsu-lemon-verbena
+  title: Aloysia citriodora (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/aloysia-citriodora/
+- id: ncsu-marjoram
+  title: Origanum majorana (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/origanum-majorana/
+- id: ncsu-stevia
+  title: Stevia rebaudiana (Extension Gardener Plant Toolbox)
+  publisher: NC State Extension
+  kind: extension
+  url: https://plants.ces.ncsu.edu/plants/stevia-rebaudiana/
+- id: usu-lavender
+  title: How to grow English lavender in your garden
+  publisher: Utah State University Extension
+  authors: K. Crummitt, D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/english-lavender-in-the-garden
+- id: usu-lemongrass
+  title: How to grow lemongrass in your garden
+  publisher: Utah State University Extension
+  authors: T. Linse, D. Drost
+  year: 2020
+  kind: extension
+  url: https://extension.usu.edu/yardandgarden/research/lemongrass-in-the-garden
+- id: uky-ccd-cp-55
+  title: Stevia (CCD-CP-55)
+  publisher: University of Kentucky Center for Crop Diversification
+  authors: C. Kaiser, M. Ernst
+  kind: extension
+  url: https://ccd.uky.edu/sites/default/files/2024-11/ccd-cp-055_stevia.pdf
+- id: johnnys-stevia
+  title: Stevia key growing information
+  publisher: Johnny's Selected Seeds
+  kind: catalog
+  url: https://www.johnnyseeds.com/growers-library/herbs/stevia/stevia-key-growing-information.html
+- id: psu-lemon-herbs
+  title: Lemon-scented herbs in the garden and the kitchen
+  publisher: Penn State Extension
+  authors: M. L. Smith, S. Marquesen
+  year: 2025
+  kind: extension
+  url: https://extension.psu.edu/lemon-scented-herbs-in-the-garden-and-the-kitchen

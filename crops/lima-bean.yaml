@@ -57,8 +57,6 @@ notes: More sensitive to frost and cold soil than snap beans, so sow it a week o
 references:
   - id: wikidata
     fields: [scientificName, family]
-  - id: wikidata
-    fields: [scientificName, family]
   - id: vt-426-402
     fields:
       [

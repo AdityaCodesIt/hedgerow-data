@@ -148,6 +148,27 @@ later release removes; see "Ids never change" in CONTRIBUTING).
   - peanut: soil pH 5.7 to 7.0, sowing in the 2 weeks after the last frost, and 95 to 150 days to harvest. Eight Arkansas varieties are added;
   - edamame: rows 75 cm apart, germination in 7 to 14 days, soil pH 6.0 to 6.5, and sowing 2 to 4 weeks after the last frost;
   - lima bean: moderate feeding, an air temperature range, soil pH 5.8 to 7.0, sowing 2 to 4 weeks after the last frost, and 65 to 110 days to harvest. Fordhook 242, Dixie Butterpea, Jackson Wonder, Sieva, Henderson Bush, Florida Speckled Butter Bean, and Willowleaf are added.
+- Fava bean, sunflower, globe artichoke, ginger, and turmeric cite a reference for every value (#78). Checking them corrected:
+  - fava bean: germination in 10 to 21 days, 75 to 150 days to harvest, and a fall sowing 9 to 5 weeks before the first frost. Its minimum soil temperature is removed, as no source gives it. Aguadulce and Masterpiece are added, and Grano Violetto's name is corrected;
+  - sunflower: twenty Minnesota varieties and Black Peredovik are added;
+  - globe artichoke: Imperial Star, Imperial Star Purple, Colorado Star, Green Globe, Green Globe Improved, Tavor, Wonder, Romanesco, and Violetto are added;
+  - ginger: planting 2.5 cm deep. Its minimum soil temperature is removed, as no source gives it;
+  - turmeric: 38 cm apart in rows 38 cm apart, planting 2.5 cm deep.
+- Basil, oregano, thyme, sage, rosemary, and mint cite a reference for every value (#78). Checking them corrected:
+  - basil: high water, 30 cm apart each way, germination in 5 to 14 days, soil from 16 °C, an indoor start 5 to 1 weeks before the last frost, sowing or planting out 1 to 4 weeks after it, and 60 to 70 days from seed to first harvest. Its air temperature range is removed, as no source gives it. Twenty-three varieties are added;
+  - oregano: zones 4 to 8, 20 cm apart each way, seed pressed onto the surface, soil from 16 °C, and soil pH 6.0 to 7.5. Its germination days, air temperature range, and days to harvest are removed, as no source gives them;
+  - thyme: 30 cm apart each way and soil from 10 °C. Its sowing depth, germination days, air temperature range, and days to harvest are removed, as no source gives them. French and English are added;
+  - sage: 45 cm apart in rows 60 cm apart and soil pH 6.0 to 7.5. Eight Wisconsin varieties are added;
+  - rosemary: moderate feeding and soil pH 6.0 to 7.5. Arp, Gorizia, Tuscan Blue, Blue Rain, and Huntington Carpet are added;
+  - mint: 20 cm apart each way, soil pH 6.0 to 7.5, and planting out in the 2 weeks after the last frost.
+- Sweet marjoram, lavender, lemon balm, lemon verbena, lemongrass, and stevia cite a reference for every value (#78). Checking them corrected:
+  - sweet marjoram: low water, 30 cm apart each way, soil pH 6.0 to 7.5, an indoor start 8 to 6 weeks before the last frost, and sowing outdoors 2 weeks before it. Compactum and Variegated are added;
+  - lavender: zones 5 to 10, 60 cm apart each way, and planting out in the 2 weeks after the last frost. Nine English lavender varieties are added;
+  - lemon balm: zones 3 to 7, 30 cm apart each way, soil pH 5.0 to 7.5, and an indoor start 8 to 6 weeks before the last frost. Six varieties are added;
+  - lemon verbena: zones 8 to 10. Its soil pH is removed, as no source gives it;
+  - lemongrass: zones 9 to 11 and heavy feeding;
+  - stevia: 30 cm apart each way, germination in 7 to 21 days, an indoor start 8 to 6 weeks before the last frost, planting out in the 2 weeks after it, and about 90 days from planting out to harvest.
+- A crop that lists the same reference twice now fails validation; twenty crops listed Wikidata twice and now list it once.
 
 ### Documentation
 

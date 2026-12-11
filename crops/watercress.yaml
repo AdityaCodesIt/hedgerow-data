@@ -30,8 +30,6 @@ notes: A perennial of clean running water, hardy enough to pick through the wint
 references:
   - id: wikidata
     fields: [scientificName, family]
-  - id: wikidata
-    fields: [scientificName, family]
   - id: usu-watercress
     fields:
       [

@@ -13,9 +13,9 @@ sun: full
 water: low
 feeding: light
 spacingCm:
-  inRow: 60
+  inRow: 45
   betweenRows: 60
-soilPh: { min: 6.3, max: 6.8 }
+soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
   initial: 0.3
   mid: 1.0
@@ -25,7 +25,62 @@ windows:
   directSow: { frost: last, weeksEarliest: 0, weeksLatest: 1 }
   transplant: { frost: last, weeksEarliest: 0, weeksLatest: 2 }
 daysToMaturity: { min: 75, max: 75 }
-notes: A woody, short-lived perennial; replace plants every 3 or 4 years as they turn leggy. Needs sharp drainage; tolerates drought. Cut it back in spring and summer for fresh shoots, never more than half at once; a few frosts before picking improve the flavor. Days to maturity are to the first harvest. Values from Wisconsin, Clemson, Missouri, Texas A&M, and Virginia Tech guides; soil pH is Virginia Tech's range for most herbs. Crop coefficients are rosemary's, also a Salvia (Pereira et al. 2024).
+varieties:
+  - id: sage-berggarten
+    name: Berggarten
+    notes: Large, round, silver-gray leaves and a full habit; resists mildew; hardy to zone 5 (Wisconsin, Illinois).
+  - id: sage-aurea
+    name: Aurea
+    notes: Golden sage, with chartreuse-yellow leaves; hardy only to zone 5b or 6 (Wisconsin, Illinois).
+  - id: sage-purpurea
+    name: Purpurea
+    notes: Purple sage, strongly flavored, about 45 cm tall; hardy only to zone 6 (Wisconsin, Illinois).
+  - id: sage-tricolor
+    name: Tricolor
+    notes: Green leaves streaked rose and edged white; hardy only to zone 5b or 6 (Wisconsin, Illinois).
+  - id: sage-icterina
+    name: Icterina
+    notes: Green leaves with golden variegation, often grown as an ornamental (Wisconsin).
+  - id: sage-compacta
+    name: Compacta
+    notes: A compact sage about 25 cm tall with small leaves; grown from cuttings (Wisconsin).
+  - id: sage-extrakta
+    name: Extrakta
+    notes: A seed variety with gray leaves rich in essential oil (Wisconsin).
+  - id: sage-holts-mammoth
+    name: Holt's Mammoth
+    notes: Large, gray-green leaves (Wisconsin).
+notes: A woody, short-lived perennial; replace plants every few years as they turn leggy. Needs sharp drainage, especially in winter; tolerates drought. Prune it in spring and a few times in summer for fresh shoots, never cutting more than half the plant or into old wood. Plants from seed may not flower the first year. Days to maturity are to the first harvest. Crop coefficients are rosemary's, also a Salvia (Pereira et al. 2024).
 references:
   - id: wikidata
     fields: [scientificName, family]
+  - id: wisc-sage
+    fields:
+      [
+        names,
+        habit,
+        use,
+        lifeCycle,
+        hardinessZones,
+        sun,
+        water,
+        spacingCm,
+        windows,
+        daysToMaturity,
+        varieties,
+        notes,
+      ]
+  - id: ncsu-sage
+    fields: [frostTolerance, hardinessZones, sun, water, notes]
+  - id: illinois-sage
+    fields: [varieties, notes]
+  - id: okstate-hla6037
+    fields: [feeding, windows]
+  - id: umn-herbs
+    fields: [feeding, soilPh, windows]
+  - id: uwyo-b1144
+    fields: [water]
+  - id: mu-g6470
+    fields: [notes]
+  - id: pereira-2024-herbs
+    fields: [cropCoefficients, notes]
