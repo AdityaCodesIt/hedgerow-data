@@ -13,6 +13,7 @@ water: moderate
 feeding: light
 spacingCm:
   inRow: 15
+soilPh: { min: 6.0, max: 7.5 }
 cropCoefficients:
   initial: 0.7
   mid: 1.05
@@ -39,3 +40,5 @@ references:
     fields: [notes]
   - id: fao-56
     fields: [cropCoefficients, notes]
+  - id: uconn-plant-ph
+    fields: [soilPh]
